@@ -1,0 +1,2813 @@
+{
+ "lines": [
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    3847.0,
+    1649.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 0.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    4929.0,
+    1647.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 0
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    4929.0,
+    1409.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 1.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    5236.0,
+    1409.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 1
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    3490.0,
+    1409.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 2.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    3847.0,
+    1409.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 2
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1256.0,
+    1408.0,
+    7346.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 3.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1251.0,
+    1408.0,
+    7645.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 3
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1649.0,
+    6258.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 4.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1256.0,
+    1648.0,
+    7346.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 4
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1408.0,
+    5904.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 5.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1263.0,
+    1408.0,
+    6258.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 5
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    8582.0,
+    1096.0,
+    8823.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 6.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 7.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    8930.0,
+    1087.0,
+    8587.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 6
+  },
+  {
+   "BEFORE_LINE": 6.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    7590.0,
+    1096.0,
+    9454.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 7.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 8.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    8582.0,
+    1096.0,
+    8823.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 7
+  },
+  {
+   "BEFORE_LINE": 7.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    6670.0,
+    1096.0,
+    9808.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 8.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 9.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    7590.0,
+    1096.0,
+    9454.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 8
+  },
+  {
+   "BEFORE_LINE": 8.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    6056.0,
+    1094.0,
+    9940.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 9.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 10.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    6670.0,
+    1096.0,
+    9808.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 9
+  },
+  {
+   "BEFORE_LINE": 9.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    5716.0,
+    1028.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 10.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 11.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    6056.0,
+    1094.0,
+    9940.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 10
+  },
+  {
+   "BEFORE_LINE": 10.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    5204.0,
+    1029.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 11.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 12.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    5716.0,
+    1028.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 11
+  },
+  {
+   "BEFORE_LINE": 11.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    4929.0,
+    1168.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 12.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 13.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    5204.0,
+    1029.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 12
+  },
+  {
+   "BEFORE_LINE": 12.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    3847.0,
+    1170.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 13.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 14.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    4929.0,
+    1168.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 13
+  },
+  {
+   "BEFORE_LINE": 13.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    3549.0,
+    1031.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 14.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 15.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    3847.0,
+    1170.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 14
+  },
+  {
+   "BEFORE_LINE": 14.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    3135.0,
+    1030.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 15.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 16.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    3549.0,
+    1031.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 15
+  },
+  {
+   "BEFORE_LINE": 15.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    2937.0,
+    1100.0,
+    9959.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 16.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 17.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    3135.0,
+    1030.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 16
+  },
+  {
+   "BEFORE_LINE": 16.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    2326.0,
+    1098.0,
+    9927.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 17.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 18.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    2937.0,
+    1100.0,
+    9959.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 17
+  },
+  {
+   "BEFORE_LINE": 17.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1759.0,
+    1107.0,
+    9708.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 18.0,
+   "LINE_SET": 1.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 19.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    2326.0,
+    1098.0,
+    9927.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 18
+  },
+  {
+   "BEFORE_LINE": 18.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1454.0,
+    1107.0,
+    9405.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 19.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 20.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1759.0,
+    1107.0,
+    9708.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 19
+  },
+  {
+   "BEFORE_LINE": 19.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1168.0,
+    1107.0,
+    8754.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 20.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 21.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1454.0,
+    1107.0,
+    9405.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 20
+  },
+  {
+   "BEFORE_LINE": 20.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1217.0,
+    1107.0,
+    8342.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 21.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 22.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1168.0,
+    1107.0,
+    8754.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 21
+  },
+  {
+   "BEFORE_LINE": 21.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1242.0,
+    1020.0,
+    8105.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 22.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 23.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1217.0,
+    1107.0,
+    8342.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 22
+  },
+  {
+   "BEFORE_LINE": 22.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1251.0,
+    1033.0,
+    7645.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 23.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 24.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1242.0,
+    1020.0,
+    8105.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 23
+  },
+  {
+   "BEFORE_LINE": 23.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1256.0,
+    1170.0,
+    7346.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 24.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 25.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1251.0,
+    1033.0,
+    7645.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 24
+  },
+  {
+   "BEFORE_LINE": 24.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1172.0,
+    6258.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 25.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 26.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1256.0,
+    1170.0,
+    7346.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 25
+  },
+  {
+   "BEFORE_LINE": 25.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1034.0,
+    5975.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 26.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 27.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1263.0,
+    1172.0,
+    6258.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 26
+  },
+  {
+   "BEFORE_LINE": 26.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1028.0,
+    5561.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 27.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 28.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1263.0,
+    1034.0,
+    5975.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 27
+  },
+  {
+   "BEFORE_LINE": 27.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1263.0,
+    1100.0,
+    5356.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 28.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 29.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1263.0,
+    1028.0,
+    5561.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 28
+  },
+  {
+   "BEFORE_LINE": 28.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1314.0,
+    1100.0,
+    4359.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 29.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 30.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1263.0,
+    1100.0,
+    5356.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 29
+  },
+  {
+   "BEFORE_LINE": 29.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1417.0,
+    1114.0,
+    3500.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 30.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 31.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1314.0,
+    1100.0,
+    4359.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 30
+  },
+  {
+   "BEFORE_LINE": 30.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1463.0,
+    1177.0,
+    3267.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 31.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": 32.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1417.0,
+    1114.0,
+    3500.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 31
+  },
+  {
+   "BEFORE_LINE": 31.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    1535.0,
+    1177.0,
+    3028.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 32.0,
+   "LINE_SET": 2.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    1463.0,
+    1177.0,
+    3267.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 32
+  }
+ ],
+ "other": [
+  {
+   "args": [
+    1020.0,
+    null
+   ],
+   "method": "SetLandHeight"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      8781.42,
+      1090.84,
+      8687.76
+     ]
+    },
+    true,
+    6.0,
+    8687.76
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      8613.54,
+      1095.18,
+      8801.61
+     ]
+    },
+    true,
+    6.0,
+    8801.61
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      8441.73,
+      1096.0,
+      8912.23
+     ]
+    },
+    true,
+    7.0,
+    8912.23
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      8286.14,
+      1096.0,
+      9011.19
+     ]
+    },
+    true,
+    7.0,
+    9011.19
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    1.0,
+    {
+     "__vec": [
+      8024.93,
+      1096.0,
+      9177.35
+     ]
+    },
+    false,
+    7.0,
+    9177.35
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    2.0,
+    {
+     "__vec": [
+      7848.94,
+      1096.0,
+      9289.29
+     ]
+    },
+    false,
+    7.0,
+    9289.29
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    3.0,
+    {
+     "__vec": [
+      7670.61,
+      1096.0,
+      9402.73
+     ]
+    },
+    false,
+    7.0,
+    9402.73
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    4.0,
+    {
+     "__vec": [
+      7517.88,
+      1096.0,
+      9481.75
+     ]
+    },
+    false,
+    8.0,
+    9481.75
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    5.0,
+    {
+     "__vec": [
+      7337.59,
+      1096.0,
+      9551.12
+     ]
+    },
+    false,
+    8.0,
+    9551.12
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    6.0,
+    {
+     "__vec": [
+      7159.22,
+      1096.0,
+      9619.76
+     ]
+    },
+    false,
+    8.0,
+    9619.76
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    7.0,
+    {
+     "__vec": [
+      6961.09,
+      1096.0,
+      9695.99
+     ]
+    },
+    false,
+    8.0,
+    9695.99
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    8.0,
+    {
+     "__vec": [
+      6765.56,
+      1096.0,
+      9771.23
+     ]
+    },
+    false,
+    8.0,
+    9771.23
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    9.0,
+    {
+     "__vec": [
+      6566.08,
+      1095.66,
+      9830.34
+     ]
+    },
+    false,
+    9.0,
+    9830.34
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    10.0,
+    {
+     "__vec": [
+      6407.54,
+      1095.15,
+      9864.42
+     ]
+    },
+    false,
+    9.0,
+    9864.42
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    11.0,
+    {
+     "__vec": [
+      6212.99,
+      1094.51,
+      9906.25
+     ]
+    },
+    false,
+    9.0,
+    9906.25
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    12.0,
+    {
+     "__vec": [
+      6013.44,
+      1085.74,
+      9942.38
+     ]
+    },
+    false,
+    10.0,
+    9942.38
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    13.0,
+    {
+     "__vec": [
+      5796.45,
+      1043.62,
+      9954.5
+     ]
+    },
+    false,
+    10.0,
+    9954.5
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    14.0,
+    {
+     "__vec": [
+      5562.06,
+      1028.3,
+      9959.0
+     ]
+    },
+    false,
+    11.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    15.0,
+    {
+     "__vec": [
+      5315.02,
+      1028.78,
+      9959.0
+     ]
+    },
+    false,
+    11.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    16.0,
+    {
+     "__vec": [
+      5060.81,
+      1101.38,
+      9959.0
+     ]
+    },
+    false,
+    12.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    17.0,
+    {
+     "__vec": [
+      4777.05,
+      1168.28,
+      9959.0
+     ]
+    },
+    false,
+    13.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    18.0,
+    {
+     "__vec": [
+      5070.3,
+      1409.0,
+      9959.0
+     ]
+    },
+    false,
+    1.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    19.0,
+    {
+     "__vec": [
+      4522.49,
+      1168.75,
+      9959.0
+     ]
+    },
+    false,
+    13.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    20.0,
+    {
+     "__vec": [
+      4270.44,
+      1169.22,
+      9959.0
+     ]
+    },
+    false,
+    13.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    21.0,
+    {
+     "__vec": [
+      3997.94,
+      1169.72,
+      9959.0
+     ]
+    },
+    false,
+    13.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    22.0,
+    {
+     "__vec": [
+      4764.88,
+      1647.3,
+      9959.0
+     ]
+    },
+    false,
+    0.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    23.0,
+    {
+     "__vec": [
+      4504.89,
+      1647.78,
+      9959.0
+     ]
+    },
+    false,
+    0.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    24.0,
+    {
+     "__vec": [
+      4253.0,
+      1648.25,
+      9959.0
+     ]
+    },
+    false,
+    0.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    25.0,
+    {
+     "__vec": [
+      4015.22,
+      1648.69,
+      9959.0
+     ]
+    },
+    false,
+    0.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    26.0,
+    {
+     "__vec": [
+      3738.68,
+      1119.47,
+      9959.0
+     ]
+    },
+    false,
+    14.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    27.0,
+    {
+     "__vec": [
+      3651.7,
+      1409.0,
+      9959.0
+     ]
+    },
+    false,
+    2.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    28.0,
+    {
+     "__vec": [
+      3558.66,
+      1035.51,
+      9959.0
+     ]
+    },
+    false,
+    14.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    29.0,
+    {
+     "__vec": [
+      3343.23,
+      1030.5,
+      9959.0
+     ]
+    },
+    false,
+    15.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    30.0,
+    {
+     "__vec": [
+      3116.87,
+      1036.41,
+      9959.0
+     ]
+    },
+    false,
+    16.0,
+    9959.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    31.0,
+    {
+     "__vec": [
+      2919.36,
+      1099.94,
+      9958.08
+     ]
+    },
+    false,
+    17.0,
+    9958.08
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    32.0,
+    {
+     "__vec": [
+      2705.37,
+      1099.24,
+      9946.87
+     ]
+    },
+    false,
+    17.0,
+    9946.87
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    33.0,
+    {
+     "__vec": [
+      2482.05,
+      1098.51,
+      9935.17
+     ]
+    },
+    false,
+    17.0,
+    9935.17
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    34.0,
+    {
+     "__vec": [
+      2292.88,
+      1098.53,
+      9914.21
+     ]
+    },
+    false,
+    18.0,
+    9914.21
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    35.0,
+    {
+     "__vec": [
+      2118.98,
+      1101.29,
+      9847.04
+     ]
+    },
+    false,
+    18.0,
+    9847.04
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    36.0,
+    {
+     "__vec": [
+      1913.69,
+      1104.54,
+      9767.75
+     ]
+    },
+    false,
+    18.0,
+    9767.75
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    37.0,
+    {
+     "__vec": [
+      1737.01,
+      1107.0,
+      9686.15
+     ]
+    },
+    false,
+    19.0,
+    9686.15
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    38.0,
+    {
+     "__vec": [
+      1567.15,
+      1107.0,
+      9517.41
+     ]
+    },
+    false,
+    19.0,
+    9517.41
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    39.0,
+    {
+     "__vec": [
+      1434.05,
+      1107.0,
+      9359.58
+     ]
+    },
+    false,
+    20.0,
+    9359.58
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    40.0,
+    {
+     "__vec": [
+      1352.08,
+      1107.0,
+      9173.01
+     ]
+    },
+    false,
+    20.0,
+    9173.01
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    41.0,
+    {
+     "__vec": [
+      1248.86,
+      1107.0,
+      8938.07
+     ]
+    },
+    false,
+    20.0,
+    8938.07
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    42.0,
+    {
+     "__vec": [
+      1168.0,
+      1107.0,
+      8754.0
+     ]
+    },
+    false,
+    20.0,
+    8754.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    43.0,
+    {
+     "__vec": [
+      1197.38,
+      1107.0,
+      8506.95
+     ]
+    },
+    false,
+    21.0,
+    8506.95
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    44.0,
+    {
+     "__vec": [
+      1218.3,
+      1102.47,
+      8329.67
+     ]
+    },
+    false,
+    22.0,
+    8329.67
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    45.0,
+    {
+     "__vec": [
+      1234.3,
+      1046.81,
+      8178.04
+     ]
+    },
+    false,
+    22.0,
+    8178.04
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    46.0,
+    {
+     "__vec": [
+      1243.37,
+      1021.98,
+      8034.94
+     ]
+    },
+    false,
+    23.0,
+    8034.94
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    47.0,
+    {
+     "__vec": [
+      1247.56,
+      1028.03,
+      7820.97
+     ]
+    },
+    false,
+    23.0,
+    7820.97
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    48.0,
+    {
+     "__vec": [
+      1251.55,
+      1048.06,
+      7612.14
+     ]
+    },
+    false,
+    24.0,
+    7612.14
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    49.0,
+    {
+     "__vec": [
+      1255.4,
+      1153.45,
+      7382.13
+     ]
+    },
+    false,
+    24.0,
+    7382.13
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    50.0,
+    {
+     "__vec": [
+      1257.4,
+      1170.4,
+      7128.73
+     ]
+    },
+    false,
+    25.0,
+    7128.73
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    51.0,
+    {
+     "__vec": [
+      1258.95,
+      1170.84,
+      6886.71
+     ]
+    },
+    false,
+    25.0,
+    6886.71
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    52.0,
+    {
+     "__vec": [
+      1260.86,
+      1171.39,
+      6590.77
+     ]
+    },
+    false,
+    25.0,
+    6590.77
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    53.0,
+    {
+     "__vec": [
+      1253.74,
+      1408.0,
+      7481.32
+     ]
+    },
+    false,
+    3.0,
+    7481.32
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    54.0,
+    {
+     "__vec": [
+      1256.72,
+      1648.1,
+      7234.81
+     ]
+    },
+    false,
+    4.0,
+    7234.81
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    55.0,
+    {
+     "__vec": [
+      1258.08,
+      1648.3,
+      7022.54
+     ]
+    },
+    false,
+    4.0,
+    7022.54
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    56.0,
+    {
+     "__vec": [
+      1259.37,
+      1648.48,
+      6821.98
+     ]
+    },
+    false,
+    4.0,
+    6821.98
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    57.0,
+    {
+     "__vec": [
+      1260.38,
+      1648.63,
+      6665.56
+     ]
+    },
+    false,
+    4.0,
+    6665.56
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    58.0,
+    {
+     "__vec": [
+      1261.94,
+      1648.85,
+      6423.09
+     ]
+    },
+    false,
+    4.0,
+    6423.09
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    59.0,
+    {
+     "__vec": [
+      1262.67,
+      1171.91,
+      6309.67
+     ]
+    },
+    false,
+    25.0,
+    6309.67
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    60.0,
+    {
+     "__vec": [
+      1263.0,
+      1408.0,
+      6081.67
+     ]
+    },
+    false,
+    5.0,
+    6081.67
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    61.0,
+    {
+     "__vec": [
+      1263.0,
+      1063.15,
+      6034.77
+     ]
+    },
+    false,
+    26.0,
+    6034.77
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    62.0,
+    {
+     "__vec": [
+      1263.0,
+      1031.36,
+      5792.95
+     ]
+    },
+    false,
+    27.0,
+    5792.95
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    63.0,
+    {
+     "__vec": [
+      1263.0,
+      1028.0,
+      5561.27
+     ]
+    },
+    false,
+    27.0,
+    5561.27
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    64.0,
+    {
+     "__vec": [
+      1263.17,
+      1100.0,
+      5352.68
+     ]
+    },
+    false,
+    29.0,
+    5352.68
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    65.0,
+    {
+     "__vec": [
+      1281.99,
+      1100.0,
+      4984.84
+     ]
+    },
+    false,
+    29.0,
+    4984.84
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    66.0,
+    {
+     "__vec": [
+      1294.04,
+      1100.0,
+      4749.27
+     ]
+    },
+    false,
+    29.0,
+    4749.27
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    67.0,
+    {
+     "__vec": [
+      1310.21,
+      1100.0,
+      4433.19
+     ]
+    },
+    false,
+    29.0,
+    4433.19
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    68.0,
+    {
+     "__vec": [
+      1334.85,
+      1102.83,
+      4185.09
+     ]
+    },
+    false,
+    30.0,
+    4185.09
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    69.0,
+    {
+     "__vec": [
+      1367.86,
+      1107.32,
+      3909.78
+     ]
+    },
+    false,
+    30.0,
+    3909.78
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    70.0,
+    {
+     "__vec": [
+      1409.76,
+      1113.02,
+      3560.41
+     ]
+    },
+    false,
+    30.0,
+    3560.41
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    71.0,
+    {
+     "__vec": [
+      1441.7,
+      1147.82,
+      3374.9
+     ]
+    },
+    false,
+    31.0,
+    3374.9
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    72.0,
+    {
+     "__vec": [
+      1534.96,
+      1177.0,
+      3028.14
+     ]
+    },
+    false,
+    32.0,
+    3028.14
+   ],
+   "method": "AddStartPos"
+  }
+ ]
+}

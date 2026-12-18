@@ -1,0 +1,1501 @@
+{
+ "lines": [
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    4350.0,
+    240.0,
+    0.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 0.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    -900.0,
+    240.0,
+    0.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 0
+  },
+  {
+   "BEFORE_LINE": -1.0,
+   "CAMERA_INDEX": null,
+   "CAN_DOWN": true,
+   "CAN_PASS": true,
+   "CLIFF_HEIGHT": 0.0,
+   "DUST_TYPE": 0,
+   "ENABLE": null,
+   "ENABLE_WALL_JUMP": false,
+   "END_POS": [
+    4350.0,
+    1480.0,
+    0.0
+   ],
+   "FOOT_DUST_NAME": "",
+   "FORCE_CHANGE_COLOR": false,
+   "IS_UNDERWATER": false,
+   "JUMP_SPEED_X": 0.0,
+   "JUMP_SPEED_Y": 0.0,
+   "LINE_DEPTH": 0,
+   "LINE_NUM": 1.0,
+   "LINE_SET": 0.0,
+   "LINE_TYPE": 0.0,
+   "MONSTER_ALLOWED": true,
+   "NEXT_LINE": -1.0,
+   "OTHER_ROAD_UP": false,
+   "POTAL_GROUP": 0.0,
+   "SPEED": 0.0,
+   "START_POS": [
+    -900.0,
+    1480.0,
+    0.0
+   ],
+   "STOP_FACTOR": 1.0,
+   "TELEPORT_LINE": null,
+   "TEMP_LINE_MAP": false,
+   "TRIGGER_ID": null,
+   "TRIGGER_ON_LINE": true,
+   "UNDERWATER_ANIMSPEED": 0.9,
+   "UNDERWATER_BUOYANCY": 0.6,
+   "UNDERWATER_HEIGHT": 0.0,
+   "UNDERWATER_RESISTANCE": 0.8,
+   "UNDERWATER_VARIANCEOXYEN": -1.0,
+   "UNIT_COLOR_B": 0.0,
+   "UNIT_COLOR_G": 0.0,
+   "UNIT_COLOR_R": 0.0,
+   "_ordinal": 1
+  }
+ ],
+ "other": [
+  {
+   "args": [
+    240.0,
+    null
+   ],
+   "method": "SetLandHeight"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      -674.37,
+      240.0,
+      0.0
+     ]
+    },
+    true,
+    0.0,
+    0.0
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      -351.842,
+      240.0,
+      0.0
+     ]
+    },
+    true,
+    0.0,
+    0.0
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      -812.596,
+      240.0,
+      0.0
+     ]
+    },
+    true,
+    0.0,
+    0.0
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    true,
+    {
+     "__vec": [
+      -514.878,
+      240.0,
+      0.0
+     ]
+    },
+    true,
+    0.0,
+    0.0
+   ],
+   "method": "SetTeamStartPos"
+  },
+  {
+   "args": [
+    1.0,
+    {
+     "__vec": [
+      -71.8455,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    2.0,
+    {
+     "__vec": [
+      48.6588,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    3.0,
+    {
+     "__vec": [
+      190.43,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    4.0,
+    {
+     "__vec": [
+      310.934,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    5.0,
+    {
+     "__vec": [
+      424.351,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    6.0,
+    {
+     "__vec": [
+      566.123,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    7.0,
+    {
+     "__vec": [
+      693.714,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    8.0,
+    {
+     "__vec": [
+      803.587,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    9.0,
+    {
+     "__vec": [
+      910.41,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    10.0,
+    {
+     "__vec": [
+      1040.82,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    11.0,
+    {
+     "__vec": [
+      1157.73,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    12.0,
+    {
+     "__vec": [
+      1274.65,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    13.0,
+    {
+     "__vec": [
+      1396.05,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    14.0,
+    {
+     "__vec": [
+      1512.97,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    15.0,
+    {
+     "__vec": [
+      1634.38,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    16.0,
+    {
+     "__vec": [
+      1760.28,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    17.0,
+    {
+     "__vec": [
+      1895.18,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    18.0,
+    {
+     "__vec": [
+      2030.08,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    19.0,
+    {
+     "__vec": [
+      2155.99,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    20.0,
+    {
+     "__vec": [
+      2263.91,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    21.0,
+    {
+     "__vec": [
+      2416.8,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    22.0,
+    {
+     "__vec": [
+      2524.72,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    23.0,
+    {
+     "__vec": [
+      2637.13,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    24.0,
+    {
+     "__vec": [
+      2749.55,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    25.0,
+    {
+     "__vec": [
+      2920.43,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    26.0,
+    {
+     "__vec": [
+      3059.82,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    27.0,
+    {
+     "__vec": [
+      3226.19,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    28.0,
+    {
+     "__vec": [
+      3320.62,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    29.0,
+    {
+     "__vec": [
+      3435.87,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    30.0,
+    {
+     "__vec": [
+      3561.78,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    31.0,
+    {
+     "__vec": [
+      3656.22,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    32.0,
+    {
+     "__vec": [
+      3773.14,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    33.0,
+    {
+     "__vec": [
+      3890.06,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    34.0,
+    {
+     "__vec": [
+      4006.98,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    35.0,
+    {
+     "__vec": [
+      4119.41,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    36.0,
+    {
+     "__vec": [
+      4276.8,
+      240.0,
+      0.0
+     ]
+    },
+    false,
+    0.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    37.0,
+    {
+     "__vec": [
+      -840.673,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    38.0,
+    {
+     "__vec": [
+      -728.253,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    39.0,
+    {
+     "__vec": [
+      -629.323,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    40.0,
+    {
+     "__vec": [
+      -521.399,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    41.0,
+    {
+     "__vec": [
+      -431.463,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    42.0,
+    {
+     "__vec": [
+      -332.533,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    43.0,
+    {
+     "__vec": [
+      -229.106,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    44.0,
+    {
+     "__vec": [
+      -103.196,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    45.0,
+    {
+     "__vec": [
+      18.2181,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    46.0,
+    {
+     "__vec": [
+      126.142,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    47.0,
+    {
+     "__vec": [
+      261.046,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    48.0,
+    {
+     "__vec": [
+      373.466,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    49.0,
+    {
+     "__vec": [
+      485.887,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    50.0,
+    {
+     "__vec": [
+      602.804,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    51.0,
+    {
+     "__vec": [
+      697.237,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    52.0,
+    {
+     "__vec": [
+      814.154,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    53.0,
+    {
+     "__vec": [
+      922.078,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    54.0,
+    {
+     "__vec": [
+      1021.01,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    55.0,
+    {
+     "__vec": [
+      1124.43,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    56.0,
+    {
+     "__vec": [
+      1259.34,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    57.0,
+    {
+     "__vec": [
+      1371.76,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    58.0,
+    {
+     "__vec": [
+      1475.19,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    59.0,
+    {
+     "__vec": [
+      1579.59,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    60.0,
+    {
+     "__vec": [
+      1678.52,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    61.0,
+    {
+     "__vec": [
+      1795.44,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    62.0,
+    {
+     "__vec": [
+      1907.86,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    63.0,
+    {
+     "__vec": [
+      2002.29,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    64.0,
+    {
+     "__vec": [
+      2137.19,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    65.0,
+    {
+     "__vec": [
+      2227.13,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    66.0,
+    {
+     "__vec": [
+      2335.05,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    67.0,
+    {
+     "__vec": [
+      2429.49,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    68.0,
+    {
+     "__vec": [
+      2519.42,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    69.0,
+    {
+     "__vec": [
+      2622.85,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    70.0,
+    {
+     "__vec": [
+      2712.79,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    71.0,
+    {
+     "__vec": [
+      2811.72,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    72.0,
+    {
+     "__vec": [
+      2928.63,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    73.0,
+    {
+     "__vec": [
+      3027.56,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    74.0,
+    {
+     "__vec": [
+      3137.2,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    75.0,
+    {
+     "__vec": [
+      3276.6,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    76.0,
+    {
+     "__vec": [
+      3375.53,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    77.0,
+    {
+     "__vec": [
+      3501.43,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    78.0,
+    {
+     "__vec": [
+      3645.32,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    79.0,
+    {
+     "__vec": [
+      3811.7,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    80.0,
+    {
+     "__vec": [
+      3933.1,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    81.0,
+    {
+     "__vec": [
+      4045.52,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    82.0,
+    {
+     "__vec": [
+      4153.45,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  },
+  {
+   "args": [
+    83.0,
+    {
+     "__vec": [
+      4283.84,
+      1480.0,
+      0.0
+     ]
+    },
+    false,
+    1.0,
+    0.0
+   ],
+   "method": "AddStartPos"
+  }
+ ]
+}

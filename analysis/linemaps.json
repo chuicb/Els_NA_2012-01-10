@@ -1,0 +1,2660 @@
+[
+ {
+  "archive": "data040",
+  "script": "data040/ARCADE_NEW_STAGE_REST_LineMap.lua",
+  "lines": 1,
+  "other_calls": 14
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_Ship_s1_linemap.lua",
+  "lines": 31,
+  "other_calls": 46
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_Ship_s2_linemap.lua",
+  "lines": 25,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_Ship_s4_linemap.lua",
+  "lines": 26,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_Ship_s5_linemap.lua",
+  "lines": 9,
+  "other_calls": 36
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_Ship_s6_linemap.lua",
+  "lines": 8,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Battle_Air_ship_s3_linemap.lua",
+  "lines": 82,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage1_linemap.lua",
+  "lines": 15,
+  "other_calls": 54
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage2A_linemap.lua",
+  "lines": 29,
+  "other_calls": 100
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage2_1A_linemap.lua",
+  "lines": 14,
+  "other_calls": 68
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage2_2A_linemap.lua",
+  "lines": 26,
+  "other_calls": 98
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage3A_linemap.lua",
+  "lines": 36,
+  "other_calls": 78
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Below_Tunnel_Stage4_linemap.lua",
+  "lines": 12,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Dungeon_Gate_LineMap.lua",
+  "lines": 1,
+  "other_calls": 8
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Boss_Linemap.lua",
+  "lines": 8,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Stage1_Linemap.lua",
+  "lines": 14,
+  "other_calls": 66
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Stage2_Linemap.lua",
+  "lines": 26,
+  "other_calls": 91
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Stage3_Linemap.lua",
+  "lines": 16,
+  "other_calls": 88
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Stage4_Linemap.lua",
+  "lines": 26,
+  "other_calls": 100
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Nasod_Factory_Stage5_Linemap.lua",
+  "lines": 31,
+  "other_calls": 95
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_Stage2-1A_linemap.lua",
+  "lines": 26,
+  "other_calls": 102
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_Stage2B_linemap.lua",
+  "lines": 27,
+  "other_calls": 112
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_Stage3_linemap.lua",
+  "lines": 5,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_stage1_linemap.lua",
+  "lines": 35,
+  "other_calls": 97
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_stage2-1B_linemap.lua",
+  "lines": 53,
+  "other_calls": 133
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_stage2_linemap.lua",
+  "lines": 27,
+  "other_calls": 103
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Recycle_stage4_linemap.lua",
+  "lines": 5,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Stage2-1A_linemap.lua",
+  "lines": 25,
+  "other_calls": 106
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Stage2B_linemap.lua",
+  "lines": 26,
+  "other_calls": 122
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_Stage3_linemap.lua",
+  "lines": 5,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_stage1_linemap.lua",
+  "lines": 31,
+  "other_calls": 111
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_stage2-1B_linemap.lua",
+  "lines": 41,
+  "other_calls": 124
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_stage2_linemap.lua",
+  "lines": 27,
+  "other_calls": 123
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Plain_stage4_linemap.lua",
+  "lines": 6,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Secret_S1_linemap.lua",
+  "lines": 23,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Secret_S2_linemap.lua",
+  "lines": 14,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Secret_S3_linemap.lua",
+  "lines": 41,
+  "other_calls": 100
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Secret_S4_linemap.lua",
+  "lines": 14,
+  "other_calls": 79
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_Secret_S5_Boss_linemap.lua",
+  "lines": 11,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_Boss_Stage_linemap.lua",
+  "lines": 43,
+  "other_calls": 59
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S1_Middle_linemap.lua",
+  "lines": 3,
+  "other_calls": 10
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S1_linemap.lua",
+  "lines": 38,
+  "other_calls": 203
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S2_Middle_linemap.lua",
+  "lines": 3,
+  "other_calls": 11
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S2_linemap.lua",
+  "lines": 39,
+  "other_calls": 201
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S3_Middle_linemap.lua",
+  "lines": 3,
+  "other_calls": 10
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S3_linemap.lua",
+  "lines": 33,
+  "other_calls": 172
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S4_Middle_linemap.lua",
+  "lines": 3,
+  "other_calls": 11
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Altera_core_S4_linemap.lua",
+  "lines": 35,
+  "other_calls": 200
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage01_Linemap.lua",
+  "lines": 11,
+  "other_calls": 32
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage02_Linemap.lua",
+  "lines": 19,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage03-1_Linemap.lua",
+  "lines": 8,
+  "other_calls": 109
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage03_Linemap.lua",
+  "lines": 7,
+  "other_calls": 38
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage04_Linemap.lua",
+  "lines": 15,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage05-1_Linemap.lua",
+  "lines": 8,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage05_Linemap.lua",
+  "lines": 17,
+  "other_calls": 44
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage06_Linemap.lua",
+  "lines": 18,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage07_linemap.lua",
+  "lines": 17,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage08_Linemap.lua",
+  "lines": 17,
+  "other_calls": 33
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage09_Linemap.lua",
+  "lines": 11,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage10_linemap.lua",
+  "lines": 15,
+  "other_calls": 69
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage11_Linemap.lua",
+  "lines": 16,
+  "other_calls": 72
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage12_Linemap.lua",
+  "lines": 8,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage13_Linemap.lua",
+  "lines": 16,
+  "other_calls": 72
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage14_Linemap.lua",
+  "lines": 24,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage15_Linemap.lua",
+  "lines": 33,
+  "other_calls": 73
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage30_Linemap.lua",
+  "lines": 12,
+  "other_calls": 56
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage31_Linemap.lua",
+  "lines": 2,
+  "other_calls": 88
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage32_Linemap.lua",
+  "lines": 9,
+  "other_calls": 110
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage33_Linemap.lua",
+  "lines": 8,
+  "other_calls": 51
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage34_Linemap.lua",
+  "lines": 4,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Elder_Stage35_Linemap.lua",
+  "lines": 5,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage01-2_Linemap.lua",
+  "lines": 5,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage01_1_Linemap.lua",
+  "lines": 5,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage01_Linemap.lua",
+  "lines": 5,
+  "other_calls": 37
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage02_Linemap.lua",
+  "lines": 9,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage03_Linemap.lua",
+  "lines": 10,
+  "other_calls": 50
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage04_Linemap.lua",
+  "lines": 7,
+  "other_calls": 37
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage05_Linemap.lua",
+  "lines": 8,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage06_Linemap.lua",
+  "lines": 6,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage07_Linemap.lua",
+  "lines": 8,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage08-1_Linemap.lua",
+  "lines": 11,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage08_Linemap.lua",
+  "lines": 11,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage09_Linemap.lua",
+  "lines": 26,
+  "other_calls": 35
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage10_linemap.lua",
+  "lines": 15,
+  "other_calls": 70
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage11_linemap.lua",
+  "lines": 16,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage12_linemap.lua",
+  "lines": 14,
+  "other_calls": 83
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage13_Linemap.lua",
+  "lines": 8,
+  "other_calls": 46
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage14_Linemap.lua",
+  "lines": 10,
+  "other_calls": 17
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage15_Linemap.lua",
+  "lines": 17,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage16_Linemap.lua",
+  "lines": 16,
+  "other_calls": 72
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage17_Linemap.lua",
+  "lines": 5,
+  "other_calls": 7
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage18_Linemap.lua",
+  "lines": 16,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage19_Linemap.lua",
+  "lines": 5,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage20_Linemap.lua",
+  "lines": 11,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage21_Linemap.lua",
+  "lines": 24,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage22_Linemap.lua",
+  "lines": 2,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Arcade_Ruben_Stage23_Linemap.lua",
+  "lines": 10,
+  "other_calls": 30
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Pvpmap_linemap.lua",
+  "lines": 39,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage1_linemap.lua",
+  "lines": 18,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage2A_linemap.lua",
+  "lines": 106,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage2B_linemap.lua",
+  "lines": 26,
+  "other_calls": 39
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage2_1A_linemap.lua",
+  "lines": 24,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage2_1B_linemap.lua",
+  "lines": 16,
+  "other_calls": 39
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage3A_linemap.lua",
+  "lines": 26,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_Stage4_linemap.lua",
+  "lines": 65,
+  "other_calls": 44
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Air_Ship_stage5_linemap.lua",
+  "lines": 9,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Altera_Dungeon_Gate_LineMap.lua",
+  "lines": 9,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Canyon_Stage3-1A_linemap.lua",
+  "lines": 69,
+  "other_calls": 66
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Canyon_Stage3A_linemap.lua",
+  "lines": 34,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Canyon_Stage4_linemap.lua",
+  "lines": 42,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage1_linemap.lua",
+  "lines": 72,
+  "other_calls": 66
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage2-1A_linemap.lua",
+  "lines": 40,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage2A_linemap.lua",
+  "lines": 38,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage3-1A_linemap.lua",
+  "lines": 69,
+  "other_calls": 70
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage3A_linemap.lua",
+  "lines": 34,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Night_Stage4_linemap.lua",
+  "lines": 42,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_PvpMap_linemap.lua",
+  "lines": 57,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage1_linemap.lua",
+  "lines": 72,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage2-1A_linemap.lua",
+  "lines": 40,
+  "other_calls": 40
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage2A_linemap.lua",
+  "lines": 38,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage3-1A_linemap.lua",
+  "lines": 69,
+  "other_calls": 66
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage3A_linemap.lua",
+  "lines": 34,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Besma_Lake_Stage4_linemap.lua",
+  "lines": 42,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage1_linemap.lua",
+  "lines": 34,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage2-1B_linemap.lua",
+  "lines": 53,
+  "other_calls": 81
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage2-1_linemap.lua",
+  "lines": 23,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage2_linemap.lua",
+  "lines": 14,
+  "other_calls": 42
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage3_linemap.lua",
+  "lines": 16,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Nest_Stage4_linemap.lua",
+  "lines": 46,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Canyon_Stage2-1A_linemap.lua",
+  "lines": 53,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Canyon_Stage2-1B_linemap.lua",
+  "lines": 30,
+  "other_calls": 71
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Canyon_Stage2B_linemap.lua",
+  "lines": 23,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Canyon_Stage3_linemap.lua",
+  "lines": 125,
+  "other_calls": 67
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Canyon_Stage4_linemap.lua",
+  "lines": 7,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage1_linemap.lua",
+  "lines": 37,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage2-1A_linemap.lua",
+  "lines": 53,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage2-1B_linemap.lua",
+  "lines": 30,
+  "other_calls": 71
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage2A_linemap.lua",
+  "lines": 30,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage2B_linemap.lua",
+  "lines": 23,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage3_linemap.lua",
+  "lines": 125,
+  "other_calls": 67
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Dragon_Road_Stage4_linemap.lua",
+  "lines": 7,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Hell_Boss_Linemap.lua",
+  "lines": 7,
+  "other_calls": 13
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Hell_Extra_Stage2_Linemap.lua",
+  "lines": 43,
+  "other_calls": 101
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Hell_Stage1_Linemap.lua",
+  "lines": 15,
+  "other_calls": 40
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Hell_Stage2_linemap.lua",
+  "lines": 45,
+  "other_calls": 104
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Hell_Stage3-1_Linemap.lua",
+  "lines": 33,
+  "other_calls": 77
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Peita_Dungeon_Gate_LineMap.lua",
+  "lines": 2,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_Boss_Linemap.lua",
+  "lines": 46,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_Hell_Extral_S5_Linemap.lua",
+  "lines": 37,
+  "other_calls": 100
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S1_Linemap.lua",
+  "lines": 46,
+  "other_calls": 90
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S2-1_Linemap.lua",
+  "lines": 40,
+  "other_calls": 50
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S2_Linemap.lua",
+  "lines": 18,
+  "other_calls": 37
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S3-1_Linemap.lua",
+  "lines": 26,
+  "other_calls": 38
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S3_Linemap.lua",
+  "lines": 31,
+  "other_calls": 46
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S4_Linemap.lua",
+  "lines": 29,
+  "other_calls": 59
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S5_Linemap.lua",
+  "lines": 35,
+  "other_calls": 61
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S6_Linemap.lua",
+  "lines": 16,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Secret_S7_Linemap.lua",
+  "lines": 37,
+  "other_calls": 66
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_Village_Linemap.lua",
+  "lines": 123,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_Mine_s2_1A_linemap.lua",
+  "lines": 16,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine2_s1_linemap.lua",
+  "lines": 17,
+  "other_calls": 46
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine2_s2A_linemap.lua",
+  "lines": 29,
+  "other_calls": 58
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine2_s2_1A_linemap.lua",
+  "lines": 16,
+  "other_calls": 50
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine2_s2_2A_linemap.lua",
+  "lines": 25,
+  "other_calls": 59
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine2_s3A_linemap.lua",
+  "lines": 16,
+  "other_calls": 50
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine_s1_linemap.lua",
+  "lines": 17,
+  "other_calls": 42
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine_s2A_linemap.lua",
+  "lines": 29,
+  "other_calls": 58
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine_s2_2A_linemap.lua",
+  "lines": 25,
+  "other_calls": 57
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Besma_besma_mine_s3A_linemap.lua",
+  "lines": 16,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/DEFENCE_EVENT1_STAGE1_LineMap.lua",
+  "lines": 88,
+  "other_calls": 32
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Deffence_Expert_LineMap.lua",
+  "lines": 92,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Deffence_Hard_LineMap.lua",
+  "lines": 50,
+  "other_calls": 22
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Deffence_Normal_LineMap.lua",
+  "lines": 29,
+  "other_calls": 14
+ },
+ {
+  "archive": "data040",
+  "script": "data040/ElTreeDown_LineMap.lua",
+  "lines": 30,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/ElTutorial_LineMap.lua",
+  "lines": 5,
+  "other_calls": 13
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Cave_Stage1_LineMap.lua",
+  "lines": 17,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Cave_Stage2_LineMap.lua",
+  "lines": 13,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Cave_Stage3_LineMap.lua",
+  "lines": 23,
+  "other_calls": 76
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Cave_Stage4_LineMap.lua",
+  "lines": 16,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Cave_Stage5_LineMap.lua",
+  "lines": 6,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Stage1_LineMap.lua",
+  "lines": 11,
+  "other_calls": 42
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Stage2_LineMap.lua",
+  "lines": 23,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Stage3_LineMap.lua",
+  "lines": 4,
+  "other_calls": 23
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Extra_Stage4_LineMap.lua",
+  "lines": 6,
+  "other_calls": 19
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Gate_Henir_Stage2_LineMap.lua",
+  "lines": 3,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Gate_Stage1_LineMap.lua",
+  "lines": 4,
+  "other_calls": 62
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Gate_Stage2_LineMap.lua",
+  "lines": 21,
+  "other_calls": 17
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage1_Linemap.lua",
+  "lines": 19,
+  "other_calls": 23
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage2-1_LineMap.lua",
+  "lines": 39,
+  "other_calls": 38
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage2_LineMap.lua",
+  "lines": 11,
+  "other_calls": 73
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage3-1_LineMap.lua",
+  "lines": 22,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage3_LineMap.lua",
+  "lines": 48,
+  "other_calls": 73
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Main_Stage4_LineMap.lua",
+  "lines": 32,
+  "other_calls": 29
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Monkey_Stage1_LineMap.lua",
+  "lines": 13,
+  "other_calls": 46
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Monkey_Stage2_LineMap.lua",
+  "lines": 13,
+  "other_calls": 43
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_Monkey_Stage3_LineMap.lua",
+  "lines": 8,
+  "other_calls": 40
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage1-1B_LineMap.lua",
+  "lines": 24,
+  "other_calls": 53
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage1-1B_Mirror_LineMap.lua",
+  "lines": 24,
+  "other_calls": 58
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage1-1_LineMap.lua",
+  "lines": 24,
+  "other_calls": 53
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage1_LineMap.lua",
+  "lines": 26,
+  "other_calls": 73
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage2-1B_LineMap.lua",
+  "lines": 47,
+  "other_calls": 76
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage2-1_LineMap.lua",
+  "lines": 22,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage2-1_Mirror_LineMap.lua",
+  "lines": 22,
+  "other_calls": 53
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage2B_LineMap.lua",
+  "lines": 14,
+  "other_calls": 55
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage2_LineMap.lua",
+  "lines": 18,
+  "other_calls": 62
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_North_Stage3_LineMap.lua",
+  "lines": 3,
+  "other_calls": 16
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_West_Stage1-1_LineMap.lua",
+  "lines": 11,
+  "other_calls": 57
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_West_Stage1_LineMap.lua",
+  "lines": 8,
+  "other_calls": 68
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_West_Stage2-1_LineMap.lua",
+  "lines": 24,
+  "other_calls": 71
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_West_Stage2_LineMap.lua",
+  "lines": 10,
+  "other_calls": 70
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Forest_West_Stage3_LineMap.lua",
+  "lines": 4,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/El_Tree_Main_Test_Dungeon_linemap.lua",
+  "lines": 16,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage1_linemap.lua",
+  "lines": 21,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage2B_linemap.lua",
+  "lines": 48,
+  "other_calls": 58
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage2_1A_linemap.lua",
+  "lines": 22,
+  "other_calls": 54
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage2_1B_linemap.lua",
+  "lines": 22,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage3A_linemap.lua",
+  "lines": 19,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage3B_linemap.lua",
+  "lines": 19,
+  "other_calls": 44
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage3_1A_linemap.lua",
+  "lines": 30,
+  "other_calls": 68
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Below_Passage_stage4_linemap.lua",
+  "lines": 14,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Benders_Cave_Stage1-1_LineMap.lua",
+  "lines": 27,
+  "other_calls": 83
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Benders_Cave_Stage1_LineMap.lua",
+  "lines": 18,
+  "other_calls": 98
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Benders_Cave_Stage2-1_LineMap.lua",
+  "lines": 33,
+  "other_calls": 77
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Benders_Cave_Stage2_LineMap.lua",
+  "lines": 18,
+  "other_calls": 83
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Benders_Cave_Stage3_LineMap.lua",
+  "lines": 26,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage1-1A_LineMap.lua",
+  "lines": 16,
+  "other_calls": 74
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage1-1B_linemap.lua",
+  "lines": 14,
+  "other_calls": 57
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage1_LineMap.lua",
+  "lines": 19,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage2-1A_linemap.lua",
+  "lines": 17,
+  "other_calls": 70
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage2-1B_Linemap.lua",
+  "lines": 23,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage2A_LineMap.lua",
+  "lines": 22,
+  "other_calls": 67
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage2B_LineMap.lua",
+  "lines": 20,
+  "other_calls": 75
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage3_LineMap.lua",
+  "lines": 6,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Druid_Forest_Stage_Pvp_Linemap.lua",
+  "lines": 23,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Dungeon_Gate_LineMap.lua",
+  "lines": 9,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Extra_Cave_Stage1_Linemap.lua",
+  "lines": 17,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Extra_Cave_Stage2_Linemap.lua",
+  "lines": 17,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Nature_Cave_Stage1-1_LineMap.lua",
+  "lines": 18,
+  "other_calls": 51
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Nature_Cave_Stage1_LineMap.lua",
+  "lines": 37,
+  "other_calls": 81
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Nature_Cave_Stage2-1_LineMap.lua",
+  "lines": 31,
+  "other_calls": 57
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Nature_Cave_Stage2_LineMap.lua",
+  "lines": 14,
+  "other_calls": 42
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Nature_Cave_Stage3_LineMap.lua",
+  "lines": 6,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Secret_Boss_Linemap.lua",
+  "lines": 9,
+  "other_calls": 23
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Secret_Stage4_Linemap.lua",
+  "lines": 16,
+  "other_calls": 36
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage1_1_LineMap.lua",
+  "lines": 85,
+  "other_calls": 83
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage1_LineMap.lua",
+  "lines": 17,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage2_1_LineMap.lua",
+  "lines": 110,
+  "other_calls": 73
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage2_LineMap.lua",
+  "lines": 86,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage3_LineMap.lua",
+  "lines": 62,
+  "other_calls": 85
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Center_Stage4_LineMap.lua",
+  "lines": 9,
+  "other_calls": 23
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Event_Boss_Linemap.lua",
+  "lines": 5,
+  "other_calls": 22
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Event_Stage1_Linemap.lua",
+  "lines": 62,
+  "other_calls": 85
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Lab_Stage1_LineMap.lua",
+  "lines": 17,
+  "other_calls": 49
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Lab_Stage2_LineMap.lua",
+  "lines": 9,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Lab_Stage3_LineMap.lua",
+  "lines": 110,
+  "other_calls": 78
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Lab_Stage4_linemap.lua",
+  "lines": 30,
+  "other_calls": 68
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Lab_Stage5_linemap.lua",
+  "lines": 11,
+  "other_calls": 24
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage1_1_LineMap.lua",
+  "lines": 65,
+  "other_calls": 84
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage1_LineMap.lua",
+  "lines": 17,
+  "other_calls": 49
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage2_1_LineMap.lua",
+  "lines": 117,
+  "other_calls": 92
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage2_LineMap.lua",
+  "lines": 84,
+  "other_calls": 82
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage3_LineMap.lua",
+  "lines": 57,
+  "other_calls": 69
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_Wally_Castle_Roof_Stage4_LineMap.lua",
+  "lines": 9,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_below_Passage_stage3_1B_linemap.lua",
+  "lines": 30,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Elder_below_passage_stage2A_linemap.lua",
+  "lines": 48,
+  "other_calls": 50
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage1_Linemap.lua",
+  "lines": 19,
+  "other_calls": 65
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage2_Linemap.lua",
+  "lines": 14,
+  "other_calls": 57
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage3_Linemap.lua",
+  "lines": 16,
+  "other_calls": 74
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage4_Linemap.lua",
+  "lines": 23,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage5_Linemap.lua",
+  "lines": 20,
+  "other_calls": 75
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage6_Linemap.lua",
+  "lines": 6,
+  "other_calls": 21
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Event_Halloween_Stage_Boss_Linemap.lua",
+  "lines": 6,
+  "other_calls": 29
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Battle_Ship_Stage_Linemap.lua",
+  "lines": 15,
+  "other_calls": 19
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Cave_Of_Magmanta_Boss_Stage_Linemap.lua",
+  "lines": 5,
+  "other_calls": 29
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Cave_Of_Magmanta_Stage1_LineMap.lua",
+  "lines": 41,
+  "other_calls": 112
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Cave_Of_Magmanta_Stage2_LineMap.lua",
+  "lines": 38,
+  "other_calls": 91
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Cave_Of_Magmanta_Stage3_LineMap.lua",
+  "lines": 47,
+  "other_calls": 114
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Cave_Of_Magmanta_Stage4_LineMap.lua",
+  "lines": 19,
+  "other_calls": 102
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Dungeon_Gate_linemap.lua",
+  "lines": 5,
+  "other_calls": 5
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Boss_Stage_Linemap.lua",
+  "lines": 7,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Stage1_LineMap.lua",
+  "lines": 29,
+  "other_calls": 89
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Stage2_LineMap.lua",
+  "lines": 43,
+  "other_calls": 101
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Stage3_LineMap.lua",
+  "lines": 21,
+  "other_calls": 79
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Stage4_LineMap.lua",
+  "lines": 6,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Hall_Stage5_LineMap.lua",
+  "lines": 23,
+  "other_calls": 81
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Boss_Stage_LineMap.lua",
+  "lines": 7,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage1_LineMap.lua",
+  "lines": 29,
+  "other_calls": 81
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage2_1_LineMap.lua",
+  "lines": 42,
+  "other_calls": 95
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage2_LineMap.lua",
+  "lines": 42,
+  "other_calls": 91
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage3_1_LineMap.lua",
+  "lines": 55,
+  "other_calls": 115
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage3_LineMap.lua",
+  "lines": 34,
+  "other_calls": 114
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Frozen_Water_Temple_Stage4_LineMap.lua",
+  "lines": 35,
+  "other_calls": 80
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Stage1_LineMap.lua",
+  "lines": 26,
+  "other_calls": 100
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Stage2_LineMap.lua",
+  "lines": 33,
+  "other_calls": 78
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Stage3_1_LineMap.lua",
+  "lines": 34,
+  "other_calls": 64
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Stage3_LineMap.lua",
+  "lines": 43,
+  "other_calls": 122
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Stage_Boss_LineMap.lua",
+  "lines": 4,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Underwater_Stage1_LineMap.lua",
+  "lines": 36,
+  "other_calls": 94
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Underwater_Stage2_LineMap.lua",
+  "lines": 23,
+  "other_calls": 85
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Underwater_Stage3_LineMap.lua",
+  "lines": 27,
+  "other_calls": 96
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Underwater_Stage4_LineMap.lua",
+  "lines": 25,
+  "other_calls": 70
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Resiam_Underwater_Stage_Boss_LineMap.lua",
+  "lines": 19,
+  "other_calls": 29
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_BossStage_LineMap.lua",
+  "lines": 6,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage1_LineMap.lua",
+  "lines": 36,
+  "other_calls": 118
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage2_LineMap.lua",
+  "lines": 15,
+  "other_calls": 82
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage3_LineMap.lua",
+  "lines": 83,
+  "other_calls": 52
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage4_LineMap.lua",
+  "lines": 28,
+  "other_calls": 109
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage5_LineMap.lua",
+  "lines": 10,
+  "other_calls": 9
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Core_Stage_Boss_LineMap.lua",
+  "lines": 3,
+  "other_calls": 9
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Stage1_LineMap.lua",
+  "lines": 25,
+  "other_calls": 83
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Stage2_LineMap.lua",
+  "lines": 29,
+  "other_calls": 84
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Stage3_LineMap.lua",
+  "lines": 24,
+  "other_calls": 110
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Hamel_Waterway_Stage4_LineMap.lua",
+  "lines": 25,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/LINEMAP_Altera_Village.lua",
+  "lines": 62,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/LineMap_Temp_World_Script.lua",
+  "lines": 57,
+  "other_calls": 2
+ },
+ {
+  "archive": "data040",
+  "script": "data040/LineMap_testcastle.lua",
+  "lines": 84,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Linemap_Besma_Secret_Boss.lua",
+  "lines": 8,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Linemap_Elder_village.lua",
+  "lines": 40,
+  "other_calls": 4
+ },
+ {
+  "archive": "data040",
+  "script": "data040/MonsterTestWorld_linemap.lua",
+  "lines": 20,
+  "other_calls": 17
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Air_Ship_Stage1_Linemap.lua",
+  "lines": 16,
+  "other_calls": 40
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Lake_Night_Stage1_linemap.lua",
+  "lines": 32,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Lake_Night_Stage2A_Linemap.lua",
+  "lines": 33,
+  "other_calls": 53
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Lake_Stage1_Linemap.lua",
+  "lines": 32,
+  "other_calls": 54
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Lake_Stage2A_Linemap.lua",
+  "lines": 33,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Mine_Stage2A_Linemap.lua",
+  "lines": 29,
+  "other_calls": 56
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Besma_Mine_Stage2_2A_Linemap.lua",
+  "lines": 15,
+  "other_calls": 35
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Nest_Stage1_Linemap.lua",
+  "lines": 20,
+  "other_calls": 68
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Nest_Stage2_1B_Linemap.lua",
+  "lines": 23,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage1_Linemap.lua",
+  "lines": 32,
+  "other_calls": 63
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage2A_Linemap.lua",
+  "lines": 23,
+  "other_calls": 75
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage2B_Linemap.lua",
+  "lines": 18,
+  "other_calls": 64
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage2_1A_Linemap.lua",
+  "lines": 50,
+  "other_calls": 71
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage2_1B_Linemap.lua",
+  "lines": 25,
+  "other_calls": 84
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Besma_Dragon_Road_Stage4_Linemap.lua",
+  "lines": 8,
+  "other_calls": 14
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Below_Passage_Stage3_1B_Linemap.lua",
+  "lines": 19,
+  "other_calls": 62
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Center_Stage1_1_Linemap.lua",
+  "lines": 45,
+  "other_calls": 102
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Center_Stage2_1_Linemap.lua",
+  "lines": 81,
+  "other_calls": 112
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Roof_Stage1_1_Linemap.lua",
+  "lines": 26,
+  "other_calls": 99
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Roof_Stage2_1_LineMap.lua",
+  "lines": 92,
+  "other_calls": 109
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Roof_Stage2_LineMap.lua",
+  "lines": 49,
+  "other_calls": 105
+ },
+ {
+  "archive": "data040",
+  "script": "data040/New_Elder_Wally_Castle_Roof_Stage3_Linemap.lua",
+  "lines": 34,
+  "other_calls": 90
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage1_LineMap.lua",
+  "lines": 25,
+  "other_calls": 93
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage2_1_Linemap.lua",
+  "lines": 96,
+  "other_calls": 189
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage2_2_Linemap.lua",
+  "lines": 121,
+  "other_calls": 215
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage2_3_Linemap.lua",
+  "lines": 19,
+  "other_calls": 64
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage3_LineMap.lua",
+  "lines": 98,
+  "other_calls": 170
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage4_LineMap.lua",
+  "lines": 23,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage5_LineMap.lua",
+  "lines": 11,
+  "other_calls": 55
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Chapel_Stage_Boss_LineMap.lua",
+  "lines": 1,
+  "other_calls": 14
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Alter_Stage1_Linemap.lua",
+  "lines": 33,
+  "other_calls": 140
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Alter_Stage2_Linemap.lua",
+  "lines": 35,
+  "other_calls": 127
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Alter_Stage3_Linemap.lua",
+  "lines": 48,
+  "other_calls": 103
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Alter_Stage4_Linemap.lua",
+  "lines": 56,
+  "other_calls": 61
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Alter_Stage_Boss_Linemap.lua",
+  "lines": 9,
+  "other_calls": 22
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage1_Linemap.lua",
+  "lines": 41,
+  "other_calls": 102
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage2_Linemap.lua",
+  "lines": 67,
+  "other_calls": 155
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage3_Linemap.lua",
+  "lines": 52,
+  "other_calls": 118
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage4_Linemap.lua",
+  "lines": 72,
+  "other_calls": 160
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage_Boss_Linemap.lua",
+  "lines": 4,
+  "other_calls": 27
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Offerings_Stage_Pvp_Linemap.lua",
+  "lines": 9,
+  "other_calls": 22
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Pvp_Linemap.lua",
+  "lines": 37,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Stage1_Linemap.lua",
+  "lines": 26,
+  "other_calls": 104
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Stage2_Linemap.lua",
+  "lines": 20,
+  "other_calls": 74
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Stage3_Linemap.lua",
+  "lines": 28,
+  "other_calls": 94
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Stage4_Linemap.lua",
+  "lines": 17,
+  "other_calls": 56
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Spiral_Corridor_Stage_Boss_Linemap.lua",
+  "lines": 8,
+  "other_calls": 16
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Tower_Heart_stage1_LineMap.lua",
+  "lines": 51,
+  "other_calls": 95
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Tower_Heart_stage2_LineMap.lua",
+  "lines": 54,
+  "other_calls": 82
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Tower_Heart_stage3_LineMap.lua",
+  "lines": 59,
+  "other_calls": 79
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Tower_Heart_stage_Boss_LineMap.lua",
+  "lines": 7,
+  "other_calls": 10
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Under_Garden_Stage1_Linemap.lua",
+  "lines": 63,
+  "other_calls": 146
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Under_Garden_Stage2_Linemap.lua",
+  "lines": 7,
+  "other_calls": 32
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Peita_Under_Garden_Stage_Boss_Linemap.lua",
+  "lines": 15,
+  "other_calls": 16
+ },
+ {
+  "archive": "data040",
+  "script": "data040/RUBEN_SWAMP_Stage1_LineMap.lua",
+  "lines": 30,
+  "other_calls": 60
+ },
+ {
+  "archive": "data040",
+  "script": "data040/RUBEN_SWAMP_Stage2_LineMap.lua",
+  "lines": 30,
+  "other_calls": 64
+ },
+ {
+  "archive": "data040",
+  "script": "data040/RUBEN_SWAMP_Stage3-1_LineMap.lua",
+  "lines": 16,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/RUBEN_SWAMP_Stage3_LineMap.lua",
+  "lines": 18,
+  "other_calls": 48
+ },
+ {
+  "archive": "data040",
+  "script": "data040/RUBEN_SWAMP_StageBoss_LineMap.lua",
+  "lines": 7,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_Dungeon_Gate_LineMap.lua",
+  "lines": 4,
+  "other_calls": 1
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_El_Tree_Stage1_LineMap.lua",
+  "lines": 21,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_El_Tree_Stage2_LineMap.lua",
+  "lines": 57,
+  "other_calls": 47
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_El_Tree_Stage_Boss_LineMap.lua",
+  "lines": 32,
+  "other_calls": 28
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_El_Tree_Stage_Pvp_Linemap.lua",
+  "lines": 71,
+  "other_calls": 55
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_Ruin_Of_Elf_Stage1_LineMap.lua",
+  "lines": 25,
+  "other_calls": 77
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_Ruin_Of_Elf_Stage2_LineMap.lua",
+  "lines": 21,
+  "other_calls": 86
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Ruben_Ruin_Of_Elf_StageBoss_LineMap.lua",
+  "lines": 4,
+  "other_calls": 17
+ },
+ {
+  "archive": "data040",
+  "script": "data040/SUMMER_2008_PVP_linemap.lua",
+  "lines": 26,
+  "other_calls": 23
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Square_LineMap.lua",
+  "lines": 52,
+  "other_calls": 188
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Square_Market_linemap.lua",
+  "lines": 12,
+  "other_calls": 41
+ },
+ {
+  "archive": "data040",
+  "script": "data040/TrainingCenter_FreeStage_Linemap.lua",
+  "lines": 3,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/TrainingCenter_Stage1_linemap.lua",
+  "lines": 1,
+  "other_calls": 9
+ },
+ {
+  "archive": "data040",
+  "script": "data040/TrainingCenter_Stage2_linemap.lua",
+  "lines": 26,
+  "other_calls": 55
+ },
+ {
+  "archive": "data040",
+  "script": "data040/TrainingCenter_Stage3_linemap.lua",
+  "lines": 8,
+  "other_calls": 8
+ },
+ {
+  "archive": "data040",
+  "script": "data040/TrainingCenter_Stage4_linemap.lua",
+  "lines": 10,
+  "other_calls": 9
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_BOSS_STAGE_LineMap.lua",
+  "lines": 15,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_STAGE1_LINEMAP.lua",
+  "lines": 12,
+  "other_calls": 34
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_STAGE2_LineMap.lua",
+  "lines": 48,
+  "other_calls": 135
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_STAGE3_LineMap.lua",
+  "lines": 50,
+  "other_calls": 162
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_STAGE4_LineMap.lua",
+  "lines": 97,
+  "other_calls": 171
+ },
+ {
+  "archive": "data040",
+  "script": "data040/VELDER_SECRET_STAGE5_LineMap.lua",
+  "lines": 77,
+  "other_calls": 154
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Battle_Ship_Stage_Linemap.lua",
+  "lines": 15,
+  "other_calls": 16
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Burning_Stage1_Linemap.lua",
+  "lines": 7,
+  "other_calls": 61
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Burning_Stage2-1_Linemap.lua",
+  "lines": 46,
+  "other_calls": 218
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Burning_Stage2_Linemap.lua",
+  "lines": 34,
+  "other_calls": 154
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Burning_Stage3_LineMap.lua",
+  "lines": 32,
+  "other_calls": 123
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Burning_Stage_boss_Linemap.lua",
+  "lines": 11,
+  "other_calls": 31
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage1_Linemap.lua",
+  "lines": 12,
+  "other_calls": 85
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage2_1_Linemap.lua",
+  "lines": 23,
+  "other_calls": 116
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage2_Linemap.lua",
+  "lines": 34,
+  "other_calls": 114
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage3_1_Linemap.lua",
+  "lines": 13,
+  "other_calls": 62
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage3_Linemap.lua",
+  "lines": 29,
+  "other_calls": 105
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage4_Linemap.lua",
+  "lines": 11,
+  "other_calls": 56
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage_Boss_Linemap.lua",
+  "lines": 29,
+  "other_calls": 35
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Bridge_Hope_Stage_Pvp_Linemap.lua",
+  "lines": 28,
+  "other_calls": 24
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_DG_LineMap.lua",
+  "lines": 1,
+  "other_calls": 5
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage1_Linemap.lua",
+  "lines": 28,
+  "other_calls": 104
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage2_1_LineMap.lua",
+  "lines": 44,
+  "other_calls": 164
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage2_LineMap.lua",
+  "lines": 61,
+  "other_calls": 235
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage3_Linemap.lua",
+  "lines": 33,
+  "other_calls": 135
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage_Boss_Linemap.lua",
+  "lines": 63,
+  "other_calls": 137
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Gate_Stage_Boss_Loung_Linemap.lua",
+  "lines": 5,
+  "other_calls": 11
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Market_Stage1_Linemap.lua",
+  "lines": 50,
+  "other_calls": 165
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Market_Stage2_1_Linemap.lua",
+  "lines": 14,
+  "other_calls": 35
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Market_Stage2_LineMap.lua",
+  "lines": 36,
+  "other_calls": 93
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Market_Stage3_Linemap.lua",
+  "lines": 29,
+  "other_calls": 88
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Market_Stage_Boss_LineMap.lua",
+  "lines": 10,
+  "other_calls": 20
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Palace_Entrance_Stage1_LineMap.lua",
+  "lines": 38,
+  "other_calls": 156
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Palace_Entrance_Stage2_LineMap.lua",
+  "lines": 103,
+  "other_calls": 179
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Palace_Entrance_Stage3_LineMap.lua",
+  "lines": 17,
+  "other_calls": 99
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Palace_Entrance_Stage_Boss_LineMap.lua",
+  "lines": 8,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Third_Dwelling_Stage1_Linemap.lua",
+  "lines": 51,
+  "other_calls": 103
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Third_Dwelling_Stage2_Linemap.lua",
+  "lines": 27,
+  "other_calls": 151
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Third_Dwelling_Stage3_Linemap.lua",
+  "lines": 19,
+  "other_calls": 69
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_Third_Dwelling_Stage_Boss_Linemap.lua",
+  "lines": 4,
+  "other_calls": 18
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Velder_village_LineMap.lua",
+  "lines": 25,
+  "other_calls": 5
+ },
+ {
+  "archive": "data040",
+  "script": "data040/Village_Hamel_LineMap.lua",
+  "lines": 65,
+  "other_calls": 7
+ },
+ {
+  "archive": "data040",
+  "script": "data040/World_WorldTool_Default_linemap.lua",
+  "lines": 28,
+  "other_calls": 40
+ },
+ {
+  "archive": "data040",
+  "script": "data040/besma_Besma_Mine_Stage4_linemap.lua",
+  "lines": 6,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/besma_Besma_mine2_Stage4_linemap.lua",
+  "lines": 6,
+  "other_calls": 25
+ },
+ {
+  "archive": "data040",
+  "script": "data040/pvp_winter_Velder_LineMap.lua",
+  "lines": 13,
+  "other_calls": 26
+ },
+ {
+  "archive": "data040",
+  "script": "data040/ruben_village_Linemap.lua",
+  "lines": 12,
+  "other_calls": 2
+ },
+ {
+  "archive": "data101",
+  "script": "data101/Velder_Bridge_Burning_Stage2-1_LineMap.lua",
+  "lines": 41,
+  "other_calls": 2
+ },
+ {
+  "archive": "data101",
+  "script": "data101/Velder_Bridge_Burning_Stage2_Linemap.lua",
+  "lines": 32,
+  "other_calls": 2
+ }
+]

@@ -1,0 +1,7072 @@
+{
+ "data036/Arme_VioletMage.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data036/Chung_Iron_Cannon.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data036/Elsword_SwordMan.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data036/Eve_Nasod.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data036/Lire_ElvenRanger.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data036/RAVEN_FIGHTER.lua": {
+  "INIT_COMMON_RANDOM_STATE": 5,
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ANCIENT_CRAB.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ANCIENT_ICE_CRAB.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Airship_Soldier_Gunner.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Airship_Soldier_High.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Airship_Soldier_RepairMan.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Airship_Soldier_SwordMan.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Aisha_PigBat.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Aisha_StoneWall.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Alarm_SystemA.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Alarm_SystemB.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Alarm_SystemB_Move.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Alarm_SystemC.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Alarm_SystemC_Move.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Altera_Mine.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Altera_Mine_None.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/AncientPporu.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ancient_Bone_Dragon.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ancient_Bone_Dragon_Extra.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ancient_Bone_Dragon_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ancient_Coackatrigle.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ancient_Nasod_Guard.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ancient_Nasod_Sentry.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ancient_Nasod_Sentry_Mini.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Armadillo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Armadillo_Earth.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Armadillo_Fire.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Armadillo_King.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Atomic_Shield_Eve.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Avalanche.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/AvalancheBigIcePillar.lua": {
+  "INIT_COMPONENT": 6,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/AvalancheSmallIcePillar.lua": {
+  "INIT_COMPONENT": 6,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/AvalancheStatue.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BarricadeA.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Barricade_Demon.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Barrier_CreateMachine_Fire.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Barrier_CreateMachine_Ice.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BasicPet.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_SYSTEM": 2
+ },
+ "data037/BatA.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatA_NoDrop.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatB.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatB_Fire.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatB_Fire_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatB_Fire_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BatC.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BatKing.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BatKing_Small.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bat_Sonic.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bee.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeeAssault.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeeBomb.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeeBombHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BeeBomb_NoDrop.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeeHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BeeNasod.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeePoison.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeePoisonHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BeePoison_NoDrop.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BeeQueen.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bee_Arcade.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bee_Jump.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bee_NoDrop.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BendersUpgrade_Expert.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/BendersUpgrade_Hard.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/BendersUpgrade_Normal.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/BendersUpgrade_Normal_Event.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_B.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_BlackDay.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_Expert.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_Hard.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_Nasword.lua": {
+  "INIT_COMPONENT": 25,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Benders_Normal.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Benders_Normal_Arcade.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Benders_Thief.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/BesmaTotemBase.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Lizardman_Saurus.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Rock.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Rock_Arcade.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Rock_Big_Common.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Common.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Common_Start.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Controler.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_Arcade.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_Common.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_Common_End.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_End.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_End_Arcade.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Controler_Extra.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Rock_Small.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Small_Arcade.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Small_Common.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Besma_Rock_Small_Controler_Arcade.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Besma_Saurus_High.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Saurus_High_Dark.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Saurus_High_Dark_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Besma_Saurus_High_Dark_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Black_Flower_Front.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Black_Flower_Trap.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Blood_Eater.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Blood_Linker.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Aisha_Gliter.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Aisha_Gliter_Hell.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Archer.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Gliter_Archer_Hell.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Gliter_Bomb.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Gliter_Bomb_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Gliter_Hammer.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Hammer_Hell.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Lance.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Lance_Hell.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Shield.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Shield_Hell.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Thief.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Gliter_Thief_Hell.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Raven_Gliter.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Raven_Gliter_Hell.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Rena_Gliter.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Rena_Gliter_Hell.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bloody_Unohound.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Unohound_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bloody_Wyvern.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bobosse.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Bone_Gargoyle.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/BoxDropper.lua": {
+  "INIT_COMPONENT": 5,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Box_Altera.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Besma1.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Besma2.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Hamel.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Peita.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Tutorial.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Tutorial2.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_Velder.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Box_event.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Broken_Tower.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Bunker.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Cactus.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Cactus_Fire.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Cactus_King.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/CannonFort_Parasite_Body.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CannonFort_Parasite_Body_Armor.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CannonFort_Parasite_Body_Shell.lua": {
+  "INIT_COMPONENT": 6,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/CannonFort_Parasite_Bottom_Cannon.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CannonFort_Parasite_Bottom_Eye.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CannonFort_Parasite_Top_Cannon.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CannonFort_Parasite_Top_Eye.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Cannon_Big.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Cannon_Big_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Cannon_Demon.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Cannon_Heavy_Machine_Gun.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Cannon_Mini.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Cannon_Mini_Up.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Cave_Of_Magmanta_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChainGateBossPost.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/ChainGateBoss_Red.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChainGatePost.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/ChainGatePostExtra.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/ChainGate_Extra.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChainGate_Green.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChainGate_Red.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChainGate_Yellow.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Chest.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChestMonster.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Chest_Arcade.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ChillingSpineTrap.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Chilling_Hedgehog.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Christmas_Box.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Coackatrigle.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Coackatrigle_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ConradTheOdd.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Coral_Serpent.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/CrazyPuppetNotMove.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/CrazyPuppetNotMove_Hell.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Crazy_Puppet.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Crazy_Puppet_Doll.lua": {
+  "INIT_COMPONENT": 6,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Crazy_Puppet_Small_False.lua": {
+  "INIT_COMPONENT": 7,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Crazy_Puppet_Small_True.lua": {
+  "INIT_COMPONENT": 6,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/DEFENCE_AIRSHIP_SOLDIER_SWORDMAN.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Darkelf_Boss.lua": {
+  "INIT_COMPONENT": 25,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Darkelf_Boss_DP.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Darkelf_Sentinel.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Deepsea_Fish.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Ancient_Nasod_Sentry.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Blood_Eater.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Crazy_Puppet.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Crystal.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Defence_Crystal_Small.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Defence_Dark_Ball.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Dark_Ball_Expert.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Dark_Ball_Hard.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Darkelf_Sentinel.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Darkness_Boss.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Darkness_Boss_Expert.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Darkness_Boss_Hard.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Durahan_Knight.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_GhostMagician.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Gliter_Archer.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Gliter_Archer_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Archer_Great.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Gliter_Frail_Great.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Hammer.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Gliter_Hammer_Boss.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Hammer_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Lance.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Gliter_Lance_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Shield.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Gliter_Shield_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Thief_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Gliter_Thief_Great_Boss.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Golem_Boss.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Golem_Stone.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Golem_Stone_Rage.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Lizardman_High.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Mana_Eater.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Nasod_Guard.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Raven_Clone.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Shadow_Blast.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Shadow_Blast_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Shadow_Stinger.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Shadow_Walker.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Soldier_Benders.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Defence_Square.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Square_Small.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Thief_Thin_Zero.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_Unohound.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Defence_Wally8th.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Defence_cloe_the_corruption.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Developer_A.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Developer_B.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Developer_C.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Developer_D.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Developer_E.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/DownStoneTrap.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/DownStoneTrap_Besma.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Dullahan_Knight.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Dungeon_Checker.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/EL_EXTRACTOR_NORMAL_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/EL_EXTRACTOR_NORMAL_B.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/El_Extractor_Earth.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/El_Extractor_Fire.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/El_Extractor_Ice.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/El_Extractor_Noval.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/El_Power_Plant.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 6
+ },
+ "data037/El_Power_Plant_Henir.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 6
+ },
+ "data037/Elemental_Kenaz.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ent.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ent_Arcade.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ent_Small.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ent_Small_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ent_Small_Arcade2.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ent_Small_Treeday.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ent_Treeday.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/EntangleTrapRena.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Event_Challenger.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Doppelganger_Arme.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Doppelganger_Elsword.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Doppelganger_Eve.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Doppelganger_Lire.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Doppelganger_Raven.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Frest_Fairy.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Frest_Knight.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Event_Frest_Lord.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Event_Frest_Lord_Small.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Event_Nasod_Blader.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Event_el_thief.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ExtraGate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/FLAME_BLUE_EVENT.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/FLAME_RED_EVENT.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Factory_PressMachine.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 8,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Factory_PressMachine1.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 8,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Factory_PressMachine2.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 8,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Factory_PressMachine3.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 8,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Fairy_guardian.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fairy_guardian_blue.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fairy_guardian_red.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fire_Komodo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fire_Komodo_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fly_Lantern.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fly_Lantern_Thunder.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Frozen_Water_Hall_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Frozen_Water_Temple_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Fuel_Tank.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/GEAR_RESPAWN_A.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GEAR_RESPAWN_B.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GEAR_TRAP.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gate_Of_Nightmare.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GhostClown.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostClown_Thunder.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GhostClown_Thunder_Arcade.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GhostMagician.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Event1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Event2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Event3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Event_Boss.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GhostMagician_Ragged.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/GhostMagician_Red.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ghost_Pporu.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Ghost_Soldier_Thunder.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ghost_Soldier_Thunder_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_Arcade.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_Arcade2.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_Black.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_Black_Arcade.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_EVENT_COPPER.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GiantPporu_EVENT_GOLD.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GiantPporu_EVENT_SILVER.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/GiantPporu_Red.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_Red_Arcade.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_White.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/GiantPporu_White_Arcade.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Linker.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Giant_Puppet.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Puppet_Hell.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Sprigan.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Sprigan_Hell.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Unohound.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Giant_Unohound_Hell.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Alchemyst_Great.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Alchemyst_Great_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_EXTRA.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_Hell.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Gliter_Archer.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Gliter_Archer_Boss.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Archer_Elite.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Archer_Great.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Archer_Great_Trap.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Bloody_Archer_Great_Trap.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Commander.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Frail_Great.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Frail_Great_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Great_Rock.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Great_Stone.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Hammer.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Hammer_Boss.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Hammer_Elite.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Hammer_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Lance.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Lance_Elite.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Lance_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Lance_Great_Boss.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Lance_Great_Mount.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Necromancer.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Necromancer_Boss.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Necromancer_Elite.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Shield.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Shield_Elite.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Shield_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Thief_Great.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Thief_Great_Boss.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Tomb.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Tomb_Boss.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Tomb_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Vanguard.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Gliter_Zombie.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gliter_Zombie_Hell.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gochi_A.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Gochi_B.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Golem_Boss.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Golem_Stone.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Golem_Stone_Rage.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Guardian_Eve.lua": {
+  "INIT_COMPONENT": 7,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Guardian_Sp1_Eve.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Guardian_Sp1_Eve_Memo.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Guardian_Sp2_Eve.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Guardian_Sp2_Eve_Memo.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/HAGALAZ.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/HENIR_APPLE.lua": {
+  "INIT_COMPONENT": 29,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/HENIR_CODE_Q_PROTO_00.lua": {
+  "INIT_COMPONENT": 35,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Halloween_Benders_Nasword.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Halloween_Cactus.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Darkelf_Boss.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Dullahan_Knight.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Gliter_Hammer.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Halloween_Golem_Boss.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Lizardman_ShamanKing.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Mana_Eater.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Halloween_MonkeyKing.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Halloween_Mushroom.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Halloween_Unohound.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Halloween_Victor_Last.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Halloween_WilliamPporu_Thief_Fire.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Hamel_Mirror.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Hamel_Mirror_Left.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Hamel_Mirror_Right.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/HenirChest.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/HenirGate_No.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/HenirGate_Yes.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Henir_Clear_Glave.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Henir_Cube_L.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Henir_Cube_R.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Henir_Hamel_Mirror_Left.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Henir_Hamel_Mirror_Right.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Henir_Three_Way.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Henir_cut_reporter.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 1
+ },
+ "data037/Horse.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/IS.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ice_Pillar_Trap.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ice_Rock.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ice_Stinger.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/InvisibleDummy.lua": {
+  "INIT_COMPONENT": 3,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Joke_Pporu.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Komodo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/LAGUZ.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/LatticeGate_BelowPassage.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/LatticeGate_Elder_Secret.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Common.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark_Common.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark_Expert.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark_New.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Dark_New_Common.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Expert.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_High_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Older.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Older_Black.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Older_Black_Common.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Older_Black_Expert.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Older_Expert.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Shaman.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Dark.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Dark_A.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Dark_Common.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Dark_Extra.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Dark_Hell.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_ShamanKing_Expert.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Shaman_Dark.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Shaman_Dark_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Shaman_Dark_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Shaman_Fire.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear_Dark.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear_Dark_2.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear_Dark_2_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear_Dark_2_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lizardman_Spear_Red.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lord_Knight_Corruption.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Lord_Knight_Respawn.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Luto.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/MUSHROOM_ELEMENTAL_DARK.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MUSHROOM_ELEMENTAL_FIRE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MUSHROOM_ELEMENTAL_ICE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MUSHROOM_ELEMENTAL_LIGHT.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MUSHROOM_ELEMENTAL_NATURE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MUSHROOM_ELEMENTAL_WIND.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Ma_Gmanta.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Mana_Eater.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Mana_Linker.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Manta_Rai.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Manta_Res.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Mario_Block.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/MastA.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MastB.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MastC.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MastD.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MastE.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MastF.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Merman.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Merman_Event.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyA.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyA_NoDrop.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_NoDrop.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_Test1.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_Test2.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_Test3.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_Test4.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyApple_Test5.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyB.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyB_NoDrop.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyBomb.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyBomb_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyBomb_Arcade2.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyBomb_King.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyBomb_King_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyBoss.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyBoss_Easy.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyC.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyC_Boss.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyC_NoDrop.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/MonkeyKing.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyRolling.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyRolling_Arcade.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyRolling_Arcade2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MonkeyRolling_Arcade3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/MouseHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Mouse_NoDrop.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mushroom.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Mushroom_Easy.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Mushroom_Horn.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Mushroom_King.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mushroom_King_Arcade.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mushroom_King_Black.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mushroom_King_Black_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Mushroom_Poison.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Mushroom_Poison_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/NPC_Arme_VioletMage.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_DDongUGi_Elsword.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Elsword_Parasite.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Elsword_Parasite_Common.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Elsword_Parasite_Extra.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Elsword_Parasite_Hell.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Elsword_Swordman.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Lire_ElvenRanger.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Raven.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NPC_Raven_Clone.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/NPC_Raven_Clone_B.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/NPC_Raven_Clone_Proto.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/NPC_Raven_Event.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/NasodRailHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Nasod_Driller.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Driller_AIR.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Driller_Cannon.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Driller_Cannon_Defect.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Driller_Expert.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Driller_Treeday.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Fire.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Fire_Eve.lua": {
+  "INIT_COMPONENT": 7,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Fire_Solo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Fire_Solo_B.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Fire_Solo_B_Treeday.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Ice.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Ice_Solo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Element_Ice_Solo_B.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Elite_Guard.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Elite_Guard_P_Common.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Elite_Guard_P_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Guard.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Guardian.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Guardian_Small.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Guardian_Small_P.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Guardian_Small_P_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Guardian_Small_P_DIE.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Common.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Hell.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Guardian_Small_P_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Healer.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Healer_Blader.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Healer_Blader_P_Common.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Healer_Blader_P_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Inspector.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Inspector_Extra.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Inspector_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_King.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_King_Henir.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Maker.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Nasod_MinerFatA.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatA_AIR.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatA_Treeday.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatB.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatB_AIR.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatC.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatC_AIR.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatC_AIR_Treeday.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatC_Defect.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerFatC_Defect_Die.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerThin.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_MinerThin_AIR.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_MinerThin_Big.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MinerThin_Defect.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_MinerThin_Defect_Die.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_MinerThin_Treeday.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Mouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_MouseHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Nasod_Rail.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Rail_Cart.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Nasod_Rail_Cart_Treeday.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Nasod_Rail_Treeday.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Sheriff.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Sheriff_Elite.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Sheriff_Elite_P.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Sheriff_Elite_P_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Sheriff_Elite_P_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Nasod_Spray.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Spray_Ice.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Spray_Ice_P.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Spray_Ice_P_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Spray_Ice_P_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Nasod_Spray_Treeday.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_Eve.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_Eve_Memo.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P_Common.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P_DIE.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P_DIE_Common.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P_DIE_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_P_Hell.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Nasod_Watch_Treeday.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Aisha_01.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Aisha_02.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Aisha_03.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Aisha_04.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Aisha_05.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Chung_01.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Chung_02.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Chung_03.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Chung_04.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Chung_05.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Elsword_01.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Elsword_02.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Elsword_03.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Elsword_04.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Elsword_05.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Eve_01.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Eve_02.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Eve_03.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Eve_04.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Eve_05.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Raven_01.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Raven_02.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Raven_03.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Raven_04.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Raven_05.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Rena_01.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Rena_02.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Rena_03.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Rena_04.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Npc_Rena_05.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PD_Monster.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PD_Monster_b.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 1
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_DARK.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 8
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_FLAME.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 8
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPOOK.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 9
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPRITE.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 9
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_HOLLO_WITCH_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_HOLLO_WITCH_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_HOLLO_WITCH_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Dark_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Dark_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Dark_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Fire_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Fire_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Fire_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Ice_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Ice_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Ice_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Light_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Light_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Haech_Light_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Blk_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Blk_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Blk_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Norm_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Norm_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Norm_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Red_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Red_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Red_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Wht_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Wht_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_Mystic_Wht_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_PETTE_PPORU_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_PETTE_PPORU_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_PETTE_PPORU_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_PETTE_PPORU_STEB_3_Event.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_PETTE_PPORU_XMAS2010_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_3.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_SYSTEM": 2
+ },
+ "data037/PIRANHA_HOUSE.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/PUMPKIN_BIG_BOX_1.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BIG_BOX_2.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BIG_BOX_3.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BIG_BOX_4.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BOX_1.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BOX_2.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BOX_3.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PUMPKIN_BOX_4.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PVP_HERO_AMELIA.lua": {
+  "INIT_COMPONENT": 29,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_APPLE.lua": {
+  "INIT_COMPONENT": 29,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_BALAK.lua": {
+  "INIT_COMPONENT": 27,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_EDAN.lua": {
+  "INIT_COMPONENT": 26,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_LIME.lua": {
+  "INIT_COMPONENT": 30,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_LOW.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PVP_HERO_NOA.lua": {
+  "INIT_COMPONENT": 31,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_PENENSIO.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PVP_HERO_Q-PROTO_00.lua": {
+  "INIT_COMPONENT": 35,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_HERO_SPIKA.lua": {
+  "INIT_COMPONENT": 33,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PVP_RUNE_GUARD.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Parasite.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/ParasiteHouse.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Extra.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Parasite_Evolution.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Parasite_Evolution_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Parasite_Evolution_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Parasite_Evolution_Revers_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Parasite_Evolution_Revers_Extra.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Parasite_Evolution_Revers_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Peita_Amethyst_Arm.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Amethyst_Body.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Chapel_Boss_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Peita_Chapel_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Peita_Cuttysark.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Gargoyle_Stone.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Heart_Boss_Crossbow.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Jubigee.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Offerings_Alter_Obelisk.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Offerings_Alter_Obelisk_GatePost.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Offerings_Boss_Gate_Post.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Offerings_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Offerings_Gate_Post.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Plant_Drosera.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Plant_Overload_Center.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Plant_Overload_Center_Henir.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Plant_Whip_A.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Plant_Whip_B.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Spiral_Corridor_Boss_Gate_Post.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Spiral_Corridor_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Spiral_Corridor_Gate_Post.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Summon_Boss_A.lua": {
+  "INIT_COMPONENT": 26,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Under_Garden_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Post.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Stem.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Peita_Under_Garden_Gate_Post.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Peita_Under_Garden_Gate_Stem.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Piranha.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Piranha_Land.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/PotBlue.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PotRed.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/PotYellow.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Pporu_willam_cute.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 1,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Pporu_willam_cute_thief.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ran.lua": {
+  "INIT_COMPONENT": 25,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Rejection_Monkey.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Resiam_Boss_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Resiam_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Resiam_UnderWater_Boss_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Resiam_UnderWater_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/RockDropper_Arcade.lua": {
+  "INIT_COMPONENT": 4,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Ruben_El_Tree_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ruben_El_Tree_Gate_Post.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ruben_Mission.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ruben_Ruin_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Ruben_Swamp_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Rudolbbo_XMAS.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Rune_Slayer_Respawn.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/SMALLGATE_BENDERS_CAVE_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_AIR_SHIP.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_NEST.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_ROAD.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_LAKE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_MINE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BESMA_MINE_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_BENDERS_CAVE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_BESMA_AIR_SHIP.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_BESMA_LAKE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_DRUID_FOREST.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_NATURE_CAVE.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_BOSS_POST_BENDERS_CAVE.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_AIR_SHIP.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_LAKE.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE_A.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_DRUID_FOREST.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_BOSS_POST_NATURE_CAVE.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_DRUID_FOREST_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_NATURE_CAVE_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SMALLGATE_POST_BENDERS_CAVE_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_AIR_SHIP.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_NEST.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_ROAD.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_LAKE.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_DRUID_FOREST_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_NATURE_CAVE_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_POST_WALLY_CASTLE_A.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SMALLGATE_WALLY_CASTLE_A.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 5,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SUMMON_PUMPKIN.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SUMMON_PUMPKIN_expert.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SUMMON_PUMPKIN_hard.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SUMMON_PUMPKIN_normal.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Santa_chloe.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Scorpion.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/ScorpionKing.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/ScorpionKing_Expert.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Scorpion_Fire.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Shadow_Charger.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Defender.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Fort_Charger.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Fort_Defender.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Fort_Trickster.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Fort_Walker.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Linker.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Shadow_Master.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Master_Dark_Ball.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Shadow_Sniper.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Sniper_Side.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Stinger.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Shadow_Trickster.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Trickster_TotemB.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Trickster_TotemC.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Voider.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Shadow_Walker.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Shadow_Walker_Event.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/ShockStick.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/ShockStick_None.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Siege_Tower.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallGateBossPost.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallGateBoss_Red.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SmallGatePost.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallGatePost_Caption1.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallGatePost_Caption2.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallGate_Green.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SmallGate_Red.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SmallGate_Yellow.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SmallPporu.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallPporu_Black.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SmallPporu_Black_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SmallPporu_Black_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Soccer_Pporu.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Royal.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Royal_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Royal_Hell.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Thief.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Thief_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Benders_Thief_Common.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Thief_Hell.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Soldier_Benders_Thief_Strong.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow_fire.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow_fire_Common.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow_poison.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Crossbow_poison_Common.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Fat.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Fat_Arcade.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Soldier_Thin.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SpikeBoardHerb.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/SpikeBoardHerb_Arcade.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Spriggan_Big.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Spriggan_Entangle.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Spriggan_Light_Ball.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Spriggan_Small.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Statue_of_Blue.lua": {
+  "INIT_COMPONENT": 7,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Statue_of_Red.lua": {
+  "INIT_COMPONENT": 7,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamControler.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/SteamGeyser.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/SteamTrap.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/SteamTrap2_Left.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrap2_Right.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrapDown.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/SteamTrapSide.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrapUp.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrap_Down.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrap_Left.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrap_Right.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/SteamTrap_Up.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Summon.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Taranvash.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Taranvash_Fake.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Targeting_Chung.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Thief_Fat.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Thief_Fat_Boss.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Thief_Thin.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Thief_Thin_Zero.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Thief_Thin_toto.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Trap_Chain.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Trap_Chain_Red.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Trap_Column.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Trap_Column_None.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/TreeKnight.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/TreeKnight_Treeday.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Tutorial_Mars.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Ufo_Aisha.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Unohound.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/User_Mine.lua": {
+  "INIT_COMPONENT": 12,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Vampire_Linker.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Bridge_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Dwelling_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Dwelling_Gate_Post.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Velder_Gate_Boss_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Gate_Small_Gate1.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Velder_Gate_Small_Gate2.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Mission.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Palace_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Stage6_Boss_Trap.lua": {
+  "INIT_COMPONENT": 5,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Velder_Stage6_Boss_Trap_Switch.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Velder_Wreck1.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Wreck2.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Wreck3.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Wreck4.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_Wreck5.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Velder_market_boss_gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Velder_market_gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 4,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Victor.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Victor_Last.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/VortexTrap.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/WATERWAY_CORE_RESPAWNER.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 5
+ },
+ "data037/Wally7th.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally7th_Common.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally7th_Hell.lua": {
+  "INIT_COMPONENT": 20,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8th.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8thMk2.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8thMk2_Expert.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8thMk2_HELL.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8thMk2_Treeday.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8th_Event.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8th_Expert.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally8th_Fist.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Fist_Common.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Fist_Hell.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Laser.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Laser_Arcade.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Laser_Common.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Laser_Hell.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Missile.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Missile_Arcade.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Missile_Common.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally8th_Missile_Hell.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally9th.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Armor.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Armor_Expert.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Eve.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Expert.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Treeday.lua": {
+  "INIT_COMPONENT": 23,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wally9th_Type2.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally9th_Type2_P.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally9th_Type2_P_Common.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally9th_Type2_P_Hell.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Wally9th_Type2_Treeday.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Waterway_Boss_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/Waterway_Gate.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/WilliamPporu_B.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_C.lua": {
+  "INIT_COMPONENT": 22,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_C_Arcade.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Expert.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Genius.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Hard.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Korean_Clothes.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Manufacture.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Normal.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/WilliamPporu_Normal_Event.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Santa.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Thief.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Thief_Arcade.lua": {
+  "INIT_COMPONENT": 18,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Thief_Arcade_Event.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/WilliamPporu_Thief_BlackDay.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Thief_Fire.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Treasure.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WilliamPporu_Valentine.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/Wisp.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/Wisp_Arcade.lua": {
+  "INIT_COMPONENT": 17,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 8
+ },
+ "data037/WoodPostTrap.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 2
+ },
+ "data037/WoodPostTrap_Arcade.lua": {
+  "INIT_COMPONENT": 13,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/WoodenMushroom.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/WoodenMushroom_NoAttack.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/Wyvern.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/chicken.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/chicken_female.lua": {
+  "INIT_COMPONENT": 14,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/cloe_the_corruption.lua": {
+  "INIT_COMPONENT": 24,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/dark_nephilim.lua": {
+  "INIT_COMPONENT": 9,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/dark_nephilim_DP.lua": {
+  "INIT_COMPONENT": 8,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/dummy_big_move.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/dummy_big_wait.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/dummy_move.lua": {
+  "INIT_COMPONENT": 19,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/dummy_wait.lua": {
+  "INIT_COMPONENT": 21,
+  "INIT_DEVICE": 4,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/red_knight_lord_knight.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/red_knight_rune_slayer.lua": {
+  "INIT_COMPONENT": 16,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/rune_slayer_Corruption.lua": {
+  "INIT_COMPONENT": 15,
+  "INIT_DEVICE": 3,
+  "INIT_MOTION": 3,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 4
+ },
+ "data037/velder_market_wall_break01.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 2,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/velder_market_wall_break02.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/velder_market_wall_break03.lua": {
+  "INIT_COMPONENT": 11,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data037/velder_stage6_boss_wall.lua": {
+  "INIT_COMPONENT": 10,
+  "INIT_DEVICE": 2,
+  "INIT_MOTION": 1,
+  "INIT_PHYSIC": 7,
+  "INIT_SYSTEM": 3
+ },
+ "data038/SQUARE_Arme_DarkMagician.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Arme_Elemental_Master.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Arme_HighMagician.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Arme_VioletMage.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Arme_Void_Princess.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Chung_Deadly_Chaser.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Chung_Fury_Guardian.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Chung_Iron_Cannon.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Chung_Iron_Paladin.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Chung_Shooting_Guardian.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Elsword_LordKnight.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Elsword_MagicKnight.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Elsword_RuneSlayer.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Elsword_SwordKnight.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Elsword_SwordMan.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Eve_Nasod.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Eve_Nasod_Architecture.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Eve_Nasod_Empress.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Eve_Nasod_Exotic.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Eve_Nasod_Nemesis.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_GM_Ariel.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Lire_CombatRanger.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Lire_ElvenRanger.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Lire_GrandArcher.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Lire_SnipingRanger.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Lire_WindSneaker.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Raven_BladeMaster.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Raven_NasodHunter.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Raven_OverTaker.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Raven_Raven_RecklessFist.lua": {
+  "INIT_PHYSIC": 7
+ },
+ "data038/SQUARE_Raven_SoulTaker.lua": {
+  "INIT_PHYSIC": 7
+ }
+}

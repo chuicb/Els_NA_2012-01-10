@@ -1,0 +1,1094 @@
+{
+ "data036/Arme_VioletMage.lua": {
+  "ARME_DARK_MAGICIAN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "AVSI_ADM_LOSE",
+     40.0,
+     "AVSI_ADM_LOSE2",
+     40.0,
+     "AVSI_LOSE",
+     10.0,
+     "AVSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "AVSI_ADM_START",
+     80.0,
+     "AVSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "AVSI_ADM_WIN",
+     40.0,
+     "AVSI_ADM_WIN2",
+     40.0,
+     "AVSI_WIN",
+     10.0,
+     "AVSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "ARME_ELEMENTAL_MASTER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "AVSI_AEM_LOSE",
+     35.0,
+     "AVSI_AEM_LOSE2",
+     35.0,
+     "AVSI_AHM_LOSE",
+     10.0,
+     "AVSI_AHM_LOSE2",
+     10.0,
+     "AVSI_LOSE",
+     5.0,
+     "AVSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "AVSI_AEM_START",
+     80.0,
+     "AVSI_AHM_START",
+     15.0,
+     "AVSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "AVSI_AEM_WIN",
+     35.0,
+     "AVSI_AEM_WIN2",
+     35.0,
+     "AVSI_AHM_WIN",
+     10.0,
+     "AVSI_AHM_WIN2",
+     10.0,
+     "AVSI_WIN",
+     5.0,
+     "AVSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "ARME_HIGH_MAGICIAN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "AVSI_AHM_LOSE",
+     40.0,
+     "AVSI_AHM_LOSE2",
+     40.0,
+     "AVSI_LOSE",
+     10.0,
+     "AVSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "AVSI_AHM_START",
+     80.0,
+     "AVSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "AVSI_AHM_WIN",
+     40.0,
+     "AVSI_AHM_WIN2",
+     40.0,
+     "AVSI_WIN",
+     10.0,
+     "AVSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "ARME_VIOLET_MAGE": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "AVSI_LOSE",
+     50.0,
+     "AVSI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "AVSI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "AVSI_WIN",
+     50.0,
+     "AVSI_WIN2",
+     50.0
+    ]
+   }
+  },
+  "ARME_VOID_PRINCESS": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "AVSI_AVP_LOSE",
+     35.0,
+     "AVSI_AVP_LOSE2",
+     35.0,
+     "AVSI_ADM_LOSE",
+     10.0,
+     "AVSI_ADM_LOSE2",
+     10.0,
+     "AVSI_LOSE",
+     5.0,
+     "AVSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "AVSI_AVP_START",
+     80.0,
+     "AVSI_ADM_START",
+     15.0,
+     "AVSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "AVSI_AVP_WIN",
+     35.0,
+     "AVSI_AVP_WIN2",
+     35.0,
+     "AVSI_ADM_WIN",
+     10.0,
+     "AVSI_ADM_WIN2",
+     10.0,
+     "AVSI_WIN",
+     5.0,
+     "AVSI_WIN2",
+     5.0
+    ]
+   }
+  }
+ },
+ "data036/Chung_Iron_Cannon.lua": {
+  "CHUNG_DEADLY_CHASER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "CSI_CDC_LOSE",
+     35.0,
+     "CSI_CDC_LOSE2",
+     35.0,
+     "CSI_LOSE",
+     5.0,
+     "CSI_LOSE2",
+     5.0,
+     "CSI_CSG_LOSE",
+     10.0,
+     "CSI_CSG_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "CSI_CDC_START",
+     80.0,
+     "CSI_START",
+     5.0,
+     "CSI_CSG_START",
+     15.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "CSI_CDC_WIN",
+     35.0,
+     "CSI_CDC_WIN2",
+     35.0,
+     "CSI_WIN",
+     5.0,
+     "CSI_WIN2",
+     5.0,
+     "CSI_CSG_WIN",
+     10.0,
+     "CSI_CSG_WIN2",
+     10.0
+    ]
+   }
+  },
+  "CHUNG_FURY_GUARDIAN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "CSI_LOSE",
+     10.0,
+     "CSI_LOSE2",
+     10.0,
+     "CSI_CFG_LOSE",
+     40.0,
+     "CSI_CFG_LOSE2",
+     40.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "CSI_START",
+     20.0,
+     "CSI_CFG_START",
+     80.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "CSI_WIN",
+     10.0,
+     "CSI_WIN2",
+     10.0,
+     "CSI_CFG_WIN",
+     40.0,
+     "CSI_CFG_WIN2",
+     40.0
+    ]
+   }
+  },
+  "CHUNG_IRON_CANNON": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "CSI_LOSE",
+     50.0,
+     "CSI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "CSI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "CSI_WIN",
+     50.0,
+     "CSI_WIN2",
+     50.0
+    ]
+   }
+  },
+  "CHUNG_IRON_PALADIN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "CSI_CIP_LOSE",
+     35.0,
+     "CSI_CIP_LOSE2",
+     35.0,
+     "CSI_LOSE",
+     5.0,
+     "CSI_LOSE2",
+     5.0,
+     "CSI_CFG_LOSE",
+     10.0,
+     "CSI_CFG_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "CSI_CIP_START",
+     80.0,
+     "CSI_START",
+     5.0,
+     "CSI_CFG_START",
+     15.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "CSI_CIP_WIN",
+     35.0,
+     "CSI_CIP_WIN2",
+     35.0,
+     "CSI_WIN",
+     5.0,
+     "CSI_WIN2",
+     5.0,
+     "CSI_CFG_WIN",
+     10.0,
+     "CSI_CFG_WIN2",
+     10.0
+    ]
+   }
+  },
+  "CHUNG_SHOOTING_GUARDIAN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "CSI_LOSE",
+     10.0,
+     "CSI_LOSE2",
+     10.0,
+     "CSI_CSG_LOSE",
+     40.0,
+     "CSI_CSG_LOSE2",
+     40.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "CSI_START",
+     20.0,
+     "CSI_CSG_START",
+     80.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "CSI_WIN",
+     10.0,
+     "CSI_WIN2",
+     10.0,
+     "CSI_CSG_WIN",
+     40.0,
+     "CSI_CSG_WIN2",
+     40.0
+    ]
+   }
+  }
+ },
+ "data036/Elsword_SwordMan.lua": {
+  "ELSWORD_KNIGHT": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ESSI_ESK_LOSE",
+     40.0,
+     "ESSI_ESK_LOSE2",
+     40.0,
+     "ESSI_LOSE",
+     10.0,
+     "ESSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ESSI_ESK_START",
+     80.0,
+     "ESSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ESSI_ESK_WIN",
+     40.0,
+     "ESSI_ESK_WIN2",
+     40.0,
+     "ESSI_WIN",
+     10.0,
+     "ESSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "ELSWORD_LORD_KNIGHT": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ESSI_ELK_LOSE",
+     35.0,
+     "ESSI_ELK_LOSE2",
+     35.0,
+     "ESSI_ESK_LOSE",
+     10.0,
+     "ESSI_ESK_LOSE2",
+     10.0,
+     "ESSI_LOSE",
+     5.0,
+     "ESSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ESSI_ELK_START",
+     80.0,
+     "ESSI_ESK_START",
+     15.0,
+     "ESSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ESSI_ELK_WIN",
+     35.0,
+     "ESSI_ELK_WIN2",
+     35.0,
+     "ESSI_ESK_WIN",
+     10.0,
+     "ESSI_ESK_WIN2",
+     10.0,
+     "ESSI_WIN",
+     5.0,
+     "ESSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "ELSWORD_MAGIC_KNIGHT": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ESSI_EMK_LOSE",
+     40.0,
+     "ESSI_EMK_LOSE2",
+     40.0,
+     "ESSI_LOSE",
+     10.0,
+     "ESSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ESSI_EMK_START",
+     80.0,
+     "ESSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ESSI_EMK_WIN",
+     40.0,
+     "ESSI_EMK_WIN2",
+     40.0,
+     "ESSI_WIN",
+     10.0,
+     "ESSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "ELSWORD_RUNE_SLAYER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ESSI_ERS_LOSE",
+     35.0,
+     "ESSI_ERS_LOSE2",
+     35.0,
+     "ESSI_EMK_LOSE",
+     10.0,
+     "ESSI_EMK_LOSE2",
+     10.0,
+     "ESSI_LOSE",
+     5.0,
+     "ESSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ESSI_ERS_START",
+     80.0,
+     "ESSI_EMK_START",
+     15.0,
+     "ESSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ESSI_ERS_WIN",
+     35.0,
+     "ESSI_ERS_WIN2",
+     35.0,
+     "ESSI_EMK_WIN",
+     10.0,
+     "ESSI_EMK_WIN2",
+     10.0,
+     "ESSI_WIN",
+     5.0,
+     "ESSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "ELSWORD_SWORDMAN": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ESSI_LOSE",
+     50.0,
+     "ESSI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ESSI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ESSI_WIN",
+     50.0,
+     "ESSI_WIN2",
+     50.0
+    ]
+   }
+  }
+ },
+ "data036/Eve_Nasod.lua": {
+  "EVE_ARCHITECTURE": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ENSI_AT_LOSE",
+     40.0,
+     "ENSI_AT_LOSE2",
+     40.0,
+     "ENSI_LOSE",
+     10.0,
+     "ENSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ENSI_AT_START",
+     80.0,
+     "ENSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ENSI_AT_WIN",
+     40.0,
+     "ENSI_AT_WIN2",
+     40.0,
+     "ENSI_WIN",
+     10.0,
+     "ENSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "EVE_EXOTIC_GEAR": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ENSI_EG_LOSE",
+     40.0,
+     "ENSI_EG_LOSE2",
+     40.0,
+     "ENSI_LOSE",
+     10.0,
+     "ENSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ENSI_EG_START",
+     80.0,
+     "ENSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ENSI_EG_WIN",
+     40.0,
+     "ENSI_EG_WIN2",
+     40.0,
+     "ENSI_WIN",
+     10.0,
+     "ENSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "EVE_NASOD": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ENSI_LOSE",
+     50.0,
+     "ENSI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ENSI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ENSI_WIN",
+     50.0,
+     "ENSI_WIN2",
+     50.0
+    ]
+   }
+  },
+  "UC_EVE_CODE_EMPRESS": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ENSI_EP_LOSE",
+     35.0,
+     "ENSI_EP_LOSE2",
+     35.0,
+     "ENSI_AT_LOSE",
+     10.0,
+     "ENSI_AT_LOSE2",
+     10.0,
+     "ENSI_LOSE",
+     5.0,
+     "ENSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ENSI_EP_START",
+     80.0,
+     "ENSI_AT_START",
+     15.0,
+     "ENSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ENSI_EP_WIN",
+     35.0,
+     "ENSI_EP_WIN2",
+     35.0,
+     "ENSI_AT_WIN",
+     10.0,
+     "ENSI_AT_WIN2",
+     10.0,
+     "ENSI_WIN",
+     5.0,
+     "ENSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "UC_EVE_CODE_NEMESIS": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "ENSI_NS_LOSE",
+     35.0,
+     "ENSI_NS_LOSE2",
+     35.0,
+     "ENSI_EG_LOSE",
+     10.0,
+     "ENSI_EG_LOSE2",
+     10.0,
+     "ENSI_LOSE",
+     5.0,
+     "ENSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "ENSI_NS_START",
+     80.0,
+     "ENSI_EG_START",
+     15.0,
+     "ENSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "ENSI_NS_WIN",
+     35.0,
+     "ENSI_NS_WIN2",
+     35.0,
+     "ENSI_EG_WIN",
+     10.0,
+     "ENSI_EG_WIN2",
+     10.0,
+     "ENSI_WIN",
+     5.0,
+     "ENSI_WIN2",
+     5.0
+    ]
+   }
+  }
+ },
+ "data036/Lire_ElvenRanger.lua": {
+  "LIRE_COMBAT_RANGER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "LESI_LCR_LOSE",
+     40.0,
+     "LESI_LCR_LOSE2",
+     40.0,
+     "LESI_LOSE",
+     10.0,
+     "LESI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "LESI_LCR_START",
+     80.0,
+     "LESI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "LESI_LCR_WIN",
+     40.0,
+     "LESI_LCR_WIN2",
+     40.0,
+     "LESI_WIN",
+     10.0,
+     "LESI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "LIRE_ELVEN_RANGER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "LESI_LOSE",
+     50.0,
+     "LESI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "LESI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "LESI_WIN",
+     50.0,
+     "LESI_WIN2",
+     50.0
+    ]
+   }
+  },
+  "LIRE_GRAND_ARCHER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "LESI_LGA_LOSE",
+     35.0,
+     "LESI_LGA_LOSE2",
+     35.0,
+     "LESI_LSR_LOSE",
+     10.0,
+     "LESI_LSR_LOSE2",
+     10.0,
+     "LESI_LOSE",
+     5.0,
+     "LESI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "LESI_LGA_START",
+     80.0,
+     "LESI_LSR_START",
+     15.0,
+     "LESI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "LESI_LGA_WIN",
+     35.0,
+     "LESI_LGA_WIN2",
+     35.0,
+     "LESI_LSR_WIN",
+     10.0,
+     "LESI_LSR_WIN2",
+     10.0,
+     "LESI_WIN",
+     5.0,
+     "LESI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "LIRE_SNIPING_RANGER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "LESI_LSR_LOSE",
+     40.0,
+     "LESI_LSR_LOSE2",
+     40.0,
+     "LESI_LOSE",
+     10.0,
+     "LESI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "LESI_LSR_START",
+     80.0,
+     "LESI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "LESI_LSR_WIN",
+     40.0,
+     "LESI_LSR_WIN2",
+     40.0,
+     "LESI_WIN",
+     10.0,
+     "LESI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "LIRE_WIND_SNEAKER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "LESI_LWS_LOSE",
+     35.0,
+     "LESI_LWS_LOSE2",
+     35.0,
+     "LESI_LCR_LOSE",
+     10.0,
+     "LESI_LCR_LOSE2",
+     10.0,
+     "LESI_LOSE",
+     5.0,
+     "LESI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "LESI_LWS_START",
+     80.0,
+     "LESI_LCR_START",
+     15.0,
+     "LESI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "LESI_LWS_WIN",
+     35.0,
+     "LESI_LWS_WIN2",
+     35.0,
+     "LESI_LCR_WIN",
+     10.0,
+     "LESI_LCR_WIN2",
+     10.0,
+     "LESI_WIN",
+     5.0,
+     "LESI_WIN2",
+     5.0
+    ]
+   }
+  }
+ },
+ "data036/RAVEN_FIGHTER.lua": {
+  "RAVEN_BLADE_MASTER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "RSI_RBM_LOSE",
+     35.0,
+     "RSI_RBM_LOSE2",
+     35.0,
+     "RSI_RST_LOSE",
+     10.0,
+     "RSI_RST_LOSE2",
+     10.0,
+     "RSI_LOSE",
+     5.0,
+     "RSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "RSI_RBM_START",
+     80.0,
+     "RSI_RST_START",
+     15.0,
+     "RSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "RSI_RBM_WIN",
+     35.0,
+     "RSI_RBM_WIN2",
+     35.0,
+     "RSI_RST_WIN",
+     10.0,
+     "RSI_RST_WIN2",
+     10.0,
+     "RSI_WIN",
+     5.0,
+     "RSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "RAVEN_FIGHTER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "RSI_LOSE",
+     50.0,
+     "RSI_LOSE2",
+     50.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "RSI_START",
+     100.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "RSI_WIN",
+     50.0,
+     "RSI_WIN2",
+     50.0
+    ]
+   }
+  },
+  "RAVEN_OVER_TAKER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "RSI_ROT_LOSE",
+     40.0,
+     "RSI_ROT_LOSE2",
+     40.0,
+     "RSI_LOSE",
+     10.0,
+     "RSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "RSI_ROT_START",
+     80.0,
+     "RSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "RSI_ROT_WIN",
+     40.0,
+     "RSI_ROT_WIN2",
+     40.0,
+     "RSI_WIN",
+     10.0,
+     "RSI_WIN2",
+     10.0
+    ]
+   }
+  },
+  "RAVEN_RECKLESS_FIST": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "RSI_RRF_LOSE",
+     35.0,
+     "RSI_RRF_LOSE2",
+     35.0,
+     "RSI_ROT_LOSE",
+     10.0,
+     "RSI_ROT_LOSE2",
+     10.0,
+     "RSI_LOSE",
+     5.0,
+     "RSI_LOSE2",
+     5.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "RSI_RRF_START",
+     80.0,
+     "RSI_ROT_START",
+     15.0,
+     "RSI_START",
+     5.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "RSI_RRF_WIN",
+     35.0,
+     "RSI_RRF_WIN2",
+     35.0,
+     "RSI_ROT_WIN",
+     10.0,
+     "RSI_ROT_WIN2",
+     10.0,
+     "RSI_WIN",
+     5.0,
+     "RSI_WIN2",
+     5.0
+    ]
+   }
+  },
+  "RAVEN_SOUL_TAKER": {
+   "LOSE_STATE_LIST": {
+    "__array": [
+     "RSI_RST_LOSE",
+     40.0,
+     "RSI_RST_LOSE2",
+     40.0,
+     "RSI_LOSE",
+     10.0,
+     "RSI_LOSE2",
+     10.0
+    ]
+   },
+   "START_STATE_LIST": {
+    "__array": [
+     "RSI_RST_START",
+     80.0,
+     "RSI_START",
+     20.0
+    ]
+   },
+   "WIN_STATE_LIST": {
+    "__array": [
+     "RSI_RST_WIN",
+     40.0,
+     "RSI_RST_WIN2",
+     40.0,
+     "RSI_WIN",
+     10.0,
+     "RSI_WIN2",
+     10.0
+    ]
+   }
+  }
+ }
+}

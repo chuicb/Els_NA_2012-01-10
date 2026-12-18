@@ -1,0 +1,20 @@
+# Generated bulk artifacts (regenerable with the tools in tools/)
+analysis/extracted/
+analysis/decrypted/
+analysis/assets/
+analysis/tables/
+analysis/lua_corpus.txt
+analysis/lua_fields.txt
+analysis/lua_methods.txt
+analysis/lua_globals.txt
+analysis/xof_sample.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Node / Bun
+node_modules/
+dist/
+build/
+*.tsbuildinfo

@@ -1,0 +1,5437 @@
+{
+ "data036/Arme_VioletMage.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_4020>",
+    "<STR_ID_4021>",
+    "<STR_ID_4022>",
+    "<STR_ID_4023>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data036/Chung_Iron_Cannon.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_9896>",
+    "<STR_ID_9897>",
+    "<STR_ID_9898>",
+    "<STR_ID_9899>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data036/Elsword_SwordMan.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_4016>",
+    "<STR_ID_4017>",
+    "<STR_ID_4018>",
+    "<STR_ID_4019>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data036/Eve_Nasod.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_4032>",
+    "<STR_ID_4033>",
+    "<STR_ID_4034>",
+    "<STR_ID_4035>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data036/Lire_ElvenRanger.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_4024>",
+    "<STR_ID_4025>",
+    "<STR_ID_4026>",
+    "<STR_ID_4027>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data036/RAVEN_FIGHTER.lua": {
+  "DUNGEON_SPEECH": {
+   "__array": [
+    "<STR_ID_4028>",
+    "<STR_ID_4029>",
+    "<STR_ID_4030>",
+    "<STR_ID_4031>"
+   ]
+  },
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/ANCIENT_CRAB.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/ANCIENT_ICE_CRAB.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Airship_Soldier_Gunner.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Airship_Soldier_High.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 110.0
+ },
+ "data037/Airship_Soldier_RepairMan.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Airship_Soldier_SwordMan.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.98,
+  "UNIT_WIDTH": 110.0
+ },
+ "data037/Aisha_PigBat.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Aisha_StoneWall.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Alarm_SystemA.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Alarm_SystemB.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Alarm_SystemB_Move.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Alarm_SystemC.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Alarm_SystemC_Move.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Altera_Mine.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Altera_Mine_None.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/AncientPporu.lua": {
+  "UNIT_HEIGHT": 240.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 240.0
+ },
+ "data037/Ancient_Bone_Dragon.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Ancient_Bone_Dragon_Extra.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Ancient_Bone_Dragon_Hell.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Ancient_Coackatrigle.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Ancient_Nasod_Guard.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Ancient_Nasod_Sentry.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Ancient_Nasod_Sentry_Mini.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Armadillo.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Armadillo_Earth.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Armadillo_Fire.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Armadillo_King.lua": {
+  "UNIT_HEIGHT": 270.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.5,
+  "UNIT_WIDTH": 350.0
+ },
+ "data037/Atomic_Shield_Eve.lua": {
+  "FORCE_BILLBOARD": "<TRUE>",
+  "UNIT_HEIGHT": 1.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 1.0
+ },
+ "data037/Avalanche.lua": {
+  "UNIT_HEIGHT": 575.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/AvalancheBigIcePillar.lua": {
+  "UNIT_HEIGHT": 405.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/AvalancheSmallIcePillar.lua": {
+  "UNIT_HEIGHT": 205.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/AvalancheStatue.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/BarricadeA.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Barricade_Demon.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 240.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Barrier_CreateMachine_Fire.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Barrier_CreateMachine_Ice.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/BasicPet.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_2>",
+  "UNIT_SCALE": 0.7
+ },
+ "data037/BatA.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatA_NoDrop.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatB.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatB_Fire.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatB_Fire_Common.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatB_Fire_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatC.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BatKing.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BatKing_Small.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.4,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Bat_Sonic.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Bee.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeAssault.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeBomb.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeBombHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeBomb_NoDrop.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeNasod.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeePoison.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeePoisonHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeePoison_NoDrop.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BeeQueen.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Bee_Arcade.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Bee_Jump.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Bee_NoDrop.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BendersUpgrade_Expert.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BendersUpgrade_Hard.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BendersUpgrade_Normal.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/BendersUpgrade_Normal_Event.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_B.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_BlackDay.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Benders_Expert.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_Hard.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_Nasword.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_Normal.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_Normal_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Benders_Thief.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/BesmaTotemBase.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Lizardman_Saurus.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Besma_Rock.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Besma_Rock_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Besma_Rock_Big_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Besma_Rock_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Besma_Rock_Common_Start.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Besma_Rock_Controler.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_Common_End.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_End.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_End_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Controler_Extra.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Rock_Small.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.25,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Besma_Rock_Small_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.25,
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Besma_Rock_Small_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.25,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Besma_Rock_Small_Controler_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Besma_Saurus_High.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Besma_Saurus_High_Dark.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Besma_Saurus_High_Dark_Common.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Besma_Saurus_High_Dark_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Black_Flower_Front.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Black_Flower_Trap.lua": {
+  "ADD_POS_Y": -200.0,
+  "UNIT_HEIGHT": -100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Blood_Eater.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Blood_Linker.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Bloody_Aisha_Gliter.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Aisha_Gliter_Hell.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Archer.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Archer_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Bomb.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Bomb_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Hammer.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Bloody_Gliter_Hammer_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Bloody_Gliter_Lance.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Lance_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Shield.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Shield_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Thief.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Gliter_Thief_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Raven_Gliter.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Raven_Gliter_Hell.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Rena_Gliter.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Rena_Gliter_Hell.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Bloody_Unohound.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Bloody_Unohound_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Bloody_Wyvern.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Bobosse.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Bone_Gargoyle.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Box.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/BoxDropper.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Box_Altera.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Besma1.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Besma2.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Hamel.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Peita.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Tutorial.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Tutorial2.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_Velder.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Box_event.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Broken_Tower.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Bunker.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Cactus.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Cactus_Fire.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Cactus_King.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/CannonFort_Parasite_Body.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/CannonFort_Parasite_Body_Armor.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/CannonFort_Parasite_Body_Shell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 1000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/CannonFort_Parasite_Bottom_Cannon.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/CannonFort_Parasite_Bottom_Eye.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/CannonFort_Parasite_Top_Cannon.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/CannonFort_Parasite_Top_Eye.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/Cannon_Big.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Cannon_Big_Gate.lua": {
+  "UNIT_HEIGHT": 280.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Cannon_Demon.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Cannon_Heavy_Machine_Gun.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Cannon_Mini.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Cannon_Mini_Up.lua": {
+  "UNIT_HEIGHT": -100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Cave_Of_Magmanta_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/ChainGateBossPost.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGateBoss_Red.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGatePost.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGatePostExtra.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGate_Extra.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGate_Green.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGate_Red.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChainGate_Yellow.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Chest.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChestMonster.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Chest_Arcade.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ChillingSpineTrap.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Chilling_Hedgehog.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Christmas_Box.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Coackatrigle.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Coackatrigle_Boss.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/ConradTheOdd.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Coral_Serpent.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 1050.0
+ },
+ "data037/CrazyPuppetNotMove.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 350.0
+ },
+ "data037/CrazyPuppetNotMove_Hell.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 350.0
+ },
+ "data037/Crazy_Puppet.lua": {
+  "UNIT_HEIGHT": 375.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/Crazy_Puppet_Doll.lua": {
+  "UNIT_HEIGHT": 75.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Crazy_Puppet_Small_False.lua": {
+  "UNIT_HEIGHT": 75.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/Crazy_Puppet_Small_True.lua": {
+  "UNIT_HEIGHT": 75.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/DEFENCE_AIRSHIP_SOLDIER_SWORDMAN.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 110.0
+ },
+ "data037/Darkelf_Boss.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Darkelf_Boss_DP.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Darkelf_Sentinel.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.16,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Deepsea_Fish.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Defence_Ancient_Nasod_Sentry.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Defence_Blood_Eater.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Defence_Crazy_Puppet.lua": {
+  "UNIT_HEIGHT": 375.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/Defence_Crystal.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Defence_Crystal_Small.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Defence_Dark_Ball.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Defence_Dark_Ball_Expert.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Defence_Dark_Ball_Hard.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Defence_Darkelf_Sentinel.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.16,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Defence_Darkness_Boss.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Defence_Darkness_Boss_Expert.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Defence_Darkness_Boss_Hard.lua": {
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 600.0
+ },
+ "data037/Defence_Durahan_Knight.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 220.0
+ },
+ "data037/Defence_GhostMagician.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Defence_Gliter_Archer.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Archer_Boss.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.33,
+  "UNIT_WIDTH": 160.0
+ },
+ "data037/Defence_Gliter_Archer_Great.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Frail_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Defence_Gliter_Hammer.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Hammer_Boss.lua": {
+  "UNIT_HEIGHT": 225.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Defence_Gliter_Hammer_Great.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Defence_Gliter_Lance.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Lance_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Shield.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Shield_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Thief_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Gliter_Thief_Great_Boss.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Golem_Boss.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 239.0
+ },
+ "data037/Defence_Golem_Stone.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Defence_Golem_Stone_Rage.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Defence_Lizardman_High.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Defence_Mana_Eater.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Defence_Nasod_Guard.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Defence_Raven_Clone.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Defence_Shadow_Blast.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Defence_Shadow_Blast_Boss.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 5.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Defence_Shadow_Stinger.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Defence_Shadow_Walker.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Soldier_Benders.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Defence_Square.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Defence_Square_Small.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Defence_Thief_Thin_Zero.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Defence_Unohound.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Defence_Wally8th.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Defence_cloe_the_corruption.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Developer_A.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Developer_B.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Developer_C.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Developer_D.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Developer_E.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/DownStoneTrap.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/DownStoneTrap_Besma.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Dullahan_Knight.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 220.0
+ },
+ "data037/Dungeon_Checker.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/EL_EXTRACTOR_NORMAL_A.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/EL_EXTRACTOR_NORMAL_B.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/El_Extractor_Earth.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/El_Extractor_Fire.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/El_Extractor_Ice.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/El_Extractor_Noval.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/El_Power_Plant.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/El_Power_Plant_Henir.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Elemental_Kenaz.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Ent.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Ent_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Ent_Small.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ent_Small_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.6,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ent_Small_Arcade2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.6,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ent_Small_Treeday.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.8,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ent_Treeday.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/EntangleTrapRena.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Event_Challenger.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Event_Doppelganger_Arme.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Event_Doppelganger_Elsword.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Event_Doppelganger_Eve.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Event_Doppelganger_Lire.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Event_Doppelganger_Raven.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Event_Frest_Fairy.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Event_Frest_Knight.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Event_Frest_Lord.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Event_Frest_Lord_Small.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Event_Nasod_Blader.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.55,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Event_el_thief.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/ExtraGate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/FLAME_BLUE_EVENT.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/FLAME_RED_EVENT.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Factory_PressMachine.lua": {
+  "UNIT_HEIGHT": 1000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Factory_PressMachine1.lua": {
+  "UNIT_HEIGHT": 1000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Factory_PressMachine2.lua": {
+  "UNIT_HEIGHT": 1000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Factory_PressMachine3.lua": {
+  "UNIT_HEIGHT": 1000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Fairy_guardian.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Fairy_guardian_blue.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Fairy_guardian_red.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Fire_Komodo.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Fire_Komodo_Common.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Fly_Lantern.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Fly_Lantern_Thunder.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Frozen_Water_Hall_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Frozen_Water_Temple_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Fuel_Tank.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/GEAR_RESPAWN_A.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GEAR_RESPAWN_B.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GEAR_TRAP.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 500.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0_Hell.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Gate_Of_Nightmare.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_2>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostClown.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostClown_Thunder.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/GhostClown_Thunder_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/GhostMagician.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Event1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Event2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Event3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Event_Boss.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.85,
+  "UNIT_WIDTH": 135.0
+ },
+ "data037/GhostMagician_Ragged.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/GhostMagician_Red.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ghost_Pporu.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Ghost_Soldier_Thunder.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Ghost_Soldier_Thunder_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/GiantPporu.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Arcade2.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Black.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Black_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_EVENT_COPPER.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_EVENT_GOLD.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.6,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_EVENT_SILVER.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.55,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Red.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_Red_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_White.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/GiantPporu_White_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Giant_Linker.lua": {
+  "UNIT_HEIGHT": 320.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 240.0
+ },
+ "data037/Giant_Puppet.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Giant_Puppet_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Giant_Sprigan.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Giant_Sprigan_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Giant_Unohound.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Giant_Unohound_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Alchemyst_Great.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Alchemyst_Great_Boss.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.3,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_EXTRA.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.3,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_Hell.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.3,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Gliter_Archer.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Archer_Boss.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.33,
+  "UNIT_WIDTH": 160.0
+ },
+ "data037/Gliter_Archer_Elite.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Archer_Great.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Archer_Great_Trap.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Bloody_Archer_Great_Trap.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Commander.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Frail_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Gliter_Frail_Great_Boss.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/Gliter_Great_Rock.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Gliter_Great_Stone.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Gliter_Hammer.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Hammer_Boss.lua": {
+  "UNIT_HEIGHT": 225.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Gliter_Hammer_Elite.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Hammer_Great.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Lance.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Lance_Elite.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Lance_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Lance_Great_Boss.lua": {
+  "UNIT_HEIGHT": 10.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Lance_Great_Mount.lua": {
+  "UNIT_HEIGHT": 10.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Necromancer.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Necromancer_Boss.lua": {
+  "UNIT_HEIGHT": 182.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 168.0
+ },
+ "data037/Gliter_Necromancer_Elite.lua": {
+  "UNIT_HEIGHT": 182.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 168.0
+ },
+ "data037/Gliter_Shield.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Shield_Elite.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Gliter_Shield_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Thief_Great.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Thief_Great_Boss.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Tomb.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Gliter_Tomb_Boss.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Gliter_Tomb_Hell.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Gliter_Vanguard.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 800.0
+ },
+ "data037/Gliter_Zombie.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gliter_Zombie_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Gochi_A.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Gochi_B.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Golem_Boss.lua": {
+  "UNIT_HEIGHT": 450.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 239.0
+ },
+ "data037/Golem_Stone.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Golem_Stone_Rage.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Guardian_Eve.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Guardian_Sp1_Eve.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Guardian_Sp1_Eve_Memo.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Guardian_Sp2_Eve.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Guardian_Sp2_Eve_Memo.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/HAGALAZ.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/HENIR_APPLE.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/HENIR_CODE_Q_PROTO_00.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Halloween_Benders_Nasword.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Halloween_Cactus.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Halloween_Darkelf_Boss.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Halloween_Dullahan_Knight.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 220.0
+ },
+ "data037/Halloween_Gliter_Hammer.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Halloween_Golem_Boss.lua": {
+  "UNIT_HEIGHT": 450.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 239.0
+ },
+ "data037/Halloween_Lizardman_ShamanKing.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Halloween_Mana_Eater.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Halloween_MonkeyKing.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 190.0
+ },
+ "data037/Halloween_Mushroom.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Halloween_Unohound.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Halloween_Victor_Last.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Halloween_WilliamPporu_Thief_Fire.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Hamel_Mirror.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Hamel_Mirror_Left.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Hamel_Mirror_Right.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/HenirChest.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/HenirGate_No.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/HenirGate_Yes.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Henir_Clear_Glave.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Henir_Cube_L.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Henir_Cube_R.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Henir_Hamel_Mirror_Left.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Henir_Hamel_Mirror_Right.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Henir_Three_Way.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Henir_cut_reporter.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>"
+ },
+ "data037/Horse.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/IS.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Ice_Pillar_Trap.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 800.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Ice_Rock.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Ice_Stinger.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/InvisibleDummy.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Joke_Pporu.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Komodo.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/LAGUZ.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/LatticeGate_BelowPassage.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 1500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/LatticeGate_Elder_Secret.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 1500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_High.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Dark.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Dark_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Dark_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Dark_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Dark_New.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Lizardman_High_Dark_New_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Lizardman_High_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_High_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Older.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Lizardman_Older_Black.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Lizardman_Older_Black_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Lizardman_Older_Black_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Lizardman_Older_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Lizardman_Shaman.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Dark.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Dark_A.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Dark_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Dark_Extra.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Dark_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_ShamanKing_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_Shaman_Dark.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_Shaman_Dark_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_Shaman_Dark_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_Shaman_Fire.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Lizardman_Spear.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Spear_Dark.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Spear_Dark_2.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.95,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Spear_Dark_2_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.95,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Spear_Dark_2_Hell.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.95,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lizardman_Spear_Red.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Lord_Knight_Corruption.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Lord_Knight_Respawn.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.001,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Luto.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_2>",
+  "UNIT_SCALE": 1.8,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_DARK.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_FIRE.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_ICE.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_LIGHT.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_NATURE.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/MUSHROOM_ELEMENTAL_WIND.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Ma_Gmanta.lua": {
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 550.0
+ },
+ "data037/Mana_Eater.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Mana_Linker.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Manta_Rai.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.18,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Manta_Res.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.25,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Mario_Block.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/MastA.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MastB.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MastC.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MastD.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MastE.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MastF.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Merman.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 110.0
+ },
+ "data037/Merman_Event.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 110.0
+ },
+ "data037/MonkeyA.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyA_NoDrop.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_NoDrop.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_Test1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_Test2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_Test3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_Test4.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyApple_Test5.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyB.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyB_NoDrop.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyBomb.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyBomb_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyBomb_Arcade2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyBomb_King.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/MonkeyBomb_King_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/MonkeyBoss.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MonkeyBoss_Easy.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MonkeyC.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyC_Boss.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MonkeyC_NoDrop.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/MonkeyKing.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 190.0
+ },
+ "data037/MonkeyRolling.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/MonkeyRolling_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/MonkeyRolling_Arcade2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/MonkeyRolling_Arcade3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Mouse.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/MouseHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Mouse_NoDrop.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Mushroom.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Mushroom_Easy.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Mushroom_Horn.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Mushroom_King.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Mushroom_King_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Mushroom_King_Black.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Mushroom_King_Black_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Mushroom_Poison.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Mushroom_Poison_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/NPC_Arme_VioletMage.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/NPC_DDongUGi_Elsword.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/NPC_Elsword_Parasite.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/NPC_Elsword_Parasite_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/NPC_Elsword_Parasite_Extra.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/NPC_Elsword_Parasite_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.6,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/NPC_Elsword_Swordman.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/NPC_Lire_ElvenRanger.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/NPC_Raven.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/NPC_Raven_Clone.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/NPC_Raven_Clone_B.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/NPC_Raven_Clone_Proto.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/NPC_Raven_Event.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/NasodRailHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Driller.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Driller_AIR.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 170.0
+ },
+ "data037/Nasod_Driller_Cannon.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Nasod_Driller_Cannon_Defect.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Nasod_Driller_Expert.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 170.0
+ },
+ "data037/Nasod_Driller_Treeday.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.45,
+  "UNIT_WIDTH": 170.0
+ },
+ "data037/Nasod_Element_Fire.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Fire_Eve.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Fire_Solo.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Fire_Solo_B.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Fire_Solo_B_Treeday.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Ice.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Ice_Solo.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Element_Ice_Solo_B.lua": {
+  "UNIT_HEIGHT": 228.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Nasod_Elite_Guard.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Nasod_Elite_Guard_P_Common.lua": {
+  "UNIT_HEIGHT": 190.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 190.0
+ },
+ "data037/Nasod_Elite_Guard_P_Hell.lua": {
+  "UNIT_HEIGHT": 190.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 190.0
+ },
+ "data037/Nasod_Guard.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Nasod_Guardian.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.2,
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/Nasod_Guardian_Small.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Nasod_Guardian_Small_P.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Nasod_Guardian_Small_P_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 140.0
+ },
+ "data037/Nasod_Guardian_Small_P_DIE.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 140.0
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 140.0
+ },
+ "data037/Nasod_Guardian_Small_P_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 140.0
+ },
+ "data037/Nasod_Healer.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Healer_Blader.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Healer_Blader_P_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Healer_Blader_P_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Inspector.lua": {
+  "UNIT_HEIGHT": 650.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 550.0
+ },
+ "data037/Nasod_Inspector_Extra.lua": {
+  "UNIT_HEIGHT": 650.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 550.0
+ },
+ "data037/Nasod_Inspector_Hell.lua": {
+  "UNIT_HEIGHT": 650.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 550.0
+ },
+ "data037/Nasod_King.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_King_Henir.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Maker.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Nasod_MinerFatA.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatA_AIR.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatA_Treeday.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatB.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatB_AIR.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatC.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatC_AIR.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatC_AIR_Treeday.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Nasod_MinerFatC_Defect.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 170.0
+ },
+ "data037/Nasod_MinerFatC_Defect_Die.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 170.0
+ },
+ "data037/Nasod_MinerThin.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MinerThin_AIR.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MinerThin_Big.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.15,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MinerThin_Defect.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MinerThin_Defect_Die.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MinerThin_Treeday.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Nasod_Mouse.lua": {
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_MouseHouse.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Rail.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Rail_Cart.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Nasod_Rail_Cart_Treeday.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/Nasod_Rail_Treeday.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.85,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Sheriff.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Nasod_Sheriff_Elite.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Nasod_Sheriff_Elite_P.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Nasod_Sheriff_Elite_P_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Nasod_Sheriff_Elite_P_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Nasod_Spray.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Spray_Ice.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Spray_Ice_P.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Spray_Ice_P_Common.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Spray_Ice_P_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Spray_Treeday.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Nasod_Watch.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_Eve.lua": {
+  "UNIT_HEIGHT": 110.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Nasod_Watch_Eve_Memo.lua": {
+  "UNIT_HEIGHT": 110.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Nasod_Watch_P.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_P_Common.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_P_DIE.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_P_DIE_Common.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_P_DIE_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_P_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Nasod_Watch_Treeday.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Npc_Aisha_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Aisha_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Aisha_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Aisha_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Aisha_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Chung_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Chung_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Chung_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Chung_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Chung_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Elsword_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Elsword_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Elsword_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Elsword_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Elsword_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Eve_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Eve_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Eve_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Eve_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Eve_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Raven_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Raven_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Raven_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Raven_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Raven_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Rena_01.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Rena_02.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Rena_03.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Rena_04.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Npc_Rena_05.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PD_Monster.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/PD_Monster_b.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>"
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_DARK.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<TRUE>",
+  "DEST_BLEND": "<D3DBLEND.D3DBLEND_SRCCOLOR>",
+  "NOT_CHANGE_COLOR": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "SRC_BLEND": "<D3DBLEND.D3DBLEND_SRCCOLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_FLAME.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<TRUE>",
+  "DEST_BLEND": "<D3DBLEND.D3DBLEND_SRCCOLOR>",
+  "NOT_CHANGE_COLOR": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "SRC_BLEND": "<D3DBLEND.D3DBLEND_SRCALPHA>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPOOK.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<TRUE>",
+  "DEST_BLEND": "<D3DBLEND.D3DBLEND_SRCALPHA>",
+  "NOT_CHANGE_COLOR": "<TRUE>",
+  "PET_COLOR_A": 150.0,
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "SRC_BLEND": "<D3DBLEND.D3DBLEND_SRCCOLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPRITE.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CARTOON_TEX_TYPE": "<CARTOON_TEX_TYPE.CTT_NORMAL>",
+  "CULL_MODE": "<TRUE>",
+  "DEST_BLEND": "<D3DBLEND.D3DBLEND_DESTALPHA>",
+  "NOT_CHANGE_COLOR": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "SRC_BLEND": "<D3DBLEND.D3DBLEND_SRCCOLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_HOLLO_WITCH_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_HOLLO_WITCH_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_HOLLO_WITCH_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_Haech_Dark_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Dark_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Dark_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Fire_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Fire_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Fire_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Ice_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Ice_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Ice_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Light_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Light_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Haech_Light_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Mystic_Blk_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3
+ },
+ "data037/PET_Mystic_Blk_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1
+ },
+ "data037/PET_Mystic_Blk_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Mystic_Norm_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3
+ },
+ "data037/PET_Mystic_Norm_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1
+ },
+ "data037/PET_Mystic_Norm_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Mystic_Red_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3
+ },
+ "data037/PET_Mystic_Red_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1
+ },
+ "data037/PET_Mystic_Red_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_Mystic_Wht_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3
+ },
+ "data037/PET_Mystic_Wht_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.1
+ },
+ "data037/PET_Mystic_Wht_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0
+ },
+ "data037/PET_PETTE_PPORU_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_PETTE_PPORU_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_PETTE_PPORU_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_PETTE_PPORU_STEB_3_Event.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_PETTE_PPORU_XMAS2010_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_1.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_2.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_3.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.9
+ },
+ "data037/PIRANHA_HOUSE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/PUMPKIN_BIG_BOX_1.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 10.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BIG_BOX_2.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 10.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BIG_BOX_3.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 10.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BIG_BOX_4.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 10.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BOX_1.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 4.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BOX_2.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 4.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BOX_3.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 4.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PUMPKIN_BOX_4.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 4.0,
+  "UNIT_WIDTH": 75.0
+ },
+ "data037/PVP_HERO_AMELIA.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_APPLE.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_BALAK.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_EDAN.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_LIME.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_LOW.lua": {
+  "UNIT_HEIGHT": 165.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 77.0
+ },
+ "data037/PVP_HERO_NOA.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_PENENSIO.lua": {
+  "UNIT_HEIGHT": 187.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 88.0
+ },
+ "data037/PVP_HERO_Q-PROTO_00.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_HERO_SPIKA.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/PVP_RUNE_GUARD.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Parasite.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/ParasiteHouse.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution_Common.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Common.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Extra.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Hell.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Parasite_Evolution.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Parasite_Evolution_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Parasite_Evolution_Hell.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Parasite_Evolution_Revers_Common.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Parasite_Evolution_Revers_Extra.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Parasite_Evolution_Revers_Hell.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Peita_Amethyst_Arm.lua": {
+  "UNIT_HEIGHT": 270.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 270.0
+ },
+ "data037/Peita_Amethyst_Body.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.05,
+  "UNIT_WIDTH": 240.0
+ },
+ "data037/Peita_Chapel_Boss_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Chapel_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Cuttysark.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Peita_Gargoyle_Stone.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Peita_Heart_Boss_Crossbow.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Peita_Jubigee.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Peita_Offerings_Alter_Obelisk.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Peita_Offerings_Alter_Obelisk_GatePost.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Peita_Offerings_Boss_Gate_Post.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Offerings_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Offerings_Gate_Post.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Plant_Drosera.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Plant_Overload_Center.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Peita_Plant_Overload_Center_Henir.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Peita_Plant_Whip_A.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Plant_Whip_B.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Spiral_Corridor_Boss_Gate_Post.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Spiral_Corridor_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Spiral_Corridor_Gate_Post.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Summon_Boss_A.lua": {
+  "UNIT_HEIGHT": 280.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 350.0
+ },
+ "data037/Peita_Under_Garden_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Post.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Stem.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Under_Garden_Gate_Post.lua": {
+  "UNIT_HEIGHT": 400.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Peita_Under_Garden_Gate_Stem.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Piranha.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Piranha_Land.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/PotBlue.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/PotRed.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/PotYellow.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Pporu_willam_cute.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/Pporu_willam_cute_thief.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/Ran.lua": {
+  "UNIT_HEIGHT": 140.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Rejection_Monkey.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Resiam_Boss_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Resiam_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Resiam_UnderWater_Boss_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Resiam_UnderWater_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/RockDropper_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ruben_El_Tree_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ruben_El_Tree_Gate_Post.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ruben_Mission.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/Ruben_Ruin_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Ruben_Swamp_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Rudolbbo_XMAS.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Rune_Slayer_Respawn.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.001,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BENDERS_CAVE_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_AIR_SHIP.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_NEST.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_ROAD.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_LAKE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_MINE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BESMA_MINE_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_BENDERS_CAVE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_BESMA_AIR_SHIP.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_BESMA_LAKE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_DRUID_FOREST.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_NATURE_CAVE.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_BENDERS_CAVE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_AIR_SHIP.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_LAKE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_DRUID_FOREST.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_BOSS_POST_NATURE_CAVE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_DRUID_FOREST_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_NATURE_CAVE_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BENDERS_CAVE_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_AIR_SHIP.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_NEST.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_ROAD.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_LAKE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_DRUID_FOREST_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_NATURE_CAVE_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_POST_WALLY_CASTLE_A.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SMALLGATE_WALLY_CASTLE_A.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SUMMON_PUMPKIN.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/SUMMON_PUMPKIN_expert.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/SUMMON_PUMPKIN_hard.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/SUMMON_PUMPKIN_normal.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Santa_chloe.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Scorpion.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/ScorpionKing.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.3,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/ScorpionKing_Expert.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.8,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Scorpion_Fire.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Shadow_Charger.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Shadow_Defender.lua": {
+  "UNIT_HEIGHT": 165.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Shadow_Fort_Charger.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 200.0
+ },
+ "data037/Shadow_Fort_Defender.lua": {
+  "UNIT_HEIGHT": 165.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Shadow_Fort_Trickster.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Shadow_Fort_Walker.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Shadow_Linker.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Shadow_Master.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 240.0
+ },
+ "data037/Shadow_Master_Dark_Ball.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Shadow_Sniper.lua": {
+  "UNIT_HEIGHT": 165.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Shadow_Sniper_Side.lua": {
+  "UNIT_HEIGHT": 165.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 144.0
+ },
+ "data037/Shadow_Stinger.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Shadow_Trickster.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Shadow_Trickster_TotemB.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Shadow_Trickster_TotemC.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Shadow_Voider.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Shadow_Walker.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Shadow_Walker_Event.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/ShockStick.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/ShockStick_None.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Siege_Tower.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 450.0
+ },
+ "data037/SmallGateBossPost.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGateBoss_Red.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGatePost.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGatePost_Caption1.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGatePost_Caption2.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGate_Green.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGate_Red.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallGate_Yellow.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallPporu.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallPporu_Black.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SmallPporu_Black_Common.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/SmallPporu_Black_Hell.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Soccer_Pporu.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Soldier_Benders.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Benders_Royal.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Benders_Royal_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Benders_Royal_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Benders_Thief.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Soldier_Benders_Thief_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Soldier_Benders_Thief_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Soldier_Benders_Thief_Hell.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Soldier_Benders_Thief_Strong.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Soldier_Crossbow.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Crossbow_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Crossbow_fire.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Crossbow_fire_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Crossbow_poison.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Crossbow_poison_Common.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Fat.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Fat_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Soldier_Thin.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SpikeBoardHerb.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SpikeBoardHerb_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 35.0
+ },
+ "data037/Spriggan_Big.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Spriggan_Entangle.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Spriggan_Light_Ball.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Spriggan_Small.lua": {
+  "UNIT_HEIGHT": 80.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Statue_of_Blue.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Statue_of_Red.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/SteamControler.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 250.0
+ },
+ "data037/SteamGeyser.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap2_Left.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap2_Right.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrapDown.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrapSide.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrapUp.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap_Down.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap_Left.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap_Right.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/SteamTrap_Up.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.75,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Summon.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 80.0
+ },
+ "data037/Taranvash.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Taranvash_Fake.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Targeting_Chung.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Thief_Fat.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Thief_Fat_Boss.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Thief_Thin.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Thief_Thin_Zero.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Thief_Thin_toto.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/Trap_Chain.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Trap_Chain_Red.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Trap_Column.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Trap_Column_None.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/TreeKnight.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/TreeKnight_Treeday.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Tutorial_Mars.lua": {
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Ufo_Aisha.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 60.0
+ },
+ "data037/Unohound.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/User_Mine.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Vampire_Linker.lua": {
+  "UNIT_HEIGHT": 320.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 3.0,
+  "UNIT_WIDTH": 240.0
+ },
+ "data037/Velder_Bridge_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Dwelling_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Dwelling_Gate_Post.lua": {
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Velder_Gate_Boss_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Gate_Small_Gate1.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.6,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Gate_Small_Gate2.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Mission.lua": {
+  "UNIT_HEIGHT": 130.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.25,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/Velder_Palace_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 600.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Velder_Stage6_Boss_Trap.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Velder_Stage6_Boss_Trap_Switch.lua": {
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/Velder_Wreck1.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Velder_Wreck2.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Velder_Wreck3.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Velder_Wreck4.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Velder_Wreck5.lua": {
+  "UNIT_HEIGHT": 500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 400.0
+ },
+ "data037/Velder_market_boss_gate.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Velder_market_gate.lua": {
+  "UNIT_HEIGHT": 300.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Victor.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/Victor_Last.lua": {
+  "APPLY_EFFECTSET_SCALE": "<TRUE>",
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 2.0,
+  "UNIT_WIDTH": 300.0
+ },
+ "data037/VortexTrap.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<TRUE>"
+ },
+ "data037/WATERWAY_CORE_RESPAWNER.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 50.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.001,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Wally7th.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally7th_Common.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally7th_Hell.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8thMk2.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8thMk2_Expert.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8thMk2_HELL.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8thMk2_Treeday.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Event.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Expert.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Fist.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Fist_Common.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Fist_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Laser.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Laser_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Laser_Common.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Laser_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Missile.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Missile_Arcade.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Missile_Common.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally8th_Missile_Hell.lua": {
+  "UNIT_HEIGHT": 180.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th_Armor.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/Wally9th_Armor_Expert.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/Wally9th_Eve.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th_Expert.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th_Treeday.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th_Type2.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.92,
+  "UNIT_WIDTH": 150.0
+ },
+ "data037/Wally9th_Type2_P.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.92,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Wally9th_Type2_P_Common.lua": {
+  "UNIT_HEIGHT": 195.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Wally9th_Type2_P_Hell.lua": {
+  "UNIT_HEIGHT": 195.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/Wally9th_Type2_Treeday.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.92,
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Waterway_Boss_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_CARTOON>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/Waterway_Gate.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 900.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/WilliamPporu_B.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_C.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_C_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Expert.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Genius.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Hard.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Korean_Clothes.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Manufacture.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Normal.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Normal_Event.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Santa.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Thief.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Thief_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Thief_Arcade_Event.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Thief_BlackDay.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Thief_Fire.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WilliamPporu_Treasure.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/WilliamPporu_Valentine.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/Wisp.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/Wisp_Arcade.lua": {
+  "ALPHA_BLEND": "<TRUE>",
+  "CULL_MODE": "<FALSE>",
+  "FORCE_BILLBOARD": "<TRUE>",
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 100.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0,
+  "Z_ENABLE": "<FALSE>"
+ },
+ "data037/WoodPostTrap.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WoodPostTrap_Arcade.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 0.7,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WoodenMushroom.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/WoodenMushroom_NoAttack.lua": {
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.3,
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/Wyvern.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 100.0
+ },
+ "data037/chicken.lua": {
+  "UNIT_HEIGHT": 120.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 96.0
+ },
+ "data037/chicken_female.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 0.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 0.0
+ },
+ "data037/cloe_the_corruption.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.22,
+  "UNIT_WIDTH": 130.0
+ },
+ "data037/dark_nephilim.lua": {
+  "UNIT_HEIGHT": 1500.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.0,
+  "UNIT_WIDTH": 1400.0
+ },
+ "data037/dark_nephilim_DP.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_HEIGHT": 375.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 330.0
+ },
+ "data037/dummy_big_move.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/dummy_big_wait.lua": {
+  "UNIT_HEIGHT": 350.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.4,
+  "UNIT_WIDTH": 120.0
+ },
+ "data037/dummy_move.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/dummy_wait.lua": {
+  "UNIT_HEIGHT": 150.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 70.0
+ },
+ "data037/red_knight_lord_knight.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/red_knight_rune_slayer.lua": {
+  "UNIT_HEIGHT": 250.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.5,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/rune_slayer_Corruption.lua": {
+  "UNIT_HEIGHT": 200.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_SCALE": 1.2,
+  "UNIT_WIDTH": 180.0
+ },
+ "data037/velder_market_wall_break01.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/velder_market_wall_break02.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/velder_market_wall_break03.lua": {
+  "RENDER_PARAM": "<RENDER_TYPE.RT_REAL_COLOR>",
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 50.0
+ },
+ "data037/velder_stage6_boss_wall.lua": {
+  "UNIT_HEIGHT": 3000.0,
+  "UNIT_LAYER": "<X2_LAYER.XL_UNIT_0>",
+  "UNIT_WIDTH": 2000.0
+ }
+}

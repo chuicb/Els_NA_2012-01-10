@@ -1,0 +1,4150 @@
+{
+ "data036/Arme_VioletMage.lua": {
+  "MOTION_FILE_NAME": "Motion_Arme_Common.x"
+ },
+ "data036/Chung_Iron_Cannon.lua": {
+  "MOTION_FILE_NAME": "Motion_CHUNG_Common.x"
+ },
+ "data036/Elsword_SwordMan.lua": {
+  "MOTION_FILE_NAME": "Motion_Elsword_Common.x"
+ },
+ "data036/Eve_Nasod.lua": {
+  "MOTION_FILE_NAME": "Motion_EVE_Common.x"
+ },
+ "data036/Lire_ElvenRanger.lua": {
+  "MOTION_FILE_NAME": "Motion_Lire_Common.x"
+ },
+ "data036/RAVEN_FIGHTER.lua": {
+  "MOTION_FILE_NAME": "Motion_Raven_Common.x"
+ },
+ "data037/ANCIENT_CRAB.lua": {
+  "MOTION_FILE_NAME": "Motion_ANCIENT_CRAB.x"
+ },
+ "data037/ANCIENT_ICE_CRAB.lua": {
+  "MOTION_ANI_TEX_XET": "ANCIENT_CRAB_A.xet",
+  "MOTION_CHANGE_TEX_XET": "ANCIENT_CRAB_A.xet",
+  "MOTION_FILE_NAME": "Motion_ANCIENT_CRAB.x"
+ },
+ "data037/Airship_Soldier_Gunner.lua": {
+  "MOTION_FILE_NAME": "Motion_AirShip_Soldier_Gunner.x"
+ },
+ "data037/Airship_Soldier_High.lua": {
+  "MOTION_FILE_NAME": "Motion_AirShip_Solder_High.X"
+ },
+ "data037/Airship_Soldier_RepairMan.lua": {
+  "MOTION_FILE_NAME": "Motion_AirShip_Soldier_RepairMan.x"
+ },
+ "data037/Airship_Soldier_SwordMan.lua": {
+  "MOTION_FILE_NAME": "Motion_AirShip_Soldier_SwordMan.X"
+ },
+ "data037/Aisha_PigBat.lua": {
+  "MOTION_FILE_NAME": "AVP_SUMMON_BAT_MESH_EFFECT.X"
+ },
+ "data037/Aisha_StoneWall.lua": {
+  "MOTION_FILE_NAME": "EM_Stone_Wall_Effect.x"
+ },
+ "data037/Alarm_SystemA.lua": {
+  "MOTION_FILE_NAME": "Motion_Alarm_SystemA.X"
+ },
+ "data037/Alarm_SystemB.lua": {
+  "MOTION_FILE_NAME": "Motion_Alarm_SystemB.X"
+ },
+ "data037/Alarm_SystemB_Move.lua": {
+  "MOTION_FILE_NAME": "Motion_Alarm_SystemB.X"
+ },
+ "data037/Alarm_SystemC.lua": {
+  "MOTION_FILE_NAME": "Motion_Alarm_SystemC.X"
+ },
+ "data037/Alarm_SystemC_Move.lua": {
+  "MOTION_FILE_NAME": "Motion_Alarm_SystemC.X"
+ },
+ "data037/Altera_Mine.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Altera_Mine_None.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine_None.X"
+ },
+ "data037/AncientPporu.lua": {
+  "MOTION_FILE_NAME": "Ancient_Pporu.x"
+ },
+ "data037/Ancient_Bone_Dragon.lua": {
+  "MOTION_FILE_NAME": "NUI_ANCIENT_BONE_DRAGON.x"
+ },
+ "data037/Ancient_Bone_Dragon_Extra.lua": {
+  "MOTION_FILE_NAME": "NUI_ANCIENT_BONE_DRAGON.x"
+ },
+ "data037/Ancient_Bone_Dragon_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_ANCIENT_BONE_DRAGON.x"
+ },
+ "data037/Ancient_Coackatrigle.lua": {
+  "MOTION_FILE_NAME": "Motion_ANCIENT_COACKATRIGLE.x"
+ },
+ "data037/Ancient_Nasod_Guard.lua": {
+  "MOTION_FILE_NAME": "Motion_ANCIENT_NASOD_GUARD.x"
+ },
+ "data037/Ancient_Nasod_Sentry.lua": {
+  "MOTION_FILE_NAME": "Motion_ANCIENT_NASOD_SENTRY.x"
+ },
+ "data037/Ancient_Nasod_Sentry_Mini.lua": {
+  "MOTION_FILE_NAME": "Motion_ANCIENT_NASOD_SENTRY.x"
+ },
+ "data037/Armadillo.lua": {
+  "MOTION_FILE_NAME": "Motion_Armadillo.x"
+ },
+ "data037/Armadillo_Earth.lua": {
+  "MOTION_CHANGE_TEX_XET": "Armadillo_Earth.xet",
+  "MOTION_FILE_NAME": "Motion_Armadillo.x"
+ },
+ "data037/Armadillo_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Armadillo_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Armadillo.x"
+ },
+ "data037/Armadillo_King.lua": {
+  "MOTION_FILE_NAME": "Motion_Armadillo.x"
+ },
+ "data037/Atomic_Shield_Eve.lua": {
+  "MOTION_FILE_NAME": "ATOMIC_SHIELD_barrier.X"
+ },
+ "data037/Avalanche.lua": {
+  "MOTION_FILE_NAME": "Motion_AVALANCHE.x"
+ },
+ "data037/AvalancheBigIcePillar.lua": {
+  "MOTION_FILE_NAME": "AV_MaC_BigIceTower.x"
+ },
+ "data037/AvalancheSmallIcePillar.lua": {
+  "MOTION_FILE_NAME": "AV_MaC_SmallIceTower.x"
+ },
+ "data037/AvalancheStatue.lua": {
+  "MOTION_FILE_NAME": "Motion_AVALANCHE_Stone.X"
+ },
+ "data037/BarricadeA.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Barricade_Demon.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_BARRICADE_DEMON.X"
+ },
+ "data037/Barrier_CreateMachine_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Barrier_CreateMachine_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Barrier_CreateMachine_Ice.X"
+ },
+ "data037/Barrier_CreateMachine_Ice.lua": {
+  "MOTION_FILE_NAME": "Motion_Barrier_CreateMachine_Ice.X"
+ },
+ "data037/BasicPet.lua": {
+  "MOTION_FILE_NAME": "Motion_Crystal_of_Life.X"
+ },
+ "data037/BatA.lua": {
+  "MOTION_FILE_NAME": "Motion_BatA.x"
+ },
+ "data037/BatA_NoDrop.lua": {
+  "MOTION_FILE_NAME": "Motion_BatA.x"
+ },
+ "data037/BatB.lua": {
+  "MOTION_FILE_NAME": "Motion_BatB.x"
+ },
+ "data037/BatB_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Bat_B_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_BatB.x"
+ },
+ "data037/BatB_Fire_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Bat_B_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_BatB.x"
+ },
+ "data037/BatB_Fire_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Bat_B_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_BatB.x"
+ },
+ "data037/BatC.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Bat_B_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_BatB.x"
+ },
+ "data037/BatKing.lua": {
+  "MOTION_FILE_NAME": "Motion_BatBig.x"
+ },
+ "data037/BatKing_Small.lua": {
+  "MOTION_FILE_NAME": "Motion_BatBig.x"
+ },
+ "data037/Bat_Sonic.lua": {
+  "MOTION_CHANGE_TEX_XET": "Bat_Sonic.xet",
+  "MOTION_FILE_NAME": "Motion_BatBig.x"
+ },
+ "data037/Bee.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_Bee_Basic.x"
+ },
+ "data037/BeeAssault.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_BeeAssault.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_BeeAssault.xet",
+  "MOTION_FILE_NAME": "Motion_Bee.x"
+ },
+ "data037/BeeBomb.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_BeeBomb.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_BeeBomb.xet",
+  "MOTION_FILE_NAME": "Motion_Bee.x"
+ },
+ "data037/BeeBombHouse.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_BeeBombHouse.xet",
+  "MOTION_FILE_NAME": "Motion_BeeHouse.x"
+ },
+ "data037/BeeBomb_NoDrop.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_BeeBomb.xet",
+  "MOTION_FILE_NAME": "Motion_Bee.x"
+ },
+ "data037/BeeHouse.lua": {
+  "MOTION_FILE_NAME": "Motion_BeeHouse.x"
+ },
+ "data037/BeeNasod.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Bee.x"
+ },
+ "data037/BeePoison.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_BeePoison.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_BeePoison.xet",
+  "MOTION_FILE_NAME": "Motion_Bee_Basic.x"
+ },
+ "data037/BeePoisonHouse.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_BeePoisonHouse.xet",
+  "MOTION_FILE_NAME": "Motion_BeeHouse.x"
+ },
+ "data037/BeePoison_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_BeePoison.xet",
+  "MOTION_FILE_NAME": "Motion_Bee_Basic.x"
+ },
+ "data037/BeeQueen.lua": {
+  "MOTION_FILE_NAME": "Motion_Bee_Hell.x"
+ },
+ "data037/Bee_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_Bee.x"
+ },
+ "data037/Bee_Jump.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_Bee_Basic.x"
+ },
+ "data037/Bee_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_Bee.x"
+ },
+ "data037/BendersUpgrade_Expert.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Upgrade.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Upgrade.x"
+ },
+ "data037/BendersUpgrade_Hard.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Upgrade.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Upgrade.x"
+ },
+ "data037/BendersUpgrade_Normal.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Upgrade.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Upgrade.x"
+ },
+ "data037/BendersUpgrade_Normal_Event.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Upgrade.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Upgrade.x"
+ },
+ "data037/Benders_B.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_BendersB.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_BendersB.xet",
+  "MOTION_FILE_NAME": "Motion_Benders.x"
+ },
+ "data037/Benders_BlackDay.lua": {
+  "MOTION_FILE_NAME": "Motion_BENDERS_BLACKDAY.x"
+ },
+ "data037/Benders_Expert.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders.xet",
+  "MOTION_FILE_NAME": "Motion_Benders.x"
+ },
+ "data037/Benders_Hard.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders.xet",
+  "MOTION_FILE_NAME": "Motion_Benders.x"
+ },
+ "data037/Benders_Nasword.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Nasword.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Benders_Nasword.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Nasod.X"
+ },
+ "data037/Benders_Normal.lua": {
+  "MOTION_FILE_NAME": "Motion_New_Benders.x"
+ },
+ "data037/Benders_Normal_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders.xet",
+  "MOTION_FILE_NAME": "Motion_Benders.x"
+ },
+ "data037/Benders_Thief.lua": {
+  "MOTION_FILE_NAME": "Motion_Benders_Thief.X"
+ },
+ "data037/BesmaTotemBase.lua": {
+  "MOTION_FILE_NAME": "Motion_Totem.X"
+ },
+ "data037/Besma_Lizardman_Saurus.lua": {
+  "MOTION_FILE_NAME": "NUI_Besma_LizardMan_Saurus.x"
+ },
+ "data037/Besma_Rock.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Arcade.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Big_Common.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Common.lua": {
+  "MOTION_FILE_NAME": "stone_Common.x"
+ },
+ "data037/Besma_Rock_Common_Start.lua": {
+  "MOTION_FILE_NAME": "Besma_SC_001.x"
+ },
+ "data037/Besma_Rock_Controler.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_Arcade.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_Common.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_Common_End.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_End.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_End_Arcade.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Controler_Extra.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Rock_Small.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Small_Arcade.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Small_Common.lua": {
+  "MOTION_FILE_NAME": "stone.x"
+ },
+ "data037/Besma_Rock_Small_Controler_Arcade.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Besma_Saurus_High.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_Besma_LizardMan_Saurus_High.xet",
+  "MOTION_FILE_NAME": "NUI_Besma_LizardMan_Saurus.x"
+ },
+ "data037/Besma_Saurus_High_Dark.lua": {
+  "MOTION_FILE_NAME": "NUI_Besma_LizardMan_High_Dark.x"
+ },
+ "data037/Besma_Saurus_High_Dark_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_Besma_LizardMan_High_DarkA.xet",
+  "MOTION_FILE_NAME": "NUI_Besma_LizardMan_High_Dark.x"
+ },
+ "data037/Besma_Saurus_High_Dark_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_Besma_LizardMan_High_DarkA.xet",
+  "MOTION_FILE_NAME": "NUI_Besma_LizardMan_High_Dark.x"
+ },
+ "data037/Black_Flower_Front.lua": {
+  "MOTION_FILE_NAME": "Motion_BLACK_FLOWER_TRAP.x"
+ },
+ "data037/Black_Flower_Trap.lua": {
+  "MOTION_FILE_NAME": "Motion_BLACK_FLOWER_TRAP_Top.x"
+ },
+ "data037/Blood_Eater.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Blood_Eater.xet",
+  "MOTION_FILE_NAME": "NUI_MANA_EATER.x"
+ },
+ "data037/Blood_Linker.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOOD_LINKER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_LINKER.x"
+ },
+ "data037/Bloody_Aisha_Gliter.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_MAGIC_GLITER.x"
+ },
+ "data037/Bloody_Aisha_Gliter_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_MAGIC_GLITER.x"
+ },
+ "data037/Bloody_Gliter_Archer.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_ARCHER.x"
+ },
+ "data037/Bloody_Gliter_Archer_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_ARCHER.x"
+ },
+ "data037/Bloody_Gliter_Bomb.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_GLITER_BOMB.X"
+ },
+ "data037/Bloody_Gliter_Bomb_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_GLITER_BOMB.X"
+ },
+ "data037/Bloody_Gliter_Hammer.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_HAMMER.x"
+ },
+ "data037/Bloody_Gliter_Hammer_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_HAMMER.x"
+ },
+ "data037/Bloody_Gliter_Lance.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_LANCE.x"
+ },
+ "data037/Bloody_Gliter_Lance_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_LANCE.x"
+ },
+ "data037/Bloody_Gliter_Shield.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_SHIELD.x"
+ },
+ "data037/Bloody_Gliter_Shield_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_SHIELD.x"
+ },
+ "data037/Bloody_Gliter_Thief.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_THIEF.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_THIEF.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_THIEF.x"
+ },
+ "data037/Bloody_Gliter_Thief_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_THIEF.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_THIEF.xet",
+  "MOTION_FILE_NAME": "Motion_BLOODY_GLITER_THIEF.x"
+ },
+ "data037/Bloody_Raven_Gliter.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_RAVEN_GLITER.x"
+ },
+ "data037/Bloody_Raven_Gliter_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_RAVEN_GLITER.x"
+ },
+ "data037/Bloody_Rena_Gliter.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_RENA_GLITER.x"
+ },
+ "data037/Bloody_Rena_Gliter_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_BLOODY_RENA_GLITER.x"
+ },
+ "data037/Bloody_Unohound.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/Bloody_Unohound_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/Bloody_Wyvern.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_WYVERN.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_WYVERN.xet",
+  "MOTION_FILE_NAME": "NUI_WYVERN.x"
+ },
+ "data037/Bobosse.lua": {
+  "MOTION_FILE_NAME": "Motion_BOBOSSE.x"
+ },
+ "data037/Bone_Gargoyle.lua": {
+  "MOTION_FILE_NAME": "NUI_Bone_Gargoyle.x"
+ },
+ "data037/Box.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/BoxDropper.lua": {
+  "MOTION_FILE_NAME": "Motion_Invisible_Object.X"
+ },
+ "data037/Box_Altera.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Altera.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Altera.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Besma1.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Besma1.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Besma1.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Besma2.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Besma2.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Besma2.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Hamel.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Hamel.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Hamel.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Peita.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Peita.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Peita.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Tutorial.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Tutorial2.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_Velder.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "Box_Velder.xet",
+  "MOTION_CHANGE_TEX_XET": "Box_Velder.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Box_event.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Broken_Tower.lua": {
+  "ADD_ROTATE_Y": 90.0,
+  "MOTION_FILE_NAME": "Motion_BROKEN_TOWNER.x"
+ },
+ "data037/Bunker.lua": {
+  "MOTION_FILE_NAME": "Motion_Bunker.X"
+ },
+ "data037/Cactus.lua": {
+  "MOTION_FILE_NAME": "Motion_Cactus.x"
+ },
+ "data037/Cactus_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Cactus_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Cactus.x"
+ },
+ "data037/Cactus_King.lua": {
+  "MOTION_FILE_NAME": "Motion_Cactus.x"
+ },
+ "data037/CannonFort_Parasite_Body.lua": {
+  "MOTION_FILE_NAME": "Motion_CanonFort_Parasite_Eye.x",
+  "MOTION_MULTI_TEX_XET": "Motion_CanonFort_Parasite_Eye.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/CannonFort_Parasite_Body_Armor.lua": {
+  "MOTION_FILE_NAME": "Motion_CanonFort_Parasite_Gate.X"
+ },
+ "data037/CannonFort_Parasite_Body_Shell.lua": {
+  "MOTION_FILE_NAME": "Motion_CanonFort_Parasite_Body.X"
+ },
+ "data037/CannonFort_Parasite_Bottom_Cannon.lua": {
+  "MOTION_FILE_NAME": "Motion_CanonFort_Parasite_Cacon2.x"
+ },
+ "data037/CannonFort_Parasite_Bottom_Eye.lua": {
+  "MOTION_FILE_NAME": "CanonFort_Parasite_SmallEye2.x"
+ },
+ "data037/CannonFort_Parasite_Top_Cannon.lua": {
+  "MOTION_FILE_NAME": "Motion_CanonFort_Parasite_Cacon1.x"
+ },
+ "data037/CannonFort_Parasite_Top_Eye.lua": {
+  "MOTION_FILE_NAME": "CanonFort_Parasite_SmallEye1.x"
+ },
+ "data037/Cannon_Big.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Battle_Cannon_Big.X"
+ },
+ "data037/Cannon_Big_Gate.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Altera_Battle_Cannon_Big_Gate.X",
+  "MOTION_MULTI_TEX_XET": "Motion_Extra_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Cannon_Demon.lua": {
+  "MOTION_FILE_NAME": "Motion_CANNON_DEMON.x"
+ },
+ "data037/Cannon_Heavy_Machine_Gun.lua": {
+  "MOTION_FILE_NAME": "Motion_BunkerCannon.x"
+ },
+ "data037/Cannon_Mini.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Battle_Cannon_Mini.x"
+ },
+ "data037/Cannon_Mini_Up.lua": {
+  "ADD_ROTATE_X": 180.0,
+  "MOTION_FILE_NAME": "Motion_Altera_Battle_Cannon_Mini.x"
+ },
+ "data037/Cave_Of_Magmanta_Gate.lua": {
+  "ADD_ROTATE_Y": -90.0,
+  "MOTION_FILE_NAME": "HAMEL_MAGMANTA_GATE.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/ChainGateBossPost.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_Gate_Boss_Post.X"
+ },
+ "data037/ChainGateBoss_Red.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Boss_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/ChainGatePost.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_GatePost.X"
+ },
+ "data037/ChainGatePostExtra.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "smallGateExtra.xet",
+  "MOTION_FILE_NAME": "Motion_Chain_GatePost.X"
+ },
+ "data037/ChainGate_Extra.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Chain_Gate_Extra.xet",
+  "MOTION_FILE_NAME": "Motion_Chain_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Extra.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/ChainGate_Green.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/ChainGate_Red.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/ChainGate_Yellow.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chain_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Yellow.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Chest.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chest.X"
+ },
+ "data037/ChestMonster.lua": {
+  "MOTION_FILE_NAME": "Motion_ChestMonster.x"
+ },
+ "data037/Chest_Arcade.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Chest.X"
+ },
+ "data037/ChillingSpineTrap.lua": {
+  "MOTION_FILE_NAME": "Motion_CHILLING_SPINE_TRAP.x"
+ },
+ "data037/Chilling_Hedgehog.lua": {
+  "MOTION_FILE_NAME": "Motion_CHILLING_HEDGEHOG.x"
+ },
+ "data037/Christmas_Box.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_ANI_TEX_XET": "BOX_XMAS.xet",
+  "MOTION_CHANGE_TEX_XET": "BOX_XMAS.xet",
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/Coackatrigle.lua": {
+  "MOTION_FILE_NAME": "Motion_COACKATRIGLE.x"
+ },
+ "data037/Coackatrigle_Boss.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Coackatrigle_boss.xet",
+  "MOTION_FILE_NAME": "Motion_COACKATRIGLE.x"
+ },
+ "data037/ConradTheOdd.lua": {
+  "MOTION_FILE_NAME": "Motion_CONRAD.x"
+ },
+ "data037/Coral_Serpent.lua": {
+  "MOTION_FILE_NAME": "Motion_CORAL_SERPENT.x"
+ },
+ "data037/CrazyPuppetNotMove.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET_NOT_MOVE.x"
+ },
+ "data037/CrazyPuppetNotMove_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET_NOT_MOVE.x"
+ },
+ "data037/Crazy_Puppet.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET.x"
+ },
+ "data037/Crazy_Puppet_Doll.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET_SMALL_TRUE.x"
+ },
+ "data037/Crazy_Puppet_Small_False.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET_SMALL_FALSE.x"
+ },
+ "data037/Crazy_Puppet_Small_True.lua": {
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET_SMALL_TRUE.x"
+ },
+ "data037/DEFENCE_AIRSHIP_SOLDIER_SWORDMAN.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_AIRSHIP_SOLDIER_SWORDMAN.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_AIRSHIP_SOLDIER_SWORDMAN.xet",
+  "MOTION_FILE_NAME": "Motion_AirShip_Solder_High.X"
+ },
+ "data037/Darkelf_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_DARKELF_BOSS.x"
+ },
+ "data037/Darkelf_Boss_DP.lua": {
+  "MOTION_FILE_NAME": "Motion_DARKELF_BOSS.x"
+ },
+ "data037/Darkelf_Sentinel.lua": {
+  "MOTION_FILE_NAME": "Motion_DARKELF_SENTINEL.x"
+ },
+ "data037/Deepsea_Fish.lua": {
+  "MOTION_FILE_NAME": "Motion_DEEPSEA_FISH.x"
+ },
+ "data037/Defence_Ancient_Nasod_Sentry.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_ANCIENT_NASOD_SENTRY.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_ANCIENT_NASOD_SENTRY.xet",
+  "MOTION_FILE_NAME": "Motion_ANCIENT_NASOD_SENTRY.x"
+ },
+ "data037/Defence_Blood_Eater.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Deffence_Blood_EATER.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Deffence_Blood_EATER.xet",
+  "MOTION_FILE_NAME": "NUI_MANA_EATER.x"
+ },
+ "data037/Defence_Crazy_Puppet.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_Deffence_CRAZY_PUPPET.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_Deffence_CRAZY_PUPPET.xet",
+  "MOTION_FILE_NAME": "Motion_CRAZY_PUPPET.x"
+ },
+ "data037/Defence_Crystal.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_CRYSTAL.X"
+ },
+ "data037/Defence_Crystal_Small.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_CRYSTAL.X"
+ },
+ "data037/Defence_Dark_Ball.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARK_BALL.X"
+ },
+ "data037/Defence_Dark_Ball_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARK_BALL.X"
+ },
+ "data037/Defence_Dark_Ball_Hard.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARK_BALL.X"
+ },
+ "data037/Defence_Darkelf_Sentinel.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_DARKELF_SENTINEL.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_DARKELF_SENTINEL.xet",
+  "MOTION_FILE_NAME": "Motion_DARKELF_SENTINEL.x"
+ },
+ "data037/Defence_Darkness_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARKNESS_BOSS.x"
+ },
+ "data037/Defence_Darkness_Boss_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARKNESS_BOSS.x"
+ },
+ "data037/Defence_Darkness_Boss_Hard.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARKNESS_BOSS.x"
+ },
+ "data037/Defence_Durahan_Knight.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_Deffence_DULLAHAN.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_Deffence_DULLAHAN.xet",
+  "MOTION_FILE_NAME": "Motion_DULLAHAN.x"
+ },
+ "data037/Defence_GhostMagician.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GHOST_MAGICIAN.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GHOST_MAGICIAN.xet",
+  "MOTION_FILE_NAME": "Motion_GhostMagician.x"
+ },
+ "data037/Defence_Gliter_Archer.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER.x"
+ },
+ "data037/Defence_Gliter_Archer_Boss.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_GLITER_ARCHER.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_GLITER_ARCHER.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ARCHER_BOSS.x"
+ },
+ "data037/Defence_Gliter_Archer_Great.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER_GREAT.x"
+ },
+ "data037/Defence_Gliter_Frail_Great.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_GLITER_FTAIL_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_GLITER_FTAIL_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_FRAIL_GREAT.x"
+ },
+ "data037/Defence_Gliter_Hammer.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER.x"
+ },
+ "data037/Defence_Gliter_Hammer_Boss.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_HAMMER_BOSS.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_HAMMER_BOSS.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER_BOSS.x"
+ },
+ "data037/Defence_Gliter_Hammer_Great.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER_GREAT.x"
+ },
+ "data037/Defence_Gliter_Lance.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE.x"
+ },
+ "data037/Defence_Gliter_Lance_Great.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE_GREAT.x"
+ },
+ "data037/Defence_Gliter_Shield.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_SHIELD.x"
+ },
+ "data037/Defence_Gliter_Shield_Great.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GLITER_LANCE_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_SHIELD_GREAT.x"
+ },
+ "data037/Defence_Gliter_Thief_Great.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_arc_gliter.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_arc_gliter.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_THIEF_GREAT.x"
+ },
+ "data037/Defence_Gliter_Thief_Great_Boss.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_Deffence_GLITER_THIEF_GREAT_BOSS.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_Deffence_GLITER_THIEF_GREAT_BOSS.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_THIEF_GREAT_BOSS.x"
+ },
+ "data037/Defence_Golem_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Boss.x"
+ },
+ "data037/Defence_Golem_Stone.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_GOLEM_STONE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_GOLEM_STONE.xet",
+  "MOTION_FILE_NAME": "Motion_Golem_Stone.x"
+ },
+ "data037/Defence_Golem_Stone_Rage.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Stone_Rage.x"
+ },
+ "data037/Defence_Lizardman_High.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_LIZARDMAN_HIGH.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_LIZARDMAN_HIGH.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Defence_Mana_Eater.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Deffence_MANA_EATER.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Deffence_MANA_EATER.xet",
+  "MOTION_FILE_NAME": "NUI_MANA_EATER.x"
+ },
+ "data037/Defence_Nasod_Guard.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_NASOD_GUARD.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_NASOD_GUARD.xet",
+  "MOTION_FILE_NAME": "Nasod_Guard.x"
+ },
+ "data037/Defence_Raven_Clone.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_RAVEN_CLONE.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_RAVEN_CLONE.xet",
+  "MOTION_FILE_NAME": "Motion_Nui_Raven_Clone.x"
+ },
+ "data037/Defence_Shadow_Blast.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_SHADOW_BLAST.x"
+ },
+ "data037/Defence_Shadow_Blast_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_SHADOW_BLAST_Boss.x"
+ },
+ "data037/Defence_Shadow_Stinger.lua": {
+  "MOTION_ANI_TEX_XET": "Nui_Deffence_Shadow_Stinger.xet",
+  "MOTION_CHANGE_TEX_XET": "Nui_Deffence_Shadow_Stinger.xet",
+  "MOTION_FILE_NAME": "Motion_Shadow_Stinger.x"
+ },
+ "data037/Defence_Shadow_Walker.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_Deffence_SHADOW_WALKER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_Deffence_SHADOW_WALKER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_WALKER.x"
+ },
+ "data037/Defence_Soldier_Benders.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_SOLDIER_BENDERS.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_SOLDIER_BENDERS.xet",
+  "MOTION_FILE_NAME": "Motion_Soldier_Benders.x"
+ },
+ "data037/Defence_Square.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARK_BALL.X"
+ },
+ "data037/Defence_Square_Small.lua": {
+  "MOTION_FILE_NAME": "Motion_DEFENCE_DARK_BALL.X"
+ },
+ "data037/Defence_Thief_Thin_Zero.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_THIEF_THIN_ZERO.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_THIEF_THIN_ZERO.xet",
+  "MOTION_FILE_NAME": "Motion_Thief_Thin_Zero.x"
+ },
+ "data037/Defence_Unohound.lua": {
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_UNOHOUND.xet",
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/Defence_Wally8th.lua": {
+  "MOTION_ANI_TEX_XET": "DEFENCE_WALLY_8TH.xet",
+  "MOTION_CHANGE_TEX_XET": "DEFENCE_WALLY_8TH.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Defence_cloe_the_corruption.lua": {
+  "MOTION_ANI_TEX_XET": "Deffence_DARKELF_BOSS.xet",
+  "MOTION_CHANGE_TEX_XET": "Deffence_DARKELF_BOSS.xet",
+  "MOTION_FILE_NAME": "Motion_CLOE_THE_CORRUPTION.x"
+ },
+ "data037/Developer_A.lua": {
+  "MOTION_FILE_NAME": "Motion_DEVELOPER_A.x"
+ },
+ "data037/Developer_B.lua": {
+  "MOTION_CHANGE_TEX_XET": "Mesh_Nui_Rainbow_B.xet",
+  "MOTION_FILE_NAME": "Motion_DEVELOPER_B.x"
+ },
+ "data037/Developer_C.lua": {
+  "MOTION_CHANGE_TEX_XET": "Mesh_Nui_Rainbow_C.xet",
+  "MOTION_FILE_NAME": "Motion_DEVELOPER_C.x"
+ },
+ "data037/Developer_D.lua": {
+  "MOTION_CHANGE_TEX_XET": "Mesh_Nui_Rainbow_D.xet",
+  "MOTION_FILE_NAME": "Motion_DEVELOPER_D.x"
+ },
+ "data037/Developer_E.lua": {
+  "MOTION_CHANGE_TEX_XET": "Mesh_Nui_Rainbow_E.xet",
+  "MOTION_FILE_NAME": "Motion_DEVELOPER_E.x"
+ },
+ "data037/DownStoneTrap.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_FILE_NAME": "Motion_Stone.X"
+ },
+ "data037/DownStoneTrap_Besma.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_StoneTrap.xet",
+  "MOTION_FILE_NAME": "Motion_Stone.X"
+ },
+ "data037/Dullahan_Knight.lua": {
+  "MOTION_FILE_NAME": "Motion_DULLAHAN.x"
+ },
+ "data037/Dungeon_Checker.lua": {
+  "MOTION_FILE_NAME": "Dummy_Ani_Wait.X"
+ },
+ "data037/EL_EXTRACTOR_NORMAL_A.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_NormalA.X"
+ },
+ "data037/EL_EXTRACTOR_NORMAL_B.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_NormalA.X"
+ },
+ "data037/El_Extractor_Earth.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_Earth.x"
+ },
+ "data037/El_Extractor_Fire.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_Fire.x"
+ },
+ "data037/El_Extractor_Ice.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_Ice.x"
+ },
+ "data037/El_Extractor_Noval.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Extractor_Nova.x"
+ },
+ "data037/El_Power_Plant.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Power_Plant.x"
+ },
+ "data037/El_Power_Plant_Henir.lua": {
+  "MOTION_FILE_NAME": "Motion_El_Power_Plant.x"
+ },
+ "data037/Elemental_Kenaz.lua": {
+  "MOTION_FILE_NAME": "Motion_Elemental_Kenaz.x"
+ },
+ "data037/Ent.lua": {
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Small.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Small.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Small_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Small.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Small_Arcade2.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Small.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Small_Treeday.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Event_Tree_Day.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Ent_Treeday.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Event_Tree_Day.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/EntangleTrapRena.lua": {
+  "MOTION_FILE_NAME": "SI_A_LSR_ENTANGLE_Effect_Seed.x"
+ },
+ "data037/Event_Challenger.lua": {
+  "MOTION_FILE_NAME": "Motion_Event_Challenge.x"
+ },
+ "data037/Event_Doppelganger_Arme.lua": {
+  "MOTION_FILE_NAME": "Motion_Arme.x"
+ },
+ "data037/Event_Doppelganger_Elsword.lua": {
+  "MOTION_FILE_NAME": "Motion_Elsword.x"
+ },
+ "data037/Event_Doppelganger_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Eve.x"
+ },
+ "data037/Event_Doppelganger_Lire.lua": {
+  "MOTION_FILE_NAME": "Motion_Lire.x"
+ },
+ "data037/Event_Doppelganger_Raven.lua": {
+  "MOTION_FILE_NAME": "Monster_Raven.x"
+ },
+ "data037/Event_Frest_Fairy.lua": {
+  "MOTION_FILE_NAME": "Nui_Fairy_Guardian.x"
+ },
+ "data037/Event_Frest_Knight.lua": {
+  "MOTION_ANI_TEX_XET": "FOREST_KNIGHT.xet",
+  "MOTION_CHANGE_TEX_XET": "FOREST_KNIGHT.xet",
+  "MOTION_FILE_NAME": "Tree_Knight.x"
+ },
+ "data037/Event_Frest_Lord.lua": {
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Event_Frest_Lord_Small.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ent_Small.xet",
+  "MOTION_FILE_NAME": "Motion_Ent.x"
+ },
+ "data037/Event_Nasod_Blader.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Healer_Blader.x"
+ },
+ "data037/Event_el_thief.lua": {
+  "MOTION_ANI_TEX_XET": "Event_Thief_Thin_Toto.xet",
+  "MOTION_CHANGE_TEX_XET": "Event_Thief_Thin_Toto.xet",
+  "MOTION_FILE_NAME": "Thief_Thin_Toto.x"
+ },
+ "data037/ExtraGate.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Extra_Gate.X",
+  "MOTION_MULTI_TEX_XET": "Motion_Extra_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/FLAME_BLUE_EVENT.lua": {
+  "MOTION_FILE_NAME": "Motion_Flame.x"
+ },
+ "data037/FLAME_RED_EVENT.lua": {
+  "MOTION_FILE_NAME": "Motion_Flame.x"
+ },
+ "data037/Factory_PressMachine.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Factory_Press.x"
+ },
+ "data037/Factory_PressMachine1.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Factory_Press.x"
+ },
+ "data037/Factory_PressMachine2.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Factory_Press.x"
+ },
+ "data037/Factory_PressMachine3.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Factory_Press.x"
+ },
+ "data037/Fairy_guardian.lua": {
+  "MOTION_FILE_NAME": "Nui_Fairy_Guardian.x"
+ },
+ "data037/Fairy_guardian_blue.lua": {
+  "MOTION_CHANGE_TEX_XET": "Fairy_guardian_Blue.xet",
+  "MOTION_FILE_NAME": "Nui_Fairy_Guardian.x"
+ },
+ "data037/Fairy_guardian_red.lua": {
+  "MOTION_CHANGE_TEX_XET": "Fairy_guardian_Red.xet",
+  "MOTION_FILE_NAME": "Nui_Fairy_Guardian.x"
+ },
+ "data037/Fire_Komodo.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_Besma_fire_komodo.xet",
+  "MOTION_FILE_NAME": "NUI_Besma_Komodo.x"
+ },
+ "data037/Fire_Komodo_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_Besma_fire_komodo.xet",
+  "MOTION_FILE_NAME": "NUI_Besma_Komodo.x"
+ },
+ "data037/Fly_Lantern.lua": {
+  "MOTION_FILE_NAME": "NUI_FLY_LANTERN.x"
+ },
+ "data037/Fly_Lantern_Thunder.lua": {
+  "MOTION_FILE_NAME": "NUI_FLY_LANTERN.x"
+ },
+ "data037/Frozen_Water_Hall_Gate.lua": {
+  "ADD_ROTATE_Y": -90.0,
+  "MOTION_FILE_NAME": "HAMEL_WATER_HALL_GATE.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Frozen_Water_Temple_Gate.lua": {
+  "ADD_ROTATE_Y": -90.0,
+  "MOTION_FILE_NAME": "HAMEL_WATERTEMPLE_GATE.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Fuel_Tank.lua": {
+  "ADD_ROTATE_Y": 20.0,
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/GEAR_RESPAWN_A.lua": {
+  "MOTION_FILE_NAME": "PD_MONSTER.X"
+ },
+ "data037/GEAR_RESPAWN_B.lua": {
+  "MOTION_FILE_NAME": "PD_MONSTER.X"
+ },
+ "data037/GEAR_TRAP.lua": {
+  "MOTION_FILE_NAME": "Motion_Gear.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE0_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE1.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE1_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE1.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE2.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE2_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE2.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE3.x"
+ },
+ "data037/GLITER_ALCHEMYST_GREAT_BOSS_STAGE3_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT_BOSS_STAGE3.x"
+ },
+ "data037/Gate_Of_Nightmare.lua": {
+  "MOTION_FILE_NAME": "Motion_Gate_Of_Nightmare.x"
+ },
+ "data037/GhostClown.lua": {
+  "MOTION_FILE_NAME": "Motion_Ghost_Clown.X"
+ },
+ "data037/GhostClown_Thunder.lua": {
+  "MOTION_FILE_NAME": "Motion_Ghost_Clown_Thunder.x"
+ },
+ "data037/GhostClown_Thunder_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_Ghost_Clown_Thunder.x"
+ },
+ "data037/GhostMagician.lua": {
+  "MOTION_FILE_NAME": "Motion_GhostMagician.x"
+ },
+ "data037/GhostMagician_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_GhostMagician.x"
+ },
+ "data037/GhostMagician_Event1.lua": {
+  "MOTION_FILE_NAME": "Motion_GHOST_MAGICIAN_EVENT1.X"
+ },
+ "data037/GhostMagician_Event2.lua": {
+  "MOTION_CHANGE_TEX_XET": "GHOST_MAGICIAN_EVENT2.XET",
+  "MOTION_FILE_NAME": "Motion_GHOST_MAGICIAN_EVENT1.X"
+ },
+ "data037/GhostMagician_Event3.lua": {
+  "MOTION_CHANGE_TEX_XET": "GHOST_MAGICIAN_EVENT3.XET",
+  "MOTION_FILE_NAME": "Motion_GHOST_MAGICIAN_EVENT1.X"
+ },
+ "data037/GhostMagician_Event_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_GHOST_MAGICIAN_EVENT_BOSS.x"
+ },
+ "data037/GhostMagician_Ragged.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_GhostMagician_Ragged.xet",
+  "MOTION_FILE_NAME": "Motion_GhostMagician.x"
+ },
+ "data037/GhostMagician_Red.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_GhostMagician_Red.xet",
+  "MOTION_FILE_NAME": "Motion_GhostMagician.x"
+ },
+ "data037/Ghost_Pporu.lua": {
+  "MOTION_FILE_NAME": "Motion_GHOST_PPORU.x"
+ },
+ "data037/Ghost_Soldier_Thunder.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ghost_Soldier_Thunder.xet",
+  "MOTION_FILE_NAME": "Motion_Ghost_Clown_Thunder.x"
+ },
+ "data037/Ghost_Soldier_Thunder_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Ghost_Soldier_Thunder.xet",
+  "MOTION_FILE_NAME": "Motion_Ghost_Clown_Thunder.x"
+ },
+ "data037/GiantPporu.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu.x"
+ },
+ "data037/GiantPporu_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu.x"
+ },
+ "data037/GiantPporu_Arcade2.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu.x"
+ },
+ "data037/GiantPporu_Black.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_Black_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_EVENT_COPPER.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu.x"
+ },
+ "data037/GiantPporu_EVENT_GOLD.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_Black.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_EVENT_SILVER.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Red.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_Red.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Red.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_Red_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Red.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_White.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/GiantPporu_White_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/Giant_Linker.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_GIANT_LINKER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_LINKER.x"
+ },
+ "data037/Giant_Puppet.lua": {
+  "MOTION_FILE_NAME": "Motion_GIANT_PUPPET.x"
+ },
+ "data037/Giant_Puppet_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_GIANT_PUPPET.x"
+ },
+ "data037/Giant_Sprigan.lua": {
+  "MOTION_FILE_NAME": "Motion_GIANT_SPRIGAN.x"
+ },
+ "data037/Giant_Sprigan_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_GIANT_SPRIGAN.x"
+ },
+ "data037/Giant_Unohound.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_FILE_NAME": "Motion_GIANT_UNOHOUND.x"
+ },
+ "data037/Giant_Unohound_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_UNOHOUND.xet",
+  "MOTION_FILE_NAME": "Motion_GIANT_UNOHOUND.x"
+ },
+ "data037/Gliter_Alchemyst_Great.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT.x"
+ },
+ "data037/Gliter_Alchemyst_Great_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_BOSS.x"
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_BOSS.x"
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_EXTRA.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_BOSS.x"
+ },
+ "data037/Gliter_Alchemyst_Secret_Boss_Hell.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0.xet",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_BOSS.x"
+ },
+ "data037/Gliter_Archer.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER.x"
+ },
+ "data037/Gliter_Archer_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_ARCHER_BOSS.x"
+ },
+ "data037/Gliter_Archer_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Gliter_Elite.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER.x"
+ },
+ "data037/Gliter_Archer_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER_GREAT.x"
+ },
+ "data037/Gliter_Archer_Great_Trap.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER_GREAT.x"
+ },
+ "data037/Gliter_Bloody_Archer_Great_Trap.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_BLOODY_GLITER_GREAT.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_ARCHER_GREAT.x"
+ },
+ "data037/Gliter_Commander.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_COMMANDER.x"
+ },
+ "data037/Gliter_Frail_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_FRAIL_GREAT.x"
+ },
+ "data037/Gliter_Frail_Great_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_FRAIL_GREAT_BOSS.x"
+ },
+ "data037/Gliter_Great_Rock.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_GREAT_STONE.x"
+ },
+ "data037/Gliter_Great_Stone.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_GREAT_STONE.x"
+ },
+ "data037/Gliter_Hammer.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER.x"
+ },
+ "data037/Gliter_Hammer_Boss.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER_BOSS.x"
+ },
+ "data037/Gliter_Hammer_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Gliter_Elite.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER.x"
+ },
+ "data037/Gliter_Hammer_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER_GREAT.x"
+ },
+ "data037/Gliter_Lance.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE.x"
+ },
+ "data037/Gliter_Lance_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Gliter_Elite.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE.x"
+ },
+ "data037/Gliter_Lance_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE_GREAT.x"
+ },
+ "data037/Gliter_Lance_Great_Boss.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE_GREAT_BOSS.x"
+ },
+ "data037/Gliter_Lance_Great_Mount.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_LANCE_GREAT.x"
+ },
+ "data037/Gliter_Necromancer.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_NECROMANCER.x"
+ },
+ "data037/Gliter_Necromancer_Boss.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_NECROMANCER_BOSS.x"
+ },
+ "data037/Gliter_Necromancer_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Gliter_Necromancer_Elite.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_NECROMANCER.x"
+ },
+ "data037/Gliter_Shield.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_SHIELD.x"
+ },
+ "data037/Gliter_Shield_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Gliter_Elite.xet",
+  "MOTION_FILE_NAME": "NUI_GLITER_SHIELD.x"
+ },
+ "data037/Gliter_Shield_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_SHIELD_GREAT.x"
+ },
+ "data037/Gliter_Thief_Great.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_THIEF_GREAT.x"
+ },
+ "data037/Gliter_Thief_Great_Boss.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_THIEF_GREAT_BOSS.x"
+ },
+ "data037/Gliter_Tomb.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_TOMBSTONE.x"
+ },
+ "data037/Gliter_Tomb_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_TOMBSTONE.x"
+ },
+ "data037/Gliter_Tomb_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_TOMBSTONE.x"
+ },
+ "data037/Gliter_Vanguard.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_VANGUARD.x"
+ },
+ "data037/Gliter_Zombie.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_ZOMBIE.x"
+ },
+ "data037/Gliter_Zombie_Hell.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_ZOMBIE.x"
+ },
+ "data037/Gochi_A.lua": {
+  "MOTION_FILE_NAME": "Motion_GOCHI_A.x"
+ },
+ "data037/Gochi_B.lua": {
+  "MOTION_FILE_NAME": "Motion_GOCHI_A.x"
+ },
+ "data037/Golem_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Boss.x"
+ },
+ "data037/Golem_Stone.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Stone.x"
+ },
+ "data037/Golem_Stone_Rage.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Stone_Rage.x"
+ },
+ "data037/Guardian_Eve.lua": {
+  "MOTION_FILE_NAME": "Eve_AT_ComboX5a_mesh.x"
+ },
+ "data037/Guardian_Sp1_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Guardian_Eve.x"
+ },
+ "data037/Guardian_Sp1_Eve_Memo.lua": {
+  "MOTION_FILE_NAME": "Motion_Guardian_Eve.x"
+ },
+ "data037/Guardian_Sp2_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Guardian_Eve.x"
+ },
+ "data037/Guardian_Sp2_Eve_Memo.lua": {
+  "MOTION_FILE_NAME": "Motion_Guardian_Eve.x"
+ },
+ "data037/HAGALAZ.lua": {
+  "MOTION_FILE_NAME": "Motion_HAGALAZ.x"
+ },
+ "data037/HENIR_APPLE.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_APPLE.x"
+ },
+ "data037/HENIR_CODE_Q_PROTO_00.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_Q-PROTO_00.x"
+ },
+ "data037/Halloween_Benders_Nasword.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Benders_Nasword.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Benders_Nasword.xet",
+  "MOTION_FILE_NAME": "Motion_Benders_Nasod.X"
+ },
+ "data037/Halloween_Cactus.lua": {
+  "MOTION_FILE_NAME": "Motion_Cactus.x"
+ },
+ "data037/Halloween_Darkelf_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_DARKELF_BOSS.x"
+ },
+ "data037/Halloween_Dullahan_Knight.lua": {
+  "MOTION_FILE_NAME": "Motion_DULLAHAN.x"
+ },
+ "data037/Halloween_Gliter_Hammer.lua": {
+  "MOTION_FILE_NAME": "NUI_GLITER_HAMMER.x"
+ },
+ "data037/Halloween_Golem_Boss.lua": {
+  "MOTION_FILE_NAME": "Motion_Golem_Boss.x"
+ },
+ "data037/Halloween_Lizardman_ShamanKing.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_ShamanKing.x"
+ },
+ "data037/Halloween_Mana_Eater.lua": {
+  "MOTION_FILE_NAME": "NUI_MANA_EATER.x"
+ },
+ "data037/Halloween_MonkeyKing.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_King.x"
+ },
+ "data037/Halloween_Mushroom.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/Halloween_Unohound.lua": {
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/Halloween_Victor_Last.lua": {
+  "MOTION_FILE_NAME": "Motion_VICTOR.x"
+ },
+ "data037/Halloween_WilliamPporu_Thief_Fire.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_Thief_Fire.x"
+ },
+ "data037/Hamel_Mirror.lua": {
+  "MOTION_FILE_NAME": "Motion_Mirror_Left.x"
+ },
+ "data037/Hamel_Mirror_Left.lua": {
+  "MOTION_FILE_NAME": "Motion_Mirror_Left.x"
+ },
+ "data037/Hamel_Mirror_Right.lua": {
+  "MOTION_FILE_NAME": "Motion_Mirror_Right.x"
+ },
+ "data037/HenirChest.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Henir_add_item_Box.x"
+ },
+ "data037/HenirGate_No.lua": {
+  "ADD_ROTATE_Y": 20.0,
+  "MOTION_FILE_NAME": "Henir_No_Gate.x"
+ },
+ "data037/HenirGate_Yes.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Henir_Yes_Gate.x"
+ },
+ "data037/Henir_Clear_Glave.lua": {
+  "MOTION_FILE_NAME": "Npc_HENIRE_Glaive.x"
+ },
+ "data037/Henir_Cube_L.lua": {
+  "MOTION_FILE_NAME": "Motion_Imire_Ground_Cube_L.x"
+ },
+ "data037/Henir_Cube_R.lua": {
+  "MOTION_FILE_NAME": "Motion_Imire_Ground_Cube_R.x"
+ },
+ "data037/Henir_Hamel_Mirror_Left.lua": {
+  "MOTION_FILE_NAME": "Motion_Mirror_Left.x"
+ },
+ "data037/Henir_Hamel_Mirror_Right.lua": {
+  "MOTION_FILE_NAME": "Motion_Mirror_Right.x"
+ },
+ "data037/Henir_Three_Way.lua": {
+  "MOTION_FILE_NAME": "Npc_HENIRE_Glaive.x"
+ },
+ "data037/Henir_cut_reporter.lua": {
+  "MOTION_FILE_NAME": "Dummy_Ani_Wait.x"
+ },
+ "data037/Horse.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Monkey_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey_Boss.x"
+ },
+ "data037/IS.lua": {
+  "MOTION_FILE_NAME": "Motion_IS.x"
+ },
+ "data037/Ice_Pillar_Trap.lua": {
+  "MOTION_ANI_TEX_XET": "Hamel_Water_Temple_IcePiller02.xet",
+  "MOTION_CHANGE_TEX_XET": "Hamel_Water_Temple_IcePiller02.xet",
+  "MOTION_FILE_NAME": "Motion_ICE_PILLAR_TRAP.x"
+ },
+ "data037/Ice_Rock.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_FILE_NAME": "Motion_ICE_ROCK.x"
+ },
+ "data037/Ice_Stinger.lua": {
+  "MOTION_ANI_TEX_XET": "Nui_Shadow_Stinger_A.xeta",
+  "MOTION_CHANGE_TEX_XET": "Nui_Shadow_Stinger_A.xet",
+  "MOTION_FILE_NAME": "Motion_Shadow_Stinger.x"
+ },
+ "data037/InvisibleDummy.lua": {
+  "MOTION_FILE_NAME": "Motion_Invisible_Object.X"
+ },
+ "data037/Joke_Pporu.lua": {
+  "MOTION_FILE_NAME": "Nui_PPORU_WILLIAM_Sopung.x"
+ },
+ "data037/Komodo.lua": {
+  "MOTION_FILE_NAME": "NUI_Besma_Komodo.x"
+ },
+ "data037/LAGUZ.lua": {
+  "MOTION_FILE_NAME": "Motion_LAGUZ.x"
+ },
+ "data037/LatticeGate_BelowPassage.lua": {
+  "MOTION_FILE_NAME": "Motion_LatticeGate_BelowPassage.x",
+  "MOTION_MULTI_TEX_XET": "Motion_LatticeGate_BelowPassage.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/LatticeGate_Elder_Secret.lua": {
+  "MOTION_CHANGE_TEX_XET": "LatticeGate_Elder_Secret.xet",
+  "MOTION_FILE_NAME": "Motion_LatticeGate_BelowPassage.x",
+  "MOTION_MULTI_TEX_XET": "LatticeGate_Elder_Secret.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Lizardman_High.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Dark.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Dark_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Dark_Expert.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Dark_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Dark_New.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_Lizardman_High_Dark_New.x"
+ },
+ "data037/Lizardman_High_Dark_New_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_High_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_Lizardman_High_Dark_New.x"
+ },
+ "data037/Lizardman_High_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_High_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_High.x"
+ },
+ "data037/Lizardman_Older.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_Older.x"
+ },
+ "data037/Lizardman_Older_Black.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Older_Black.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Older.x"
+ },
+ "data037/Lizardman_Older_Black_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Older_Black.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Older.x"
+ },
+ "data037/Lizardman_Older_Black_Expert.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Older_Black.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Older.x"
+ },
+ "data037/Lizardman_Older_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_Older.x"
+ },
+ "data037/Lizardman_Shaman.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_Shaman.x"
+ },
+ "data037/Lizardman_ShamanKing.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_ShamanKing.x"
+ },
+ "data037/Lizardman_ShamanKing_Dark.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SHAMANKING_DARK.x"
+ },
+ "data037/Lizardman_ShamanKing_Dark_A.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SHAMANKING_DARK.x"
+ },
+ "data037/Lizardman_ShamanKing_Dark_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SHAMANKING_DARK_COMMON.x"
+ },
+ "data037/Lizardman_ShamanKing_Dark_Extra.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SHAMANKING_DARK_COMMON.x"
+ },
+ "data037/Lizardman_ShamanKing_Dark_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SHAMANKING_DARK_COMMON.x"
+ },
+ "data037/Lizardman_ShamanKing_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_ShamanKing.x"
+ },
+ "data037/Lizardman_Shaman_Dark.lua": {
+  "MOTION_FILE_NAME": "MotionI_LIZARDMAN_SHAMAN_DARK.x"
+ },
+ "data037/Lizardman_Shaman_Dark_Common.lua": {
+  "MOTION_FILE_NAME": "MotionI_LIZARDMAN_SHAMAN_DARK.x"
+ },
+ "data037/Lizardman_Shaman_Dark_Hell.lua": {
+  "MOTION_FILE_NAME": "MotionI_LIZARDMAN_SHAMAN_DARK.x"
+ },
+ "data037/Lizardman_Shaman_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Shaman_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Shaman.x"
+ },
+ "data037/Lizardman_Spear.lua": {
+  "MOTION_FILE_NAME": "Motion_LizardMan_Spear.x"
+ },
+ "data037/Lizardman_Spear_Dark.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Spear_Dark.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Spear.x"
+ },
+ "data037/Lizardman_Spear_Dark_2.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SPEAR_DARK.x"
+ },
+ "data037/Lizardman_Spear_Dark_2_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SPEAR_DARK.x"
+ },
+ "data037/Lizardman_Spear_Dark_2_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_LIZARDMAN_SPEAR_DARK.x"
+ },
+ "data037/Lizardman_Spear_Red.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_LizardMan_Spear_Red.xet",
+  "MOTION_FILE_NAME": "Motion_LizardMan_Spear.x"
+ },
+ "data037/Lord_Knight_Corruption.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_RED_KNIGHT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_RED_KNIGHT.xet",
+  "MOTION_FILE_NAME": "Motion_RedKnightA.x"
+ },
+ "data037/Lord_Knight_Respawn.lua": {
+  "MOTION_FILE_NAME": "Motion_PIRANHA_HOUSE.x"
+ },
+ "data037/Luto.lua": {
+  "MOTION_FILE_NAME": "Motion_NPC_ALL_LUTO.X"
+ },
+ "data037/MUSHROOM_ELEMENTAL_DARK.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_DARK.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/MUSHROOM_ELEMENTAL_FIRE.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_FIRE.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/MUSHROOM_ELEMENTAL_ICE.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_ICE.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/MUSHROOM_ELEMENTAL_LIGHT.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_LIGHT.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/MUSHROOM_ELEMENTAL_NATURE.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_NATURE.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/MUSHROOM_ELEMENTAL_WIND.lua": {
+  "MOTION_CHANGE_TEX_XET": "MUSHROOM_BODY_WIND.XET",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/Ma_Gmanta.lua": {
+  "MOTION_FILE_NAME": "Motion_MA_GMANTA.x"
+ },
+ "data037/Mana_Eater.lua": {
+  "MOTION_FILE_NAME": "NUI_MANA_EATER.x"
+ },
+ "data037/Mana_Linker.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_MANA_LINKER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_LINKER.x"
+ },
+ "data037/Manta_Rai.lua": {
+  "MOTION_FILE_NAME": "_Motion_MANTA_RAY.x"
+ },
+ "data037/Manta_Res.lua": {
+  "MOTION_CHANGE_TEX_XET": "NUI_MANTA_RES.xet",
+  "MOTION_FILE_NAME": "_Motion_MANTA_RAY.x"
+ },
+ "data037/Mario_Block.lua": {
+  "MOTION_FILE_NAME": "Motion_Box.X"
+ },
+ "data037/MastA.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/MastB.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/MastC.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/MastD.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/MastE.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/MastF.lua": {
+  "MOTION_FILE_NAME": "Mast.x"
+ },
+ "data037/Merman.lua": {
+  "MOTION_FILE_NAME": "Motion_MERMAN.x"
+ },
+ "data037/Merman_Event.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_MERMAN_EVENT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_MERMAN_EVENT.xet",
+  "MOTION_FILE_NAME": "Motion_MERMAN.x"
+ },
+ "data037/MonkeyA.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyA_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyApple.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_Test1.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_Test2.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_Test3.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_Test4.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyApple_Test5.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyA.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyApple.x"
+ },
+ "data037/MonkeyB.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyB.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyB.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyB_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyB.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyB.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyBomb.lua": {
+  "MOTION_FILE_NAME": "Motion_MonkeyBomb.x"
+ },
+ "data037/MonkeyBomb_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_MonkeyBomb.x"
+ },
+ "data037/MonkeyBomb_Arcade2.lua": {
+  "MOTION_FILE_NAME": "Motion_MonkeyBomb.x"
+ },
+ "data037/MonkeyBomb_King.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Monkey_Bomb_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyBomb.x"
+ },
+ "data037/MonkeyBomb_King_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Monkey_Bomb_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_MonkeyBomb.x"
+ },
+ "data037/MonkeyBoss.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Monkey_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey_Boss.x"
+ },
+ "data037/MonkeyBoss_Easy.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Monkey_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey_Boss.x"
+ },
+ "data037/MonkeyC.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyC.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyC.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyC_Boss.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyC_Boss.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyC_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey_Boss.x"
+ },
+ "data037/MonkeyC_NoDrop.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyC.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyC.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey.x"
+ },
+ "data037/MonkeyKing.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_King.x"
+ },
+ "data037/MonkeyRolling.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_Rolling.X"
+ },
+ "data037/MonkeyRolling_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_Rolling.X"
+ },
+ "data037/MonkeyRolling_Arcade2.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_Rolling.X"
+ },
+ "data037/MonkeyRolling_Arcade3.lua": {
+  "MOTION_FILE_NAME": "Motion_Monkey_Rolling.X"
+ },
+ "data037/Mouse.lua": {
+  "MOTION_FILE_NAME": "Motion_Mouse.x"
+ },
+ "data037/MouseHouse.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Mouse_House.x"
+ },
+ "data037/Mouse_NoDrop.lua": {
+  "MOTION_FILE_NAME": "Motion_Mouse.x"
+ },
+ "data037/Mushroom.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/Mushroom_Easy.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Basic.x"
+ },
+ "data037/Mushroom_Horn.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_Horn.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Horn.x"
+ },
+ "data037/Mushroom_King.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_King.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_King.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/Mushroom_King_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_King.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_King.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/Mushroom_King_Black.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_King_Black.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_King_Black.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/Mushroom_King_Black_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_King_Black.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_King_Black.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/Mushroom_Poison.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_Poison.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/Mushroom_Poison_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_Poison.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom_Poison.x"
+ },
+ "data037/NPC_Arme_VioletMage.lua": {
+  "MOTION_FILE_NAME": "Motion_Arme.x"
+ },
+ "data037/NPC_DDongUGi_Elsword.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_DdongUGi_Elsowrd_Face.xet",
+  "MOTION_FILE_NAME": "Motion_DDongugi_Elsword.x"
+ },
+ "data037/NPC_Elsword_Parasite.lua": {
+  "MOTION_FILE_NAME": "Mesh_Elsword_Parasite.x"
+ },
+ "data037/NPC_Elsword_Parasite_Common.lua": {
+  "MOTION_FILE_NAME": "Mesh_Elsword_Parasite.x"
+ },
+ "data037/NPC_Elsword_Parasite_Extra.lua": {
+  "MOTION_FILE_NAME": "Mesh_Elsword_Parasite.x"
+ },
+ "data037/NPC_Elsword_Parasite_Hell.lua": {
+  "MOTION_FILE_NAME": "Mesh_Elsword_Parasite.x"
+ },
+ "data037/NPC_Elsword_Swordman.lua": {
+  "MOTION_FILE_NAME": "Motion_Elsword.x"
+ },
+ "data037/NPC_Lire_ElvenRanger.lua": {
+  "MOTION_FILE_NAME": "Motion_Lire.x"
+ },
+ "data037/NPC_Raven.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Raven_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Raven_Boss.x"
+ },
+ "data037/NPC_Raven_Clone.lua": {
+  "MOTION_FILE_NAME": "Motion_Nui_Raven_Clone.x"
+ },
+ "data037/NPC_Raven_Clone_B.lua": {
+  "MOTION_FILE_NAME": "Motion_Nui_Raven_Clone.x"
+ },
+ "data037/NPC_Raven_Clone_Proto.lua": {
+  "MOTION_FILE_NAME": "Motion_Nui_Raven_Clone.x"
+ },
+ "data037/NPC_Raven_Event.lua": {
+  "MOTION_FILE_NAME": "RAVEN_EVENT.x"
+ },
+ "data037/NasodRailHouse.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Rail_House.x"
+ },
+ "data037/Nasod_Driller.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller.x"
+ },
+ "data037/Nasod_Driller_AIR.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller.x"
+ },
+ "data037/Nasod_Driller_Cannon.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Driller_Cannon.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller_Cannon.x"
+ },
+ "data037/Nasod_Driller_Cannon_Defect.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Driller_Cannon.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller_Cannon.x"
+ },
+ "data037/Nasod_Driller_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller.x"
+ },
+ "data037/Nasod_Driller_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Driller.x"
+ },
+ "data037/Nasod_Element_Fire.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Fire.x"
+ },
+ "data037/Nasod_Element_Fire_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Fire_Eve.x"
+ },
+ "data037/Nasod_Element_Fire_Solo.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Fire.x"
+ },
+ "data037/Nasod_Element_Fire_Solo_B.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Fire.x"
+ },
+ "data037/Nasod_Element_Fire_Solo_B_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Fire.x"
+ },
+ "data037/Nasod_Element_Ice.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Ice.x"
+ },
+ "data037/Nasod_Element_Ice_Solo.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Ice.x"
+ },
+ "data037/Nasod_Element_Ice_Solo_B.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Element_Ice.x"
+ },
+ "data037/Nasod_Elite_Guard.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Elite_Guard.xet",
+  "MOTION_FILE_NAME": "Nasod_Guard.x"
+ },
+ "data037/Nasod_Elite_Guard_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Elite_Guard_P.xet",
+  "MOTION_FILE_NAME": "Nasod_Guard.x"
+ },
+ "data037/Nasod_Elite_Guard_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Elite_Guard_P.xet",
+  "MOTION_FILE_NAME": "Nasod_Guard.x"
+ },
+ "data037/Nasod_Guard.lua": {
+  "MOTION_FILE_NAME": "Nasod_Guard.x"
+ },
+ "data037/Nasod_Guardian.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P_DIE.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P_DIE_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Guardian_Small_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Nasod_Guardian_Small_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Guardian.x"
+ },
+ "data037/Nasod_Healer.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Healer.x"
+ },
+ "data037/Nasod_Healer_Blader.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Healer_Blader.x"
+ },
+ "data037/Nasod_Healer_Blader_P_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Healer_Blader.x"
+ },
+ "data037/Nasod_Healer_Blader_P_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Healer_Blader.x"
+ },
+ "data037/Nasod_Inspector.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Inspector.x"
+ },
+ "data037/Nasod_Inspector_Extra.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Inspector.x"
+ },
+ "data037/Nasod_Inspector_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Inspector.x"
+ },
+ "data037/Nasod_King.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_King.x"
+ },
+ "data037/Nasod_King_Henir.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_King.x"
+ },
+ "data037/Nasod_Maker.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Maker.x"
+ },
+ "data037/Nasod_MinerFatA.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_A.x"
+ },
+ "data037/Nasod_MinerFatA_AIR.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_MinerFat_A_AIR.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_A.x"
+ },
+ "data037/Nasod_MinerFatA_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_A.x"
+ },
+ "data037/Nasod_MinerFatB.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_B.x"
+ },
+ "data037/Nasod_MinerFatB_AIR.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_MinerFat_B_AIR.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_B.x"
+ },
+ "data037/Nasod_MinerFatC.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_C.x"
+ },
+ "data037/Nasod_MinerFatC_AIR.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_MinerFat_C_AIR.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_C.x"
+ },
+ "data037/Nasod_MinerFatC_AIR_Treeday.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_MinerFat_C_AIR.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerFat_C.x"
+ },
+ "data037/Nasod_MinerFatC_Defect.lua": {
+  "MOTION_FILE_NAME": "Nasod_MinerFatC_Defect.X"
+ },
+ "data037/Nasod_MinerFatC_Defect_Die.lua": {
+  "MOTION_FILE_NAME": "Nasod_MinerFatC_Defect.X"
+ },
+ "data037/Nasod_MinerThin.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerThin.x"
+ },
+ "data037/Nasod_MinerThin_AIR.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_MinerThin_Air.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerThin.x"
+ },
+ "data037/Nasod_MinerThin_Big.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Miner_Thin_Big.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerThin.x"
+ },
+ "data037/Nasod_MinerThin_Defect.lua": {
+  "MOTION_FILE_NAME": "Nasod_MinerThin_Defect.X"
+ },
+ "data037/Nasod_MinerThin_Defect_Die.lua": {
+  "MOTION_FILE_NAME": "Nasod_MinerThin_Defect.X"
+ },
+ "data037/Nasod_MinerThin_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_MinerThin.x"
+ },
+ "data037/Nasod_Mouse.lua": {
+  "MOTION_FILE_NAME": "Motion_Mouse_Nasod.x"
+ },
+ "data037/Nasod_MouseHouse.lua": {
+  "ADD_ROTATE_Y": -90.0,
+  "MOTION_FILE_NAME": "Motion_Mouse_House_Nasod.x"
+ },
+ "data037/Nasod_Rail.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Railer.X"
+ },
+ "data037/Nasod_Rail_Cart.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Railer_Cart.X"
+ },
+ "data037/Nasod_Rail_Cart_Treeday.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Railer_Cart_Event_Tree_day.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Railer_Cart.X"
+ },
+ "data037/Nasod_Rail_Treeday.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Railer_Event_Tree_day.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Railer.X"
+ },
+ "data037/Nasod_Sheriff.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Sheriff.x"
+ },
+ "data037/Nasod_Sheriff_Elite.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Sheriff_Elite.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Sheriff.x"
+ },
+ "data037/Nasod_Sheriff_Elite_P.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Sheriff_Elite_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_ELITE_SHERIFF_P.x"
+ },
+ "data037/Nasod_Sheriff_Elite_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Sheriff_Elite_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_ELITE_SHERIFF_P.x"
+ },
+ "data037/Nasod_Sheriff_Elite_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Sheriff_Elite_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_ELITE_SHERIFF_P.x"
+ },
+ "data037/Nasod_Spray.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Spray.x"
+ },
+ "data037/Nasod_Spray_Ice.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Spray_Ice.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Spray.x"
+ },
+ "data037/Nasod_Spray_Ice_P.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Spray_Ice_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_SPRAY_ICE_P.x"
+ },
+ "data037/Nasod_Spray_Ice_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Spray_Ice_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_SPRAY_ICE_P.x"
+ },
+ "data037/Nasod_Spray_Ice_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Spray_Ice_P.xet",
+  "MOTION_FILE_NAME": "Motion_NASOD_SPRAY_ICE_P.x"
+ },
+ "data037/Nasod_Spray_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Spray.x"
+ },
+ "data037/Nasod_Watch.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_Eve_Memo.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P_DIE.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P_DIE_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P_DIE_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Nasod_Watch_P.xet",
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Nasod_Watch_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Nasod_Watch.x"
+ },
+ "data037/Npc_Aisha_01.lua": {
+  "MOTION_FILE_NAME": "Npc_Arme_01.x"
+ },
+ "data037/Npc_Aisha_02.lua": {
+  "MOTION_FILE_NAME": "Npc_Arme_02.x"
+ },
+ "data037/Npc_Aisha_03.lua": {
+  "MOTION_FILE_NAME": "Npc_Arme_03.x"
+ },
+ "data037/Npc_Aisha_04.lua": {
+  "MOTION_FILE_NAME": "Npc_Arme_04.x"
+ },
+ "data037/Npc_Aisha_05.lua": {
+  "MOTION_FILE_NAME": "Npc_Arme_05.x"
+ },
+ "data037/Npc_Chung_01.lua": {
+  "MOTION_FILE_NAME": "Npc_CHUNG_01.x"
+ },
+ "data037/Npc_Chung_02.lua": {
+  "MOTION_FILE_NAME": "Npc_CHUNG_02.x"
+ },
+ "data037/Npc_Chung_03.lua": {
+  "MOTION_FILE_NAME": "Npc_CHUNG_03.x"
+ },
+ "data037/Npc_Chung_04.lua": {
+  "MOTION_FILE_NAME": "Npc_CHUNG_04.x"
+ },
+ "data037/Npc_Chung_05.lua": {
+  "MOTION_FILE_NAME": "Npc_CHUNG_05.x"
+ },
+ "data037/Npc_Elsword_01.lua": {
+  "MOTION_FILE_NAME": "Npc_Elsword_01.x"
+ },
+ "data037/Npc_Elsword_02.lua": {
+  "MOTION_FILE_NAME": "Npc_Elsword_02.x"
+ },
+ "data037/Npc_Elsword_03.lua": {
+  "MOTION_FILE_NAME": "Npc_Elsword_03.x"
+ },
+ "data037/Npc_Elsword_04.lua": {
+  "MOTION_FILE_NAME": "Npc_Elsword_04.x"
+ },
+ "data037/Npc_Elsword_05.lua": {
+  "MOTION_FILE_NAME": "Npc_Elsword_05.x"
+ },
+ "data037/Npc_Eve_01.lua": {
+  "MOTION_FILE_NAME": "Npc_Eve_01.x"
+ },
+ "data037/Npc_Eve_02.lua": {
+  "MOTION_FILE_NAME": "Npc_Eve_02.x"
+ },
+ "data037/Npc_Eve_03.lua": {
+  "MOTION_FILE_NAME": "Npc_Eve_03.x"
+ },
+ "data037/Npc_Eve_04.lua": {
+  "MOTION_FILE_NAME": "Npc_Eve_04.x"
+ },
+ "data037/Npc_Eve_05.lua": {
+  "MOTION_FILE_NAME": "Npc_Eve_05.x"
+ },
+ "data037/Npc_Raven_01.lua": {
+  "MOTION_FILE_NAME": "Npc_Raven_01.x"
+ },
+ "data037/Npc_Raven_02.lua": {
+  "MOTION_FILE_NAME": "Npc_Raven_02.x"
+ },
+ "data037/Npc_Raven_03.lua": {
+  "MOTION_FILE_NAME": "Npc_Raven_03.x"
+ },
+ "data037/Npc_Raven_04.lua": {
+  "MOTION_FILE_NAME": "Npc_Raven_04.x"
+ },
+ "data037/Npc_Raven_05.lua": {
+  "MOTION_FILE_NAME": "Npc_Raven_05.x"
+ },
+ "data037/Npc_Rena_01.lua": {
+  "MOTION_FILE_NAME": "Npc_RENA_01.x"
+ },
+ "data037/Npc_Rena_02.lua": {
+  "MOTION_FILE_NAME": "Npc_RENA_02.x"
+ },
+ "data037/Npc_Rena_03.lua": {
+  "MOTION_FILE_NAME": "Npc_RENA_03.x"
+ },
+ "data037/Npc_Rena_04.lua": {
+  "MOTION_FILE_NAME": "Npc_RENA_04.x"
+ },
+ "data037/Npc_Rena_05.lua": {
+  "MOTION_FILE_NAME": "Npc_RENA_05.x"
+ },
+ "data037/PD_Monster.lua": {
+  "MOTION_FILE_NAME": "PD_MONSTER.X"
+ },
+ "data037/PD_Monster_b.lua": {
+  "MOTION_FILE_NAME": "Dummy_Ani_Wait.x"
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_DARK.lua": {
+  "MOTION_ANI_TEX_XET": "PETIT_ANCIENT_HALLOW_DARK_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_PETIT_ANCIENT_HALLOW_DARK.x"
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_FLAME.lua": {
+  "MOTION_ANI_TEX_XET": "PETIT_ANCIENT_HALLOW_FLAME_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PETIT_ANCIENT_HALLOW_FLAME.xet",
+  "MOTION_FILE_NAME": "Motion_PETIT_ANCIENT_HALLOW_DARK.x"
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPOOK.lua": {
+  "MOTION_ANI_TEX_XET": "PETIT_ANCIENT_HALLOW_SPOOK_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PETIT_ANCIENT_HALLOW_SPOOK.xet",
+  "MOTION_FILE_NAME": "Motion_PETIT_ANCIENT_HALLOW_DARK.x"
+ },
+ "data037/PET_ANCIENT_PPORU_HALLOW_SPRITE.lua": {
+  "MOTION_ANI_TEX_XET": "PETIT_ANCIENT_HALLOW_SPRITE_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PETIT_ANCIENT_HALLOW_SPRITE.xet",
+  "MOTION_FILE_NAME": "Motion_PETIT_ANCIENT_HALLOW_DARK.x"
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_ANCIENT_PPORU_STEB_1_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_ANCIENT_PPORU_STEB_1.x"
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_ANCIENT_PPORU_STEB_2_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_ANCIENT_PPORU_STEB_2.x"
+ },
+ "data037/PET_ANCIENT_PPORU_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_ANCIENT_PPORU_STEB_3_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_ANCIENT_PPORU_STEB_3.x"
+ },
+ "data037/PET_HOLLO_WITCH_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PETTE_hollowitch_STEB_1_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_hollowitch_STEB_1.x"
+ },
+ "data037/PET_HOLLO_WITCH_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PETTE_hollowitch_STEB_2_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_hollowitch_STEB_2.x"
+ },
+ "data037/PET_HOLLO_WITCH_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PETTE_hollowitch_STEB_3_EYE.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_hollowitch_STEB_3.x"
+ },
+ "data037/PET_Haech_Dark_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Dark1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Dark1.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_1.x"
+ },
+ "data037/PET_Haech_Dark_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Dark2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Dark2.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_2.x"
+ },
+ "data037/PET_Haech_Dark_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Dark3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Dark3.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_3.x"
+ },
+ "data037/PET_Haech_Fire_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Fire1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Fire1.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_1.x"
+ },
+ "data037/PET_Haech_Fire_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Fire2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Fire2.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_2.x"
+ },
+ "data037/PET_Haech_Fire_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Fire3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Fire3.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_3.x"
+ },
+ "data037/PET_Haech_Ice_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Ice1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Ice1.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_1.x"
+ },
+ "data037/PET_Haech_Ice_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Ice2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Ice2.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_2.x"
+ },
+ "data037/PET_Haech_Ice_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Ice3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Ice3.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_3.x"
+ },
+ "data037/PET_Haech_Light_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Light1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Light1.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_1.x"
+ },
+ "data037/PET_Haech_Light_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Light2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Light2.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_2.x"
+ },
+ "data037/PET_Haech_Light_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Haech_Light3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Haech_Light3.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_hatchling_STEB_3.x"
+ },
+ "data037/PET_Mystic_Blk_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodBlack_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodBlack_1.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_1.x"
+ },
+ "data037/PET_Mystic_Blk_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodBlack_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodBlack_2.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_2.x"
+ },
+ "data037/PET_Mystic_Blk_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodBlack_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodBlack_3.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_3.x"
+ },
+ "data037/PET_Mystic_Norm_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_Nasod_1_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_1.x"
+ },
+ "data037/PET_Mystic_Norm_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_Nasod_2_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_2.x"
+ },
+ "data037/PET_Mystic_Norm_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_Nasod_3_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_3.x"
+ },
+ "data037/PET_Mystic_Red_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodRed_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodRed_1.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_1.x"
+ },
+ "data037/PET_Mystic_Red_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodRed_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodRed_2.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_2.x"
+ },
+ "data037/PET_Mystic_Red_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodRed_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodRed_3.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_3.x"
+ },
+ "data037/PET_Mystic_Wht_1.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodWhite_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodWht_1.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_1.x"
+ },
+ "data037/PET_Mystic_Wht_2.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodWhite_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodWht_2.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_2.x"
+ },
+ "data037/PET_Mystic_Wht_3.lua": {
+  "MOTION_ANI_TEX_XET": "Pet_Pette_NasodWhite_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "Pet_Pette_NasodWht_3.xet",
+  "MOTION_FILE_NAME": "Motion_Pette_Nasod_STEB_3.x"
+ },
+ "data037/PET_PETTE_PPORU_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_PETTE_PPORU_STEB_1_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_Bboru_STEB_1.x"
+ },
+ "data037/PET_PETTE_PPORU_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_PETTE_PPORU_STEB_2_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_Bboru_STEB_2.x"
+ },
+ "data037/PET_PETTE_PPORU_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_PETTE_PPORU_STEB_3_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_Bboru_STEB_3.x"
+ },
+ "data037/PET_PETTE_PPORU_STEB_3_Event.lua": {
+  "MOTION_ANI_TEX_XET": "PET_PETTE_PPORU_STEB_3_EVENT_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_PETTE_Bboru_STEB_3_EVENT.x"
+ },
+ "data037/PET_PETTE_PPORU_XMAS2010_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_PETTE_PPORU_XMAS2010_STEB_3_EYE.xet",
+  "MOTION_FILE_NAME": "Motion_Bboru_christmas.x"
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_1.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_1.x"
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_2.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_2.x"
+ },
+ "data037/PET_TREE_KNIGHT_FALL_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_FALL_STEB_3.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_3.x"
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_1.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_1.x"
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_2.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_2.x"
+ },
+ "data037/PET_TREE_KNIGHT_SPRING_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_SPRING_STEB_3.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_3.x"
+ },
+ "data037/PET_TREE_KNIGHT_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_STEB_1.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_1.x"
+ },
+ "data037/PET_TREE_KNIGHT_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_STEB_2.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_2.x"
+ },
+ "data037/PET_TREE_KNIGHT_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_STEB_3.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_3.x"
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_1.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_1_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_1.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_1.x"
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_2.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_2_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_2.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_2.x"
+ },
+ "data037/PET_TREE_KNIGHT_WINTER_STEB_3.lua": {
+  "MOTION_ANI_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_3_EYE.xet",
+  "MOTION_CHANGE_TEX_XET": "PET_TREE_KNIGHT_WINTER_STEB_3.xet",
+  "MOTION_FILE_NAME": "_Motion_PETTE_TreeKnight_STEB_3.x"
+ },
+ "data037/PIRANHA_HOUSE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_PIRANHA_House.x"
+ },
+ "data037/PUMPKIN_BIG_BOX_1.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BIG_BOX_2.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BIG_BOX_3.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BIG_BOX_4.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BOX_1.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BOX_2.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BOX_3.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PUMPKIN_BOX_4.lua": {
+  "ADD_ROTATE_Y": 160.0,
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/PVP_HERO_AMELIA.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_PVP_HERO_AMELIA.xet",
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_AMELIA.x"
+ },
+ "data037/PVP_HERO_APPLE.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_APPLE.x"
+ },
+ "data037/PVP_HERO_BALAK.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_BALAK.x"
+ },
+ "data037/PVP_HERO_EDAN.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_EDAN.x"
+ },
+ "data037/PVP_HERO_LIME.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_LIME.x"
+ },
+ "data037/PVP_HERO_LOW.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_LOW.x"
+ },
+ "data037/PVP_HERO_NOA.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_NOA.x"
+ },
+ "data037/PVP_HERO_PENENSIO.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_PENENSIO.x"
+ },
+ "data037/PVP_HERO_Q-PROTO_00.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_Q-PROTO_00.x"
+ },
+ "data037/PVP_HERO_SPIKA.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_SPIKA.x"
+ },
+ "data037/PVP_RUNE_GUARD.lua": {
+  "MOTION_FILE_NAME": "Motion_PVP_HERO_PENENSIO.x"
+ },
+ "data037/Parasite.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/ParasiteHouse.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Extra.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/ParasiteHouse_Evolution_Revers_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Parasite_House_Evolution.xet",
+  "MOTION_FILE_NAME": "Motion_Parasite_House.x"
+ },
+ "data037/Parasite_Evolution.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Parasite_Evolution_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Parasite_Evolution_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Parasite_Evolution_Revers_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Parasite_Evolution_Revers_Extra.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Parasite_Evolution_Revers_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_Parasite.x"
+ },
+ "data037/Peita_Amethyst_Arm.lua": {
+  "MOTION_FILE_NAME": "AMETHYST_Hand.x"
+ },
+ "data037/Peita_Amethyst_Body.lua": {
+  "MOTION_FILE_NAME": "AMETHYST_Body.x"
+ },
+ "data037/Peita_Chapel_Boss_Gate.lua": {
+  "MOTION_FILE_NAME": "Peita_Chapel_Boss_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Chapel_Boss_Gate.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Chapel_Gate.lua": {
+  "MOTION_FILE_NAME": "Peita_Chapel_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Chapel_Gate.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Cuttysark.lua": {
+  "MOTION_FILE_NAME": "NUI_CUTTYSARK.x"
+ },
+ "data037/Peita_Gargoyle_Stone.lua": {
+  "MOTION_FILE_NAME": "NUI_GARGOYLE_STONE.x"
+ },
+ "data037/Peita_Heart_Boss_Crossbow.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Peita_Heart_Boss_Crossbow.x"
+ },
+ "data037/Peita_Jubigee.lua": {
+  "MOTION_FILE_NAME": "Motion_JUBIGEE.x"
+ },
+ "data037/Peita_Offerings_Alter_Obelisk.lua": {
+  "MOTION_FILE_NAME": "Peita_Offerings_Alter_Obelisk.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Offering_Alter_Obelisk_Gate.XET",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Offerings_Alter_Obelisk_GatePost.lua": {
+  "MOTION_FILE_NAME": "Peita_Offerings_Alter_Obelisk_GatePost.x"
+ },
+ "data037/Peita_Offerings_Boss_Gate_Post.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_FILE_NAME": "Peita_Offerings_Boss_Gate_Post.X"
+ },
+ "data037/Peita_Offerings_Gate.lua": {
+  "MOTION_FILE_NAME": "Peita_Offerings_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Offerings_Gate.XET",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Offerings_Gate_Post.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_FILE_NAME": "Peita_Offerings_Gate_Post.X"
+ },
+ "data037/Peita_Plant_Drosera.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "NUI_PLANT_DROSERA.x"
+ },
+ "data037/Peita_Plant_Overload_Center.lua": {
+  "MOTION_FILE_NAME": "Motion_PLANT_OVERLORD.x"
+ },
+ "data037/Peita_Plant_Overload_Center_Henir.lua": {
+  "MOTION_FILE_NAME": "Motion_PLANT_OVERLORD.x"
+ },
+ "data037/Peita_Plant_Whip_A.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_PLANT_WHIP.x"
+ },
+ "data037/Peita_Plant_Whip_B.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_PLANT_WHIP.x"
+ },
+ "data037/Peita_Spiral_Corridor_Boss_Gate_Post.lua": {
+  "MOTION_FILE_NAME": "Peita_Spiral_Corridor_Boss_Gate_Post.X"
+ },
+ "data037/Peita_Spiral_Corridor_Gate.lua": {
+  "MOTION_CHANGE_TEX_XET": "Peita_Spiral_Corridor_Gate.xet",
+  "MOTION_FILE_NAME": "Peita_Offerings_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Spiral_Corridor_Gate.XET",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Spiral_Corridor_Gate_Post.lua": {
+  "ADD_ROTATE_Y": 180.0,
+  "MOTION_CHANGE_TEX_XET": "Peita_Spiral_Corridor_Gate_Post.XET",
+  "MOTION_FILE_NAME": "Peita_Offerings_Gate_Post.X"
+ },
+ "data037/Peita_Summon_Boss_A.lua": {
+  "MOTION_FILE_NAME": "Motion_Summon_Boss.x"
+ },
+ "data037/Peita_Under_Garden_Gate.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Peita_Under_Garden_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Under_Garden_Gate.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Post.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Peita_Under_Garden_Gate_Boss_Post.X"
+ },
+ "data037/Peita_Under_Garden_Gate_Boss_Stem.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Peita_Under_Garden_Gate_Boss_Stem.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Under_Garden_Gate_Boss_Stem.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Peita_Under_Garden_Gate_Post.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Peita_Under_Garden_Gate_Post.X"
+ },
+ "data037/Peita_Under_Garden_Gate_Stem.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Peita_Under_Garden_Gate_Stem.x",
+  "MOTION_MULTI_TEX_XET": "Peita_Under_Garden_Gate_Stem.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Piranha.lua": {
+  "MOTION_FILE_NAME": "Motion_PIRANHA.x"
+ },
+ "data037/Piranha_Land.lua": {
+  "MOTION_FILE_NAME": "Motion_PIRANHA.x"
+ },
+ "data037/PotBlue.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_POT_BLUE.x"
+ },
+ "data037/PotRed.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_POT_RED.XET",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_POT_RED.XET",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_POT_BLUE.x"
+ },
+ "data037/PotYellow.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_GLITER_ALCHEMYST_POT_YELLOW.XET",
+  "MOTION_CHANGE_TEX_XET": "NUI_GLITER_ALCHEMYST_POT_YELLOW.XET",
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_POT_BLUE.x"
+ },
+ "data037/Pporu_willam_cute.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_PPORU_WILLIAM_CUTE.x"
+ },
+ "data037/Pporu_willam_cute_thief.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Motion_PPORU_WILLIAM_CUTE_THIEF.x"
+ },
+ "data037/Ran.lua": {
+  "MOTION_FILE_NAME": "Motion_NUI_RAN.x"
+ },
+ "data037/Rejection_Monkey.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_MonkeyC_Boss.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_MonkeyC_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Monkey_Boss_Student.x"
+ },
+ "data037/Resiam_Boss_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_Resiam_DungeonGate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Resiam_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_Resiam_DungeonGate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Resiam_UnderWater_Boss_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_Resiam_Underwater_BossGate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Resiam_UnderWater_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_Resiam_Underwater_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/RockDropper_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_Invisible_Object.X"
+ },
+ "data037/Ruben_El_Tree_Gate.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "El_Tree_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Ruben_El_Tree_Gate_Post.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "El_Tree_Gate_Post.x"
+ },
+ "data037/Ruben_Mission.lua": {
+  "MOTION_FILE_NAME": "Motion_CHICKEN_ELTREE.x"
+ },
+ "data037/Ruben_Ruin_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_Ruben_Ruin_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Ruben_Swamp_Gate.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_Ruben_swamp_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Rudolbbo_XMAS.lua": {
+  "MOTION_FILE_NAME": "Motion_Rudolbbo_XMAS.x"
+ },
+ "data037/Rune_Slayer_Respawn.lua": {
+  "MOTION_FILE_NAME": "Motion_PIRANHA_HOUSE.x"
+ },
+ "data037/SMALLGATE_BENDERS_CAVE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Benders_Cave_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Benders_Cave_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_AIR_SHIP.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Besma_AirShip_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Besma_Air_Ship.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_NEST.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "SMALLGATE_BESMA_DRAGON_NEST.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "SMALLGATE_BESMA_DRAGON_NEST.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_DRAGON_ROAD.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "SMALLGATE_BESMA_DRAGON_ROAD.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "SMALLGATE_BESMA_DRAGON_ROAD.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_LAKE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_DragonLake_GateA.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Besma_Lake.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_MINE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Besma_Mine.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Besma_Mine.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BESMA_MINE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_BesmaMine_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Besma_MINE_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_BENDERS_CAVE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Benders_Cave.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Benders_Cave.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_BESMA_AIR_SHIP.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_AirShip_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Besma_Air_Ship.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_BESMA_LAKE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_DragonLake_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Besma_Lake.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Besma_Mine.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Besma_Mine.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_BESMA_MINE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_BesmaMine_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Besma_MINE_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_DRUID_FOREST.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Druid_Forest.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Druid_Forest.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_NATURE_CAVE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Nature_Cave.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Nature_Cave.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_BOSS_POST_BENDERS_CAVE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Post_Benders_Cave.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_AIR_SHIP.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_AirShip_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_LAKE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_DragonLake_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Post_Besma_Mine.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_BESMA_MINE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_BesmaMine_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_DRUID_FOREST.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Post_Druid_Forest.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_BOSS_POST_NATURE_CAVE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Boss_Post_Nature_Cave.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss_Post.X"
+ },
+ "data037/SMALLGATE_DRUID_FOREST_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Druid_Forest_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Druid_Forest_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_NATURE_CAVE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Nature_Cave_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Nature_Cave_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SMALLGATE_POST_BENDERS_CAVE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Post_Benders_Cave_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_AIR_SHIP.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Besma_AirShip_Gate_Post.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_NEST.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "SMALLGATE_POST_BESMA_DRAGON_NEST.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_DRAGON_ROAD.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "SMALLGATE_POST_BESMA_DRAGON_ROAD.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_LAKE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_DragonLake_GateA_Post.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Post_Besma_Mine.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_BESMA_MINE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Besma_BesmaMine_Gate_Post.X"
+ },
+ "data037/SMALLGATE_POST_DRUID_FOREST_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Post_Druid_Forest_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_NATURE_CAVE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Post_Nature_Cave_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_POST_WALLY_CASTLE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Post_Wally_Castle_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SMALLGATE_WALLY_CASTLE_A.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_CHANGE_TEX_XET": "Motion_Common_Gate_Wally_Castle_A.xet",
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Wally_Castle_A.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SUMMON_PUMPKIN.lua": {
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/SUMMON_PUMPKIN_expert.lua": {
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/SUMMON_PUMPKIN_hard.lua": {
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/SUMMON_PUMPKIN_normal.lua": {
+  "MOTION_FILE_NAME": "Motion_PUMPKIN_BOX.x"
+ },
+ "data037/Santa_chloe.lua": {
+  "MOTION_FILE_NAME": "Motion_SANTA_DARKELF_BOSS.x"
+ },
+ "data037/Scorpion.lua": {
+  "MOTION_FILE_NAME": "Motion_Scorpion.x"
+ },
+ "data037/ScorpionKing.lua": {
+  "MOTION_FILE_NAME": "Motion_Scorpion.x"
+ },
+ "data037/ScorpionKing_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_Scorpion.x"
+ },
+ "data037/Scorpion_Fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Scorpion_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Scorpion.x"
+ },
+ "data037/Shadow_Charger.lua": {
+  "MOTION_FILE_NAME": "Motion_Shadow_Charger.x"
+ },
+ "data037/Shadow_Defender.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_DEFENDER.x"
+ },
+ "data037/Shadow_Fort_Charger.lua": {
+  "MOTION_ANI_TEX_XET": "Nui_Shadow_Frot_Charger.xet",
+  "MOTION_CHANGE_TEX_XET": "Nui_Shadow_Frot_Charger.xet",
+  "MOTION_FILE_NAME": "Motion_Shadow_Charger.x"
+ },
+ "data037/Shadow_Fort_Defender.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_FROT_DEFENDER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_FROT_DEFENDER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_DEFENDER.x"
+ },
+ "data037/Shadow_Fort_Trickster.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_FROT_TRICKSTER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_FROT_TRICKSTER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_TRICKSTER.x"
+ },
+ "data037/Shadow_Fort_Walker.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_FROT_WALKER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_FROT_WALKER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_WALKER.x"
+ },
+ "data037/Shadow_Linker.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_LINKER.x"
+ },
+ "data037/Shadow_Master.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_MASTER.x"
+ },
+ "data037/Shadow_Master_Dark_Ball.lua": {
+  "MOTION_FILE_NAME": "DarkBall_COLLISION_SPHERE.X"
+ },
+ "data037/Shadow_Sniper.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_SNIPER.x"
+ },
+ "data037/Shadow_Sniper_Side.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_FROT_SNIPER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_FROT_SNIPER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_SNIPER.x"
+ },
+ "data037/Shadow_Stinger.lua": {
+  "MOTION_FILE_NAME": "Motion_Shadow_Stinger.x"
+ },
+ "data037/Shadow_Trickster.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_TRICKSTER.x"
+ },
+ "data037/Shadow_Trickster_TotemB.lua": {
+  "MOTION_FILE_NAME": "Motion_ST_TotemB.x"
+ },
+ "data037/Shadow_Trickster_TotemC.lua": {
+  "MOTION_FILE_NAME": "Motion_ST_TotemC.x"
+ },
+ "data037/Shadow_Voider.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_FROT_VOIDER.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_FROT_VOIDER.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_VOIDER.x"
+ },
+ "data037/Shadow_Walker.lua": {
+  "MOTION_FILE_NAME": "Motion_SHADOW_WALKER.x"
+ },
+ "data037/Shadow_Walker_Event.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_SHADOW_WALKER_EVENT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_SHADOW_WALKER_EVENT.xet",
+  "MOTION_FILE_NAME": "Motion_SHADOW_WALKER.x"
+ },
+ "data037/ShockStick.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Shock_Stick.x"
+ },
+ "data037/ShockStick_None.lua": {
+  "MOTION_FILE_NAME": "Motion_Altera_Shock_Stick_None.x"
+ },
+ "data037/Siege_Tower.lua": {
+  "MOTION_FILE_NAME": "NUI_SIEGE_TOWER.x"
+ },
+ "data037/SmallGateBossPost.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss_Post.X"
+ },
+ "data037/SmallGateBoss_Red.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_Gate_Boss.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Boss_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallGatePost.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X"
+ },
+ "data037/SmallGatePost_Caption1.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallGatePost_Caption2.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_GatePost.X",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallGate_Green.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallGate_Red.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallGate_Yellow.lua": {
+  "ADD_ROTATE_Y": -20.0,
+  "MOTION_FILE_NAME": "Motion_Common_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Common_Gate_Yellow.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/SmallPporu.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu.x"
+ },
+ "data037/SmallPporu_Black.lua": {
+  "MOTION_FILE_NAME": "Motion_PPoru_Small_Black.X"
+ },
+ "data037/SmallPporu_Black_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_PPoru_Small_Black.X"
+ },
+ "data037/SmallPporu_Black_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_PPoru_Small_Black.X"
+ },
+ "data037/Soccer_Pporu.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_soccer_pporu.x"
+ },
+ "data037/Soldier_Benders.lua": {
+  "MOTION_FILE_NAME": "Motion_Soldier_Benders.x"
+ },
+ "data037/Soldier_Benders_Royal.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Benders_Royal.xet",
+  "MOTION_FILE_NAME": "Motion_Soldier_Benders.x"
+ },
+ "data037/Soldier_Benders_Royal_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Benders_Royal.xet",
+  "MOTION_FILE_NAME": "Motion_Soldier_Benders.x"
+ },
+ "data037/Soldier_Benders_Royal_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Benders_Royal.xet",
+  "MOTION_FILE_NAME": "Motion_Soldier_Benders.x"
+ },
+ "data037/Soldier_Benders_Thief.lua": {
+  "MOTION_FILE_NAME": "Motion_SoldIer_Benders_Thief.X"
+ },
+ "data037/Soldier_Benders_Thief_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_SoldIer_Benders_Thief.X"
+ },
+ "data037/Soldier_Benders_Thief_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_SoldIer_Benders_Thief.X"
+ },
+ "data037/Soldier_Benders_Thief_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_SoldIer_Benders_Thief.X"
+ },
+ "data037/Soldier_Benders_Thief_Strong.lua": {
+  "MOTION_FILE_NAME": "Motion_SoldIer_Benders_Thief.X"
+ },
+ "data037/Soldier_Crossbow.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Crossbow_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Crossbow_fire.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Crossbow_fire_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow_Fire.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Crossbow_poison.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow_Poison.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Crossbow_poison_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Soldier_Crossbow_Poison.xet",
+  "MOTION_FILE_NAME": "Motion_Crossbow.x"
+ },
+ "data037/Soldier_Fat.lua": {
+  "MOTION_FILE_NAME": "Motion_Soldier_Fat.x"
+ },
+ "data037/Soldier_Fat_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_Soldier_Fat.x"
+ },
+ "data037/Soldier_Thin.lua": {
+  "MOTION_FILE_NAME": "Motion_Soldier_Thin.x"
+ },
+ "data037/SpikeBoardHerb.lua": {
+  "MOTION_FILE_NAME": "Motion_SpikeBoard_Herb.X"
+ },
+ "data037/SpikeBoardHerb_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_SpikeBoard_Herb.X"
+ },
+ "data037/Spriggan_Big.lua": {
+  "MOTION_FILE_NAME": "_Motion_Spriggan_Big.x"
+ },
+ "data037/Spriggan_Entangle.lua": {
+  "MOTION_FILE_NAME": "SI_A_LSR_ENTANGLE_Effect_Seed.x"
+ },
+ "data037/Spriggan_Light_Ball.lua": {
+  "MOTION_FILE_NAME": "NUI_SPRIGGAN_LIGHT_BALL.X"
+ },
+ "data037/Spriggan_Small.lua": {
+  "MOTION_FILE_NAME": "_Motion_Spriggan_Small.x"
+ },
+ "data037/Statue_of_Blue.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_GiantPporu_White.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/Statue_of_Red.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_GiantPporu_Red.xet",
+  "MOTION_FILE_NAME": "Motion_GiantPporu_Red.x"
+ },
+ "data037/SteamControler.lua": {
+  "MOTION_FILE_NAME": "Motion_STEAM_CONTROLER.X"
+ },
+ "data037/SteamGeyser.lua": {
+  "MOTION_FILE_NAME": "SteamGeyser.X"
+ },
+ "data037/SteamTrap.lua": {
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap2_Left.lua": {
+  "ADD_ROTATE_Z": 90.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap2_Right.lua": {
+  "ADD_ROTATE_Z": -90.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrapDown.lua": {
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrapSide.lua": {
+  "ADD_ROTATE_Z": -90.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrapUp.lua": {
+  "ADD_ROTATE_Z": 180.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap_Down.lua": {
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap_Left.lua": {
+  "ADD_ROTATE_Z": 90.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap_Right.lua": {
+  "ADD_ROTATE_Z": -90.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/SteamTrap_Up.lua": {
+  "ADD_ROTATE_Z": 180.0,
+  "MOTION_FILE_NAME": "Steam_AttackBox.X"
+ },
+ "data037/Summon.lua": {
+  "MOTION_FILE_NAME": "Motion_Summon.x"
+ },
+ "data037/Taranvash.lua": {
+  "MOTION_FILE_NAME": "Motion_TARANVASH.x",
+  "MOTION_MULTI_TEX_XET": "Taranvash.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Taranvash_Fake.lua": {
+  "MOTION_FILE_NAME": "Motion_TARANVASH.x",
+  "MOTION_MULTI_TEX_XET": "Taranvash.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Targeting_Chung.lua": {
+  "MOTION_FILE_NAME": "CDC_AS_ROCKON_DUMMY.X"
+ },
+ "data037/Thief_Fat.lua": {
+  "MOTION_FILE_NAME": "Motion_Thief_Fat.x"
+ },
+ "data037/Thief_Fat_Boss.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_Thief_Fat_midboss.xet",
+  "MOTION_FILE_NAME": "Motion_Thief_Fat.x"
+ },
+ "data037/Thief_Thin.lua": {
+  "MOTION_FILE_NAME": "Motion_Thief_Thin.x"
+ },
+ "data037/Thief_Thin_Zero.lua": {
+  "MOTION_FILE_NAME": "Motion_Thief_Thin_Zero.x"
+ },
+ "data037/Thief_Thin_toto.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Bee.xet",
+  "MOTION_FILE_NAME": "Thief_Thin_Toto.x"
+ },
+ "data037/Trap_Chain.lua": {
+  "MOTION_FILE_NAME": "NUI_TRAP_CHAIN.X"
+ },
+ "data037/Trap_Chain_Red.lua": {
+  "MOTION_CHANGE_TEX_XET": "Peita_Heart_Chain_WeightA.xet",
+  "MOTION_FILE_NAME": "NUI_TRAP_CHAIN.X"
+ },
+ "data037/Trap_Column.lua": {
+  "MOTION_FILE_NAME": "Motion_Peita_Offerings_Column.x"
+ },
+ "data037/Trap_Column_None.lua": {
+  "MOTION_FILE_NAME": "Motion_Peita_Offerings_Column.x"
+ },
+ "data037/TreeKnight.lua": {
+  "MOTION_FILE_NAME": "Tree_Knight.x"
+ },
+ "data037/TreeKnight_Treeday.lua": {
+  "MOTION_FILE_NAME": "Tree_Knight.x"
+ },
+ "data037/Tutorial_Mars.lua": {
+  "MOTION_FILE_NAME": "Motion_Thief_Thin_Zero.x"
+ },
+ "data037/Ufo_Aisha.lua": {
+  "MOTION_FILE_NAME": "AVP_Hell_Drop_Body.X"
+ },
+ "data037/Unohound.lua": {
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/User_Mine.lua": {
+  "MOTION_FILE_NAME": "Altera_Mine.X"
+ },
+ "data037/Vampire_Linker.lua": {
+  "MOTION_FILE_NAME": "Motion_HALLOWEEN_BLOOD_LINKER.x"
+ },
+ "data037/Velder_Bridge_Gate.lua": {
+  "MOTION_FILE_NAME": "Velder_Bridge_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Dwelling_Gate.lua": {
+  "MOTION_FILE_NAME": "Velder_Dwelling_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Dwelling_Gate_Post.lua": {
+  "MOTION_FILE_NAME": "Velder_Dwelling_Gate_Post.x"
+ },
+ "data037/Velder_Gate_Boss_Gate.lua": {
+  "MOTION_FILE_NAME": "Velder_Bridge_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Gate_Small_Gate1.lua": {
+  "MOTION_FILE_NAME": "Velder_Bridge_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Gate_Small_Gate2.lua": {
+  "MOTION_FILE_NAME": "Velder_Bridge_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Mission.lua": {
+  "MOTION_FILE_NAME": "Motion_GLITER_ALCHEMYST_GREAT.x"
+ },
+ "data037/Velder_Palace_Gate.lua": {
+  "MOTION_CHANGE_TEX_XET": "Velder_Place_Entrence_Gate.xet",
+  "MOTION_FILE_NAME": "Velder_Dwelling_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Velder_Place_Entrence_Gate_mul.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_Stage6_Boss_Trap.lua": {
+  "MOTION_FILE_NAME": "Motion_Velder_Stage6_Boss_Trap.x"
+ },
+ "data037/Velder_Stage6_Boss_Trap_Switch.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_VELDER_STAGE6_BOSS_TRAP_SWITCH.x"
+ },
+ "data037/Velder_Wreck1.lua": {
+  "MOTION_FILE_NAME": "NUI_VELDER_WRECK1.x"
+ },
+ "data037/Velder_Wreck2.lua": {
+  "MOTION_FILE_NAME": "NUI_VELDER_WRECK2.x"
+ },
+ "data037/Velder_Wreck3.lua": {
+  "MOTION_FILE_NAME": "NUI_VELDER_WRECK3.x"
+ },
+ "data037/Velder_Wreck4.lua": {
+  "MOTION_FILE_NAME": "NUI_VELDER_WRECK4.x"
+ },
+ "data037/Velder_Wreck5.lua": {
+  "MOTION_FILE_NAME": "NUI_VELDER_WRECK5.x"
+ },
+ "data037/Velder_market_boss_gate.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_Velder_Market_Boss_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Velder_market_gate.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "Motion_Velder_Market_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Victor.lua": {
+  "MOTION_FILE_NAME": "Motion_VICTOR.x"
+ },
+ "data037/Victor_Last.lua": {
+  "MOTION_FILE_NAME": "Motion_VICTOR.x"
+ },
+ "data037/VortexTrap.lua": {
+  "MOTION_FILE_NAME": "Trap_Vortex.X"
+ },
+ "data037/WATERWAY_CORE_RESPAWNER.lua": {
+  "MOTION_FILE_NAME": "Motion_PIRANHA_HOUSE.x"
+ },
+ "data037/Wally7th.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally7th.x"
+ },
+ "data037/Wally7th_Common.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally7th.x"
+ },
+ "data037/Wally7th_Hell.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally7th.x"
+ },
+ "data037/Wally8th.lua": {
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8thMk2.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally8th_Mk2.x"
+ },
+ "data037/Wally8thMk2_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally8th_Mk2.x"
+ },
+ "data037/Wally8thMk2_HELL.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally8th_Mk2.x"
+ },
+ "data037/Wally8thMk2_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally8th_Mk2.x"
+ },
+ "data037/Wally8th_Event.lua": {
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Fist.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Fist.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Fist_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Fist.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Fist_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Fist.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Laser.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Laser.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Laser_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Laser.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Laser_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Laser.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Laser_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Laser.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Missile.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Missile.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Missile_Arcade.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Missile.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Missile_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Missile.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally8th_Missile_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Wally8th_Missile.xet",
+  "MOTION_FILE_NAME": "Motion_WallyRobot.x"
+ },
+ "data037/Wally9th.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th.x"
+ },
+ "data037/Wally9th_Armor.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th_Armor.x"
+ },
+ "data037/Wally9th_Armor_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th_Armor.x"
+ },
+ "data037/Wally9th_Eve.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th_Eve.x"
+ },
+ "data037/Wally9th_Expert.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th.x"
+ },
+ "data037/Wally9th_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th.x"
+ },
+ "data037/Wally9th_Type2.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th_Type2.x"
+ },
+ "data037/Wally9th_Type2_P.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_WALLY_9TH_TYPE2_P.xet",
+  "MOTION_FILE_NAME": "Motion_WALLY_9TH_TYPE2_P.x"
+ },
+ "data037/Wally9th_Type2_P_Common.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_WALLY_9TH_TYPE2_P.xet",
+  "MOTION_FILE_NAME": "Motion_WALLY_9TH_TYPE2_P.x"
+ },
+ "data037/Wally9th_Type2_P_Hell.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_WALLY_9TH_TYPE2_P.xet",
+  "MOTION_FILE_NAME": "Motion_WALLY_9TH_TYPE2_P.x"
+ },
+ "data037/Wally9th_Type2_Treeday.lua": {
+  "MOTION_FILE_NAME": "Motion_Wally9th_Type2.x"
+ },
+ "data037/Waterway_Boss_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_AcientSuro_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Red.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/Waterway_Gate.lua": {
+  "MOTION_FILE_NAME": "Motion_AcientSuro_Gate.x",
+  "MOTION_MULTI_TEX_XET": "Motion_Chain_Gate_Green.xet",
+  "MULTI_TEX_SPEED": {
+   "__array": [
+    2.0,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "data037/WilliamPporu_B.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru_B.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_WilliamPPoru_B.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_C.x"
+ },
+ "data037/WilliamPporu_C.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru_C.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_C.x"
+ },
+ "data037/WilliamPporu_C_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru_C.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_C.x"
+ },
+ "data037/WilliamPporu_Expert.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Genius.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Hard.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Korean_Clothes.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBboru_chusuk.x"
+ },
+ "data037/WilliamPporu_Manufacture.lua": {
+  "MOTION_FILE_NAME": "Motion_NUI_PPORU_WILLIAM_MANUFACTURE.x"
+ },
+ "data037/WilliamPporu_Normal.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Normal_Event.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_WilliamPPoru.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Santa.lua": {
+  "MOTION_FILE_NAME": "PPORU_WILLIAM_SANTA.X"
+ },
+ "data037/WilliamPporu_Thief.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_Thief.x"
+ },
+ "data037/WilliamPporu_Thief_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_Thief.x"
+ },
+ "data037/WilliamPporu_Thief_Arcade_Event.lua": {
+  "MOTION_CHANGE_TEX_XET": "Motion_WilliamBBoru_Thief_Arcade_Event.xet",
+  "MOTION_FILE_NAME": "Motion_WilliamPPoru.x"
+ },
+ "data037/WilliamPporu_Thief_BlackDay.lua": {
+  "MOTION_FILE_NAME": "Motion_PPORU_THIEF_BLACKDAY.x"
+ },
+ "data037/WilliamPporu_Thief_Fire.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_Thief_Fire.x"
+ },
+ "data037/WilliamPporu_Treasure.lua": {
+  "MOTION_FILE_NAME": "Motion_WilliamBBoru_Thief.x"
+ },
+ "data037/WilliamPporu_Valentine.lua": {
+  "MOTION_FILE_NAME": "Motion_PPORU_WILLIAM_suit.x"
+ },
+ "data037/Wisp.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Wisp.xet",
+  "MOTION_FILE_NAME": "Motion_Wisp.X"
+ },
+ "data037/Wisp_Arcade.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Wisp.xet",
+  "MOTION_FILE_NAME": "Motion_Wisp.X"
+ },
+ "data037/WoodPostTrap.lua": {
+  "MOTION_FILE_NAME": "Motion_WoodPostTrap.X"
+ },
+ "data037/WoodPostTrap_Arcade.lua": {
+  "MOTION_FILE_NAME": "Motion_WoodPostTrap.X"
+ },
+ "data037/WoodenMushroom.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_Wooden.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_Wooden.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom.x"
+ },
+ "data037/WoodenMushroom_NoAttack.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Mushroom_Wooden.xet",
+  "MOTION_CHANGE_TEX_XET": "Motion_Mushroom_Wooden.xet",
+  "MOTION_FILE_NAME": "Motion_Mushroom.x"
+ },
+ "data037/Wyvern.lua": {
+  "MOTION_FILE_NAME": "NUI_WYVERN.x"
+ },
+ "data037/chicken.lua": {
+  "MOTION_FILE_NAME": "Motion_CHICKEN_ELTREE.x"
+ },
+ "data037/chicken_female.lua": {
+  "MOTION_FILE_NAME": "Motion_CHICKEN_ELTREE_FEMALE.x"
+ },
+ "data037/cloe_the_corruption.lua": {
+  "MOTION_FILE_NAME": "Motion_CLOE_THE_CORRUPTION.x"
+ },
+ "data037/dark_nephilim.lua": {
+  "MOTION_FILE_NAME": "Motion_DARK_NEPHILIM.x"
+ },
+ "data037/dark_nephilim_DP.lua": {
+  "MOTION_FILE_NAME": "Motion_DARK_NEPHILIM_DP.x"
+ },
+ "data037/dummy_big_move.lua": {
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/dummy_big_wait.lua": {
+  "MOTION_FILE_NAME": "Motion_UNOHOUND.x"
+ },
+ "data037/dummy_move.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Raven_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Raven_Boss.x"
+ },
+ "data037/dummy_wait.lua": {
+  "MOTION_ANI_TEX_XET": "Motion_Raven_Boss.xet",
+  "MOTION_FILE_NAME": "Motion_Raven_Boss.x"
+ },
+ "data037/red_knight_lord_knight.lua": {
+  "MOTION_FILE_NAME": "Motion_RedKnightA.x"
+ },
+ "data037/red_knight_rune_slayer.lua": {
+  "MOTION_FILE_NAME": "Motion_RedKnightB.x"
+ },
+ "data037/rune_slayer_Corruption.lua": {
+  "MOTION_ANI_TEX_XET": "NUI_RED_KNIGHT.xet",
+  "MOTION_CHANGE_TEX_XET": "NUI_RED_KNIGHT.xet",
+  "MOTION_FILE_NAME": "Motion_RedKnightB.x"
+ },
+ "data037/velder_market_wall_break01.lua": {
+  "ADD_ROTATE_Y": -180.0,
+  "MOTION_FILE_NAME": "VELDER_MARKET_WALL_BREAK1.X"
+ },
+ "data037/velder_market_wall_break02.lua": {
+  "MOTION_FILE_NAME": "VELDER_MARKET_WALL_BREAK2.X"
+ },
+ "data037/velder_market_wall_break03.lua": {
+  "MOTION_FILE_NAME": "VELDER_MARKET_WALL_BREAK3.X"
+ },
+ "data037/velder_stage6_boss_wall.lua": {
+  "MOTION_FILE_NAME": "Dummy01_Cameras01.X"
+ }
+}
