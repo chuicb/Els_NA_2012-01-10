@@ -768,11 +768,17 @@ def verify_damping_constant(bindings: dict[str, object]) -> None:
                 0x52AE30 <= reference < 0x52B000,
                 "the reference to the damping constant is not inside sub_52AE30",
             )
-            # `DC 0D <disp32>` is `FMUL qword ptr [disp32]`
+            # `DC 0D <disp32>` is `FMUL qword ptr [disp32]`; the displacement
+            # sits two bytes into the instruction, so the instruction itself
+            # starts at reference - 2 == 0x52AEF4.
             code = data[index - 2 : index + 4]
             check(
                 code[:2] == b"\xdc\x0d",
                 "the damping constant is not used by a double multiply",
+            )
+            check(
+                reference - 2 == 0x52AEF4,
+                "the damping multiply does not start at va 0x52AEF4",
             )
         # the first four bytes look like 2.0f — the source of the confusion
         low = struct.unpack_from("<I", data, found)[0]

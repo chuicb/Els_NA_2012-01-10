@@ -28,6 +28,10 @@ DECOMPILED = Path("data/x2.exe.c")
 FUNCTION = 0x52AE30
 # the double the decompiler prints
 DAMPING = 0.9950000047683716
+# the `FMUL qword ptr [0x00B710F8]` instruction that reads the double
+# (`DC 0D F8 10 B7 00`) starts here; the four displacement bytes live at
+# 0x52AEF6, two bytes into the instruction.
+INSTRUCTION = 0x52AEF4
 
 
 def load_sections(data: bytes):
@@ -100,7 +104,10 @@ def main() -> int:
         print("FAIL: no instruction refers to the constant")
         return 1
     for reference in references:
-        print(f"[ok] the constant is referenced at va 0x{reference:X}")
+        print(
+            f"[ok] the constant is referenced at va 0x{reference:X}"
+            f" (the displacement bytes of the instruction)"
+        )
 
     # --- 3. is the reference inside the function? ------------------------
     listing = DECOMPILED.read_text(encoding="utf-8", errors="replace")
@@ -143,6 +150,28 @@ def main() -> int:
             f"[ok] the code around va 0x{reference:X}:"
             f" {' '.join(f'{byte:02X}' for byte in window)}"
         )
+
+    # `DC 0D <disp32>` is `FMUL qword ptr [disp32]`; the displacement sits
+    # two bytes into the instruction, so the instruction starts at
+    # reference - 2.
+    instruction = references[0] - 2
+    if instruction != INSTRUCTION:
+        print(
+            f"FAIL: the multiply instruction starts at va 0x{instruction:X},"
+            f" expected 0x{INSTRUCTION:X}"
+        )
+        return 1
+    rva = instruction - base
+    offset = text["raw"] + (rva - text["vaddr"])
+    opcode = data[offset : offset + 6]
+    if opcode != b"\xdc\x0d" + struct.pack("<I", found[0][2]):
+        print(f"FAIL: va 0x{instruction:X} does not hold the expected FMUL")
+        return 1
+    print(
+        f"[ok] the instruction at va 0x{instruction:X} is"
+        f" `DC 0D {' '.join(f'{byte:02X}' for byte in opcode[2:])}`"
+        " — `FMUL qword ptr [0x%08X]`" % found[0][2]
+    )
 
     print(f"[ok] the port may use the damping factor {DAMPING!r}")
     return 0

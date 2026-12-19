@@ -185,55 +185,83 @@ block#2 STORED   at bit 83500  LEN=79  NLEN=0x3F11   ← NLEN 與 ~LEN 不符
 > 早前已排除：直接 KOG XOR、byte subtraction/simple transform、位移起點、
 > 把檔案 header 當 dictionary —— 皆無效。真正原因是 **stored block 少 NLEN**。
 
-### 2.5 DirectX `.x` 場景 payload（部分解碼）
+### 2.5 DirectX `.x` 場景 payload — **已完全解碼**
 
-解壓後的 payload **不是**微軟標準 binary `.x` 版面，而是一套**自描述**的二進位編碼，
-承載的詞彙正是 DirectX `.x` **文字格式**的 template 集合
-（`Frame` / `Mesh` / `Material` / `MeshNormals` / `FrameTransformMatrix` / `Matrix4x4` /
-`Vector` / `MeshFace` / `Coords2d` / `ColorRGBA` / `XSkinMeshHeader` / `SkinWeights` /
-`VertexDuplicationIndices` …）。
+**證據**：`data/d3dx9_43.dll` 內的 template registry（raw `0x1C9D78`，標頭
+`xof 0302bin 0064`）、微軟公開的 binary `.x` token 表、以及
+`analysis/extracted` 內 **101 個 `xof 0303txt 0032` 文字版 `.x`**（同一套
+grammar 的可讀形式）。完整說明見 [docs/XFILE_FORMAT.md](XFILE_FORMAT.md)。
 
-已確認的骨架（以 `Altera_Battle_Air_Ship_S4_canonstand1.Y` 為例）：
-
-```
-0x00  char[16] "xof 0303bzip0032"
-0x10  WORD      0x001F        header version
-0x12  WORD      0x0001        float size (32-bit)
-0x14  DWORD     name length
-0x18  char[]    name (e.g. "Frame")
-...   object stream
-```
-
-Object stream 以 **16-bit token** 驅動，已辨識的節奏：
+payload **就是**微軟標準的 binary `.x`：16-bit token 驅動，token 值為官方
+token 表（`NAME=1`…`ARRAY=52`）。
 
 ```
-[WORD tok=0x000A][WORD tok=0x0005][GUID 16B]      ← template instance (template CLSID)
-[DWORD len][char name[len]]                        ← 名稱
-[WORD tok][DWORD len][char name[len]][…]           ← 屬性 / 型別
-[WORD tok][DWORD byteLength][bytes]                ← 資料塊（如 4x4 matrix = 64 bytes）
+0x00  char[16] "xof 0303bzip0032"     ← magic = "xof " + major + minor + encoding + float size
+0x10  TOKEN_TEMPLATE 0x001F …          ← 之後是 template 定義，再是 data object
 ```
 
-已驗證具體實例：`FrameTransformMatrix` 的 payload 為 `WORD 0x0007` + `DWORD 0x10`
-(= 16 floats) 的 4×4 矩陣，內容為 row-major 旋轉矩陣。
+Grammar：
 
-> **狀態：未完成。** template token 的完整對照表尚未建立；已見 token
-> `0x01 0x03 0x06 0x08 0x0B 0x0E 0x0F 0x12 0x14 0x29 0x34` 等。
-> client 端以 `D3DXLoadMeshFromXInMemory` / `D3DXLoadMeshHierarchyFromXInMemory`
-> 解析（`objdump -p data/x2.exe` 可见 import），故重寫時需實作等價 parser。
-> 詳見 [§08](#08-未解問題)。
+```
+file     := header (template | object)*
+template := TOKEN_TEMPLATE TOKEN_NAME name TOKEN_OBRACE TOKEN_GUID guid parts TOKEN_CBRACE
+object   := identifier name? TOKEN_OBRACE guid? parts TOKEN_CBRACE
+```
 
-### 2.6 KSM / KME
+**值的聚合規則**（writer 端）：同一 primitive class 的相鄰成員共用一個
+`INTEGER_LIST` / `FLOAT_LIST`；template 陣列會被**扁平化**。decoder 端
+`tools/xfile.py` 用檔案自帶的 template registry 還原每一個值的成員名。
 
-**證據**：`data/x2.exe` machine code（`objdump`），非 Hex-Rays 輸出。
+24 個 template / 56 個成員、3 種 object（`Frame`、`AnimationSet`、
+`AnimTicksPerSecond`）涵蓋整個 corpus。細節見 `docs/XFILE_FORMAT.md` §2。
+
+**驗證**：`tools/xfile_scan.py` 對全部 **15,510** 個 binary `.x`
+（15,506 個 `bzip` 容器 + 4 個 `bin`）逐一解析，並檢查兩件事：
+
+1. **沒有任何數值遺留**（每個 list 的每個數字都屬於某個 template 成員）；
+2. **每個陣列的元素數 == template 宣告的 count**。
+
+結果 **0 違例**。inventory 寫入 `analysis/xfile_inventory.json`。
+
+### 2.6 KSM / KME — **已解出 header 與 bone table**
+
+**證據**：`data/x2.exe.c:172423`
+（`CKTDXDeviceXSkinMesh::CMultiAnimAllocateHierarchy::Load`，`sub_4D8830`）
+與 `data/x2.exe.c:173622`（`sub_4D9F50`）。
 
 | 容器 | magic | header | version | 對應 VA |
 |---|---|---:|---|---|
 | KSM | `4B 53 4D 20` ("KSM ") | 32 B | `0x200` | `0x4D8830` |
-| KME | `4B 4D 45 20` ("KME ") | 60 B | `0x200` | `0x4D9FD7` |
-| KSMu | — | — | — | `0x4D964A` |
-| KMEu | — | — | — | `0x4DB179` |
+| KME | `4B 4D 45 20` ("KME ") | 60 B | `0x200` | `0x4D9F50` |
 
-KSM header 的 `+28` 處為「最多 255 項」的 count。完整 payload 版面**尚未**逆出。
+KSM header：
+
+```
+0x00  char[4]  "KSM "
+0x04  uint32    version = 0x200
+0x08  uint32    ?
+0x0C  float     bounding sphere centre x
+0x10  float     bounding sphere centre y
+0x14  float     bounding sphere centre z
+0x18  float     bounding sphere radius
+0x1C  uint32    bone 數量（上限 255）
+0x20  bone[84B]
+```
+
+bone record（84 bytes）：
+
+```
+0x00  uint32    骨頭名稱的檔案偏移（0 = 無名稱）
+0x04  float[16] inverse bind matrix
+0x44  float     ?
+0x48  uint32    頂點資料的偏移
+0x4C  int32     ?
+0x50  int32     父骨頭（-1 = 根）
+```
+
+骨頭名稱為 `DWORD` 長度前置字串（實測："Scene_Root"、"Body2"、"Body"）。
+以 `AMETHYST_Body.x`（1,602,686 bytes、72 根骨頭）驗證，bone table 確實
+落在檔案 offset `0x20`，stride 84。
 
 ### 2.7 其他
 
@@ -612,8 +640,10 @@ line 物件本體大小 **0xC4 = 196 bytes**（`operator new(0xC4u)`，`data/x2.
 | INIT_PHYSIC ↔ 原生槽位 | `tools/crosscheck_physics.py` | 8/8 鍵 100% 對應，983/983 腳本齊備 |
 | `MAX_G_SPEED` 符號 | 同上 | 983/983 ≤ 0 |
 | Enum 表重建 | `tools/extract_enums.py` | 281 表，與 `Enum.lua` 原始 bytecode 逐值相符 |
-| Physics port ↔ 原生 body | `tools/verify_physics_port.py` | **205 / 205 checks** |
-| Region damping 常數 ↔ 機器碼 | `tools/check_region_damping.py` | `FMUL qword [0xB710F8]` = double `0.9950000047683716` |
+| Physics port ↔ 原生 body | `tools/verify_physics_port.py` | **206 / 206 checks** |
+| Region damping 常數 ↔ 機器碼 | `tools/check_region_damping.py` | `FMUL qword [0xB710F8]` = double `0.9950000047683716`，指令起點 VA `0x52AEF4` |
+| Physics port ↔ 機器碼 | `tools/verify_machine_code.py` | **47 / 47 checks**（含 `CKTDXCollision` 版面） |
+| `.x` 場景格式 ↔ 整個 corpus | `tools/xfile_scan.py` | **15,510 / 15,510 解析成功，0 遺留值、0 陣列長度違例** |
 | Physics regression | `bun test packages/physics` | **36 tests / 125 assertions** |
 | Server / protocol 整合 | `bun test packages/server` | **10 tests**（login → 角色 → 進圖 → 輸入 → 狀態） |
 | Browser client（DOM shim） | `bun test packages/client` | **6 tests**（含鍵盤 → 移動） |
@@ -681,7 +711,7 @@ packages/
    實為**把 8-byte double 誤讀成 4-byte float**：`.rdata` VA `0xB710F8` 的八個位元組
    為 `00 00 00 40 0A D7 EF 3F`，即 double `0.9950000047683716`；前四個位元組
    `0x40000000` 讀成 float 恰為 `2.0`。機器碼 `DC 0D F8 10 B7 00`
-   （`FMUL qword ptr [0x00B710F8]`，位於 va `0x52AEF6`，在 `sub_52AE30` 函式內）
+   （`FMUL qword ptr [0x00B710F8]`，指令起點位於 va `0x52AEF4`，在 `sub_52AE30` 函式內）
    讀的是完整 double。**port 依 body 實作 0.995 是正確的。**
    驗證工具：`tools/check_region_damping.py`，並已併入 `tools/verify_physics_port.py`。
 3. **模擬必須由 server 的時鐘推進。** 初版只在收到 input 封包時 step 一次，
@@ -702,8 +732,8 @@ packages/
 | # | 問題 | 影響 | 現況 |
 |---|---|---|---|
 | 1 | DirectX `.x` payload 的完整 token 對照表 | Client 渲染模型 / 場景 | 骨架與數種 template 已確認，完整 grammar 未建立；client 以 `D3DXLoadMeshFromXInMemory` 解析 |
-| 2 | KSM / KME 完整 payload 版面 | 特效 / 模型 | 僅確認 magic、header 大小、version 與 VA |
-| 3 | `CKTDXCollision::CollisionData` 與 `CKTDGStage` 的完整行為 | 場景碰撞 | 類別已定位，細節待逆 |
+| 2 | KSM / KME 的 payload 後半段（頂點、權重、動畫） | 特效 / 模型 | magic、header、bone table 已解出（§2.6），餘下段落待逆 |
+| 3 | `CKTDXCollision` 三個 int 的語意與 `CKTDXStage` 的行為 | 場景碰撞 | 版面已由機器碼證實（§2.5 尾、`verify_machine_code.py`），語意待逆 |
 | 4 | 狀態機（`CX2State*`）完整轉移表 | 角色行為 | 類別族已定位，轉移條件待逆 |
 | 5 | `general.ess` XOR-0x10 的 key 是否隨檔而異 | 本地化 | 單檔驗證成功，多檔待驗 |
 | 6 | KOM manifest checksum 演算法 | 完整性驗證 | 多數不符 `zlib.crc32`，待確認是否 Adler32 / 自訂 |
@@ -733,6 +763,13 @@ packages/
 | `analysis/decrypted/` | 54,201 個 format-aware 輸出 |
 | `analysis/general.ess.txt` | 824,070 字元英文在地化 |
 | `analysis/xof_fail/` | 21 個 edge-case 容器（已可完整解壓，供 regression 用） |
-| `tools/verify_physics_port.py` | 物理 port ↔ 原生 body 的 205 項交叉驗證 |
+| `analysis/xfile_inventory.json` | 15,510 個 binary `.x` 的 template / object / member inventory |
+| `docs/XFILE_FORMAT.md` | `.x` / `KSM` / `KME` / `.XET` 格式完整說明 |
+| `tools/verify_physics_port.py` | 物理 port ↔ 原生 body 的 206 項交叉驗證 |
+| `tools/verify_machine_code.py` | 物理 port + 碰撞版面 ↔ 機器碼的 47 項驗證 |
 | `tools/check_region_damping.py` | region damping 常數的機器碼層級證明 |
+| `tools/disasm.py` | PE-aware 的 x86 反組譯器 |
+| `tools/xfile.py` | binary `.x` 讀取器（template registry + 值還原） |
+| `tools/xfile_text.py` | text `.x` 讀取器 |
+| `tools/xfile_scan.py` | 整個 `.x` corpus 的解析與 invariant 檢查 |
 | `tools/peek_rva.py` | 依 RVA 讀取 `x2.exe` 的機器碼／常數 |

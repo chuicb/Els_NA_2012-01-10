@@ -76,10 +76,10 @@ export function createReverseGravityRegion(
  * `0.9950000047683716`.
  *
  * The value is proven by the binary: the instruction `FMUL qword ptr
- * [0x00B710F8]` at va `0x52AEF6` reads the eight bytes
- * `00 00 00 40 0A D7 EF 3F` of `.rdata`, which is the double
- * `0.9950000047683716`.  Reading only the first four of those bytes gives
- * `0x40000000`, which looks like `2.0f` — that is the only reason the
+ * [0x00B710F8]` — `DC 0D F8 10 B7 00`, starting at va `0x52AEF4` — reads
+ * the eight bytes `00 00 00 40 0A D7 EF 3F` of `.rdata`, which is the
+ * double `0.9950000047683716`.  Reading only the first four of those bytes
+ * gives `0x40000000`, which looks like `2.0f` — that is the only reason the
  * factor was ever in doubt (see tools/check_region_damping.py).
  */
 export const REGION_DAMPING = 0.9950000047683716;
