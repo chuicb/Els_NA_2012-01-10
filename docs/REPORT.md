@@ -612,6 +612,13 @@ line 物件本體大小 **0xC4 = 196 bytes**（`operator new(0xC4u)`，`data/x2.
 | INIT_PHYSIC ↔ 原生槽位 | `tools/crosscheck_physics.py` | 8/8 鍵 100% 對應，983/983 腳本齊備 |
 | `MAX_G_SPEED` 符號 | 同上 | 983/983 ≤ 0 |
 | Enum 表重建 | `tools/extract_enums.py` | 281 表，與 `Enum.lua` 原始 bytecode 逐值相符 |
+| Physics port ↔ 原生 body | `tools/verify_physics_port.py` | **205 / 205 checks** |
+| Region damping 常數 ↔ 機器碼 | `tools/check_region_damping.py` | `FMUL qword [0xB710F8]` = double `0.9950000047683716` |
+| Physics regression | `bun test packages/physics` | **36 tests / 125 assertions** |
+| Server / protocol 整合 | `bun test packages/server` | **10 tests**（login → 角色 → 進圖 → 輸入 → 狀態） |
+| Browser client（DOM shim） | `bun test packages/client` | **6 tests**（含鍵盤 → 移動） |
+| 全套測試 | `bun test` | **75 tests / 91,231 assertions** |
+| strict 型別檢查 | `tsc --build` | exit 0 |
 
 ---
 
@@ -648,10 +655,45 @@ packages/
 
 ### 7.4 環境
 
-* **Bun 1.4.5**、**TypeScript 7.1** 必須先安裝（目前 sandbox 未安裝 Bun：
-  `bun --version` 失敗）。
+* **Bun 1.4.5**（`.tools/bin/bun`）、**TypeScript 7.1.2**（`node_modules/typescript`）已安裝。
 * Server：Bun 原生 `Bun.serve` + `Bun.SQLite`。
 * Client：WebGPU（`navigator.gpu`）渲染；座標系與原版一致（X 水平 / Y 高 / Z 深）。
+* 命令：`bun test`（75 tests）、`./node_modules/.bin/tsc --build`（strict）、
+  `python3 tools/verify_physics_port.py`（205 checks）。
+
+### 7.5 實作狀態（2026-12-18）
+
+| 套件 | 內容 | 驗證 |
+|---|---|---|
+| `packages/physics` | native 1:1 物理 port：modifier vector、walk/run speed、垂直積分、line 幾何、reverse-gravity region | **36 tests / 125 assertions**；verifier **205/205** |
+| `packages/protocol` | ELS1 framing（magic `0x454C5331`、opcode、flags、length）、16 個 opcode | 整合測試涵蓋 framing |
+| `packages/assets` | `init_physic.json`（983）、`linemaps.json`（443）、`enums.json`（281）載入 | — |
+| `packages/server` | `Bun.serve` HTTP + WebSocket、SQLite（accounts / characters / stage visits）、60 Hz server-authoritative 模擬 | 整合測試 **10 tests** |
+| `packages/client` | WebSocket client、輸入狀態機、WebGPU renderer + Canvas2D fallback、bundler | DOM shim 測試 **6 tests** |
+
+**本輪修正的原生對應錯誤**
+
+1. **物理 profile 與 line map 必須分開指定。** 原版 `INIT_PHYSIC` 來自角色腳本
+   （`data036/Elsword_SwordMan.lua`），line map 來自場景腳本
+   （`data040/Besma_Village_Linemap.lua`）。初版 server 以同一個 script 同時解析兩者，
+   導致物理與幾何都落空。`EnterStageMessage` 已拆為 `characterScript` / `lineMapScript`。
+2. **Region damping 常數 0.995 之謎已解。** 舊筆記懷疑 `sub_52AE30` 用的是 `2.0`，
+   實為**把 8-byte double 誤讀成 4-byte float**：`.rdata` VA `0xB710F8` 的八個位元組
+   為 `00 00 00 40 0A D7 EF 3F`，即 double `0.9950000047683716`；前四個位元組
+   `0x40000000` 讀成 float 恰為 `2.0`。機器碼 `DC 0D F8 10 B7 00`
+   （`FMUL qword ptr [0x00B710F8]`，位於 va `0x52AEF6`，在 `sub_52AE30` 函式內）
+   讀的是完整 double。**port 依 body 實作 0.995 是正確的。**
+   驗證工具：`tools/check_region_damping.py`，並已併入 `tools/verify_physics_port.py`。
+3. **模擬必須由 server 的時鐘推進。** 初版只在收到 input 封包時 step 一次，
+   導致「送一次 input 只走一步」。現改為 server 60 Hz tick loop 套用每個 session
+   的最後一次輸入，client 停止送包即停止移動。
+
+**新增的原生／資料證據**
+
+* `packages/server/src/index.ts`：補上 server 套件的 `main`／`exports` 入口
+  （先前 `packages/server/src/index.ts` 不存在，`@elsword/server` 無法被 import）。
+* `analysis/linemaps/data040/Besma_Village_Linemap.json`：123 條線段，地面高度
+  `y = 3365`，為 client 與 server 的 spawn 依據。
 
 ---
 
@@ -691,3 +733,6 @@ packages/
 | `analysis/decrypted/` | 54,201 個 format-aware 輸出 |
 | `analysis/general.ess.txt` | 824,070 字元英文在地化 |
 | `analysis/xof_fail/` | 21 個 edge-case 容器（已可完整解壓，供 regression 用） |
+| `tools/verify_physics_port.py` | 物理 port ↔ 原生 body 的 205 項交叉驗證 |
+| `tools/check_region_damping.py` | region damping 常數的機器碼層級證明 |
+| `tools/peek_rva.py` | 依 RVA 讀取 `x2.exe` 的機器碼／常數 |

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noEmit": true,
+
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "useUnknownInCatchVariables": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+
+    "paths": {
+      "@elsword/protocol": ["./packages/protocol/src/index.ts"],
+      "@elsword/assets": ["./packages/assets/src/index.ts"],
+      "@elsword/physics": ["./packages/physics/src/index.ts"],
+      "@elsword/server": ["./packages/server/src/index.ts"],
+      "@elsword/client": ["./packages/client/src/index.ts"]
+    }
+  }
+}

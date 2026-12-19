@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elsword — 2012 NA re-implementation</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0d0f17;
+        --fg: #d8dee9;
+        --accent: #ffcc44;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: "Segoe UI", system-ui, sans-serif;
+        overflow: hidden;
+      }
+      #app {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 8px 16px;
+        background: #141824;
+        border-bottom: 1px solid #232838;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 16px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      #status {
+        font-size: 13px;
+        opacity: 0.8;
+      }
+      main {
+        position: relative;
+        flex: 1;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      footer {
+        padding: 6px 16px;
+        font-size: 12px;
+        background: #141824;
+        border-top: 1px solid #232838;
+        opacity: 0.75;
+      }
+      kbd {
+        background: #232838;
+        border-radius: 3px;
+        padding: 1px 5px;
+        font-family: ui-monospace, monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Elsword</h1>
+        <span id="status">starting…</span>
+      </header>
+      <main><canvas id="stage"></canvas></main>
+      <footer>
+        Move with <kbd>A</kbd>/<kbd>D</kbd>, jump with <kbd>K</kbd>, attack with
+        <kbd>J</kbd>. <span id="footer-note"></span>
+      </footer>
+    </div>
+    <script type="module" src="/client.js"></script>
+  </body>
+</html>

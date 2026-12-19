@@ -1,0 +1,27 @@
+{
+  "name": "elsword-na-2012",
+  "private": true,
+  "version": "0.1.0",
+  "description": "1:1 re-implementation of the 2012 NA Elsword client and server",
+  "type": "module",
+  "workspaces": [
+    "packages/protocol",
+    "packages/assets",
+    "packages/physics",
+    "packages/server",
+    "packages/client"
+  ],
+  "engines": {
+    "bun": "1.4.5"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "@types/bun": "1.4.5"
+  },
+  "scripts": {
+    "typecheck": "tsc --build",
+    "test": "bun test",
+    "server": "bun run packages/server/src/main.ts",
+    "client": "bun run packages/client/src/main.ts"
+  }
+}
