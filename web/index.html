@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>x2-resurrect — Elsword clean-room prototype</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #e8eefc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: radial-gradient(circle at 50% 20%, #1b1b2c 0%, #0a0a12 70%);
+        color: var(--ink);
+        font-family: 'Trebuchet MS', system-ui, -apple-system, sans-serif;
+        overflow: hidden;
+      }
+      .stage {
+        height: 100%;
+        display: grid;
+        place-items: center;
+        padding: 12px;
+      }
+      .frame {
+        position: relative;
+        max-width: 100%;
+        max-height: 100%;
+        aspect-ratio: 960 / 600;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        image-rendering: auto;
+        background: #0b0a12;
+      }
+      .badge {
+        position: absolute;
+        top: 10px;
+        right: 12px;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(230, 240, 255, 0.55);
+        pointer-events: none;
+      }
+      .tip {
+        position: fixed;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-size: 12px;
+        color: rgba(220, 232, 250, 0.45);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="frame">
+        <canvas id="screen" width="960" height="600"></canvas>
+        <div class="badge">x2 engine · recreation</div>
+      </div>
+    </div>
+    <p class="tip">Click the canvas, then use the keyboard. Enter to start · arrows move · Z attack · X magic · C jump</p>
+    <script type="module" src="/dist/app.js"></script>
+  </body>
+</html>

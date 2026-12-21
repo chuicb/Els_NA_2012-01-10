@@ -1,0 +1,28 @@
+{
+  "name": "x2-resurrect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room re-creation of the Elsword (x2.exe) client core: KOM archive toolkit + X2 engine + playable dungeon prototype.",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "kom": "node --experimental-strip-types src/kom/cli.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "shots": "node --experimental-strip-types tools/previewGame.ts && node --experimental-strip-types tools/previewBoss.ts && node --experimental-strip-types tools/previewRig.ts",
+    "preview:game": "node --experimental-strip-types tools/previewGame.ts",
+    "preview:rig": "node --experimental-strip-types tools/previewRig.ts",
+    "smoke:browser": "node tools/smokeBrowser.mjs",
+    "bot": "node --experimental-strip-types tools/botRun.ts"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+out/
+web/dist/
+web/assets/
+*.tsbuildinfo
+.DS_Store
