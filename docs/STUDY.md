@@ -107,7 +107,10 @@ chain in `x2.exe.c` gives it away:
 | `sub_40FE30` @ 15318 | builds a 3-dword key on the stack: `0xC6F8AA02`, `642231260` (`0x2647ABDC`), `0x9800BBEF` |
 | same, 15359-15378 | `v18 = src[i] ^ key[i % 3]` — one dword at a time, cycling 0,1,2 |
 
-So `plain[i] = cipher[i] ^ key[(i/4) % 3]` (byte-wise, same result). The output
+So `plain[i] = cipher[i] ^ key[(i/4) % 3]` (byte-wise, same result). A line-by-line
+IDA audit of that routine — control flow, data flow, call sites, suspicious
+behaviour and what still requires verification — is in
+`docs/analysis/sub_40FE30.md`. The output
 starts with `1B 4C 75 61 51` — Lua **5.1** bytecode. Verified on all 3,008
 `.lua` payloads: **3,008 / 3,008 parse as valid 5.1 chunks, zero failures.**
 
