@@ -5,6 +5,7 @@ import { DungeonGame } from '../src/engine/game.ts';
 import { InputState } from '../src/engine/input.ts';
 import { REGISTRY, STAGES } from '../src/game/content.ts';
 import { drawBackdrop, drawEffects, drawGround, drawHud, drawUnits } from '../src/game/render.ts';
+import { steer } from './steer.ts';
 
 mkdirSync('out/shots', { recursive: true });
 const W = 960, H = 600;
@@ -33,7 +34,7 @@ const render = (name: string) => {
 
 let capturedBoss = false;
 for (let f = 0; f < 7000; f++) {
-  input.setAll({ right: true, attack: f % 20 < 3, magic: f % 90 === 40, skill1: f % 200 === 60 });
+  input.setAll(steer(game, f));
   input.beginStep();
   game.update(input.snapshot);
   const boss = game.units.find((u) => REGISTRY[u.archetype]?.boss && !u.dead);

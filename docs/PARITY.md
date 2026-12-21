@@ -13,6 +13,8 @@ shape of the code without the original constants.
 | zlib payloads | ✅ all 54,289 entries inflate to their declared size (2.9 GiB) |
 | Content naming | ✅ real names used for monsters/effects (`Benders`, `Ancient Bone Dragon`, `Ruben — Ruin of El`) |
 | Archive writing | ✅ round-trips through the reader (own CRC-32 in `Checksum`) |
+| TGA decoder (type 2/10, 24/32-bit, both origins) | ✅ every picked texture decodes to correct RGBA |
+| DDS decoder (DXT1/3/5, A8R8G8B8) | ✅ verified on `Dungeon_Gate_ADBoard_01.dds`, `Skymap.dds` |
 
 ## Re-implemented (mechanics), approximated constants
 
@@ -29,13 +31,15 @@ shape of the code without the original constants.
 | Combo counter / score | ⚠️ approximated | retail scoring differs |
 | Monster AI | ⚠️ approximated | charge vs. keep-distance behaviours |
 | Waves, room gates, boss room, clear/fail results | ✅ | 2 rooms, 4 waves |
+| Retail 2D art (title, class cards, village, room transitions) | ✅ decoded from `data/*.kom` | extracted at runtime, never committed |
 
 ## Deliberately out of scope
 
 | Missing | Why |
 | --- | --- |
 | `.lua` gameplay scripts | payload is behind an unsolved stream obfuscation layer (`docs/STUDY.md` §4); motion/stat data is re-authored instead |
-| Skinned `.x` meshes, `.dds`/`.tga` assets in the build | no 3D toon renderer; nothing from the client is committed — the renderer draws vector rigs |
+| Skinned `.x` meshes | no 3D toon renderer — characters, monsters and bosses are vector rigs; the field itself stays procedural, because the client's rooms were 3D and no 2D stage backdrop exists to borrow |
+| Retail art inside the repository | the codecs are committed, the decoded PNGs are not: `npm run art` writes them to the ignored `out/assets` |
 | Audio from the archives | WebAudio synthesis instead |
 | PvP (`CX2PVPRoom/PVPGame`), pets, NPCs, shops, quests, skill trees, cash shop | separate page families, not needed to demonstrate the field runtime |
 | Network layer (`KSession`, `KSocketObject`, `KncSecurity`, CryptoPP) | no server exists to talk to; protocol reverse-engineering is its own project |
@@ -49,4 +53,10 @@ shape of the code without the original constants.
   tuning is closer to the retail game than to a demo.
 * Monster silhouettes are readable but simple (blob/bird/skeleton) compared to
   the original's skinned meshes.
+* Only seven curated illustrations are wired up; the archives hold 28,526
+  textures, and the UI frames/buttons (`dlg_*`) are decoded but not yet laid out
+  as 9-slice panels.
+* Comic-panel loading art is used as a full-screen room splash, but the same
+  images are too busy to sit behind live gameplay — the field keeps the
+  procedural forest instead.
 * `Checksum` in written archives does not reproduce the retail packer's value.

@@ -11,6 +11,7 @@ import { InputState, type Button } from '../src/engine/input.ts';
 import { SceneStack, type SceneContext } from '../src/engine/state.ts';
 import { REGISTRY, STAGES } from '../src/game/content.ts';
 import { createTitleScene, type App } from '../src/game/scenes.ts';
+import { loadArtNode } from './artNode.ts';
 
 const W = 960;
 const H = 600;
@@ -33,6 +34,7 @@ const app: App = {
   characterId: 'elsword',
   game: null,
   result: null,
+  art: await loadArtNode(),
   startRun(id: string) {
     app.game = new DungeonGame(STAGES[0], REGISTRY, id, 20240110, W);
     app.result = null;
@@ -66,7 +68,7 @@ const scripted = (f: number): Partial<Record<Button, boolean>> => {
   return keys;
 };
 
-const shots = new Set([18, 50, 90, 140, 620, 1500]);
+const shots = new Set([18, 50, 74, 130, 300, 620, 1500]);
 const total = 6000;
 let bossShot = false;
 const captured: string[] = [];

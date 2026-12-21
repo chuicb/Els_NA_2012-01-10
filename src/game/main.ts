@@ -11,6 +11,7 @@ import { SceneStack, type SceneContext } from '../engine/state.ts';
 import { REGISTRY, STAGES } from './content.ts';
 import { Sfx } from './audio.ts';
 import { createTitleScene, type App } from './scenes.ts';
+import { loadArt } from './art.ts';
 
 const WIDTH = 960;
 const HEIGHT = 600;
@@ -37,6 +38,7 @@ const app: App = {
   characterId: 'elsword',
   game: null,
   result: null,
+  art: {},
   startRun(id: string) {
     app.game = new DungeonGame(STAGES[0], REGISTRY, id, (Math.random() * 1e9) | 0, WIDTH);
     app.result = null;
@@ -46,6 +48,16 @@ const app: App = {
     app.result = null;
   },
 };
+
+// Real client illustrations, if tools/extractArt.ts has produced them.
+void loadArt('/assets', async (url) => {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`art ${response.status}`);
+  const bitmap = await createImageBitmap(await response.blob());
+  return { image: bitmap, width: bitmap.width, height: bitmap.height };
+}).then((art) => {
+  app.art = art;
+});
 
 const KEYMAP: Record<string, Button> = {
   ArrowLeft: 'left',

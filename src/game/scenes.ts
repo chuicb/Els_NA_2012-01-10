@@ -16,6 +16,7 @@ import { CLIPS, RIGS, sampleClip } from './rig.ts';
 import { DEFAULT_PALETTE, drawRig } from './skeleton.ts';
 import { drawBackdrop, drawEffects, drawGround, drawHud, drawUnits, rr, type View } from './render.ts';
 import type { Sfx } from './audio.ts';
+import { drawArt, hasArt, type ArtSet } from './art.ts';
 
 export interface ResultData {
   cleared: boolean;
@@ -36,6 +37,8 @@ export interface App {
   characterId: string;
   game: DungeonGame | null;
   result: ResultData | null;
+  /** Real client illustrations, when tools/extractArt.ts has been run. */
+  art: ArtSet;
   startRun(id: string): void;
   toCharSelect(): void;
 }
@@ -83,10 +86,29 @@ export const createTitleScene = (app: App): Scene => ({
   },
   render(ctx: SceneContext) {
     const { ctx: c, view } = app;
-    drawBackdrop(c, view, 0);
-    // ground strip
-    c.fillStyle = '#1b241d';
-    c.fillRect(0, view.height * 0.86, view.width, view.height * 0.14);
+    const art = hasArt(app.art, 'title');
+    if (art) {
+      // The loading illustration is a comic collage; scrim it hard so the logo
+      // and the prompt stay readable, and keep the hero lit from behind.
+      drawArt(c, app.art, 'title', 0, 0, view.width, view.height, { shade: 0.3, zoom: 1.55, focusX: 0.82, focusY: 0.42 });
+      const scrim = c.createLinearGradient(0, 0, 0, view.height);
+      scrim.addColorStop(0, 'rgba(9,7,16,0.88)');
+      scrim.addColorStop(0.38, 'rgba(9,7,16,0.72)');
+      scrim.addColorStop(0.62, 'rgba(9,7,16,0.5)');
+      scrim.addColorStop(1, 'rgba(9,7,16,0.92)');
+      c.fillStyle = scrim;
+      c.fillRect(0, 0, view.width, view.height);
+      const glow = c.createRadialGradient(view.width * 0.5, view.height * 0.62, 40, view.width * 0.5, view.height * 0.62, view.height * 0.62);
+      glow.addColorStop(0, 'rgba(120,160,220,0.16)');
+      glow.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = glow;
+      c.fillRect(0, 0, view.width, view.height);
+    } else {
+      drawBackdrop(c, view, 0);
+      // ground strip
+      c.fillStyle = '#1b241d';
+      c.fillRect(0, view.height * 0.86, view.width, view.height * 0.14);
+    }
 
     // hero silhouette against the moon
     const rig = RIGS[REGISTRY[app.characterId]?.rig ?? 'swordsman'];
@@ -156,6 +178,15 @@ export const createCharSelectScene = (app: App): Scene => ({
       rr(c, x, y, cardW, h, 12);
       c.fillStyle = active ? 'rgba(52,44,84,0.92)' : 'rgba(22,20,34,0.82)';
       c.fill();
+      c.save();
+      c.clip();
+      drawArt(c, app.art, `char.${id}`, x, y, cardW, h, { alpha: active ? 0.92 : 0.66, shade: 0.3, focusY: 0.3, focusX: 0.38 });
+      const cardFade = c.createLinearGradient(0, y + h * 0.45, 0, y + h);
+      cardFade.addColorStop(0, 'rgba(16,14,26,0)');
+      cardFade.addColorStop(1, 'rgba(16,14,26,0.95)');
+      c.fillStyle = cardFade;
+      c.fillRect(x, y + h * 0.45, cardW, h * 0.55);
+      c.restore();
       c.strokeStyle = active ? '#ffd76b' : 'rgba(255,255,255,0.14)';
       c.lineWidth = active ? 3 : 1.5;
       c.stroke();
@@ -167,7 +198,7 @@ export const createCharSelectScene = (app: App): Scene => ({
       c.fillRect(x, y, cardW, h);
 
       drawRig(c, rig, sampleClip(CLIPS[arch.rig].idle, (ctx.frame % 70) / 70), {
-        x: x + cardW / 2,
+        x: x + cardW / 2 + 20,
         y: y + 230,
         facing: 1,
         scale: 1.75,
@@ -208,9 +239,10 @@ export const createVillageScene = (app: App): Scene => ({
   },
   render(ctx: SceneContext) {
     const { ctx: c, view } = app;
-    drawBackdrop(c, view, 0);
+    const withArt = drawArt(c, app.art, 'village', 0, 0, view.width, view.height, { shade: 0.35 });
+    if (!withArt) drawBackdrop(c, view, 0);
     // village houses
-    for (let i = 0; i < 6; i++) {
+    if (!withArt) for (let i = 0; i < 6; i++) {
       const x = ((i * 260 - view.cameraX * 0.6) % (view.width + 500)) - 100;
       const baseY = view.height * 0.78;
       const w = 190;
@@ -229,8 +261,16 @@ export const createVillageScene = (app: App): Scene => ({
         for (let wx = 0; wx < 3; wx++) c.fillRect(x + 22 + wx * 54, baseY - h + 28 + wy * 54, 28, 30);
       }
     }
-    c.fillStyle = '#243129';
-    c.fillRect(0, view.height * 0.78, view.width, view.height * 0.22);
+    if (withArt) {
+      const plate = c.createLinearGradient(0, view.height * 0.74, 0, view.height);
+      plate.addColorStop(0, 'rgba(12,14,20,0)');
+      plate.addColorStop(1, 'rgba(10,12,16,0.9)');
+      c.fillStyle = plate;
+      c.fillRect(0, view.height * 0.74, view.width, view.height * 0.26);
+    } else {
+      c.fillStyle = '#243129';
+      c.fillRect(0, view.height * 0.78, view.width, view.height * 0.22);
+    }
 
     const arch = REGISTRY[app.characterId];
     const rig = RIGS[arch.rig];
@@ -267,6 +307,9 @@ export const createVillageScene = (app: App): Scene => ({
 /* Dungeon                                                             */
 /* ------------------------------------------------------------------ */
 
+let splashRoom = -1;
+let splashFrame = 0;
+
 export const createDungeonScene = (app: App): Scene => ({
   name: 'dungeon',
   opaque: true,
@@ -278,6 +321,12 @@ export const createDungeonScene = (app: App): Scene => ({
       app.sfx.play('select');
       app.scenes.push(createPauseScene(app), ctx);
       return;
+    }
+    if (game.roomIndex !== splashRoom) {
+      splashRoom = game.roomIndex;
+      splashFrame = 0;
+    } else {
+      splashFrame++;
     }
     game.update(snapshot);
     for (const s of game.sounds) app.sfx.play(s);
@@ -311,8 +360,57 @@ export const createDungeonScene = (app: App): Scene => ({
     drawEffects(c, view, game);
     c.restore();
     drawHud(c, view, game, game.playerArch.name);
+
+    // room splash: the client's own loading illustration, exactly where the
+    // retail build shows it (entering a room), fading into the field.
+    const splashKey = `room.${game.roomIndex}`;
+    if (splashFrame < 110 && hasArt(app.art, splashKey)) {
+      const t = splashFrame / 110;
+      const alpha = t < 0.7 ? 1 : 1 - (t - 0.7) / 0.3;
+      c.save();
+      c.globalAlpha = Math.max(0, alpha);
+      drawArt(c, app.art, splashKey, 0, 0, view.width, view.height, { shade: 0.28, zoom: 1.3, focusX: 0.74, focusY: 0.42 });
+      const band = c.createLinearGradient(0, view.height * 0.55, 0, view.height);
+      band.addColorStop(0, 'rgba(10,8,18,0)');
+      band.addColorStop(1, 'rgba(10,8,18,0.86)');
+      c.fillStyle = band;
+      c.fillRect(0, view.height * 0.55, view.width, view.height * 0.45);
+      ctxText(c, game.room.name, view.width / 2, view.height - 96, '800 30px "Trebuchet MS", system-ui, sans-serif', '#ffe9a3');
+      ctxText(c, `${game.stage.dungeon} · room ${game.roomIndex + 1}`, view.width / 2, view.height - 66, '600 14px "Trebuchet MS", system-ui, sans-serif', 'rgba(235,225,205,0.85)');
+      // loading bar, like the retail room transition
+      const barW = 300;
+      const barX = (view.width - barW) / 2;
+      const barY = view.height - 40;
+      c.fillStyle = 'rgba(10,8,16,0.7)';
+      c.fillRect(barX - 2, barY - 2, barW + 4, 10);
+      const fill = c.createLinearGradient(barX, 0, barX + barW, 0);
+      fill.addColorStop(0, '#7ec8ff');
+      fill.addColorStop(1, '#ffe9a3');
+      c.fillStyle = fill;
+      c.fillRect(barX, barY, barW * Math.min(1, splashFrame / 92), 6);
+      c.restore();
+    }
   },
 });
+
+/** Small local text helper for the splash (kept out of the HUD module). */
+const ctxText = (
+  c: CanvasRenderingContext2D,
+  value: string,
+  x: number,
+  y: number,
+  font: string,
+  color: string,
+): void => {
+  c.font = font;
+  c.textAlign = 'center';
+  c.lineWidth = 6;
+  c.strokeStyle = 'rgba(12,8,20,0.8)';
+  c.strokeText(value, x, y);
+  c.fillStyle = color;
+  c.fillText(value, x, y);
+  c.textAlign = 'left';
+};
 
 /* ------------------------------------------------------------------ */
 /* Pause                                                               */

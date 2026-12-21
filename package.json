@@ -9,6 +9,8 @@
   },
   "scripts": {
     "kom": "node --experimental-strip-types src/kom/cli.ts",
+    "art": "node --experimental-strip-types tools/extractArt.ts",
+    "art:convert": "node --experimental-strip-types tools/convertImage.ts",
     "test": "node --experimental-strip-types --test test/*.test.ts",
     "build": "node tools/build.mjs",
     "serve": "node tools/serve.mjs",
