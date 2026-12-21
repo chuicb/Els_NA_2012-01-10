@@ -8,6 +8,7 @@
  */
 import type { MotionTable, HitWindow } from '../engine/motion.ts';
 import type { ArchetypeDef, Registry, StageDef } from '../engine/registry.ts';
+import { CLIENT_PHYSICS, pxPerFrame } from '../engine/unit.ts';
 import { DEFAULT_STATS } from '../engine/registry.ts';
 
 const hit = (o: Partial<HitWindow> & { from: number; to: number; damage: number }): HitWindow => ({
@@ -30,15 +31,16 @@ export interface PlayerStyle {
   magic: 'slash' | 'bolt' | 'arrow';
 }
 
-const playerMotions = (style: PlayerStyle): MotionTable => {
+const playerMotions = (style: PlayerStyle, runSpeed: number): MotionTable => {
   const slash = (from: number, to: number, damage: number, o: Partial<HitWindow> = {}) =>
     hit({ from, to, damage, kind: style.magic === 'slash' ? 'physical' : 'physical', ...o });
 
   const motions: MotionTable = {
     idle: { clip: 'idle', frames: 70, loop: true },
-    walk: { clip: 'walk', frames: 34, loop: true, steer: 1.6 },
-    run: { clip: 'run', frames: 26, loop: true, steer: 4.6 },
-    dash: { clip: 'dash', frames: 18, steer: 7.4, cancelFrom: 6, move: { x: 1.2 }, sfx: [{ at: 0, name: 'dash' }] },
+    // Walk/run/dash ratios are the client's own: WALK_SPEED 500 vs RUN_SPEED 740.
+    walk: { clip: 'walk', frames: 34, loop: true, steer: runSpeed * (CLIENT_PHYSICS.WALK_SPEED / 740) },
+    run: { clip: 'run', frames: 26, loop: true, steer: runSpeed },
+    dash: { clip: 'dash', frames: 18, steer: runSpeed * 1.6, cancelFrom: 6, move: { x: 1.2 }, sfx: [{ at: 0, name: 'dash' }] },
     jump: { clip: 'jump', frames: 24, airControl: true, autoExit: false },
     jumpfall: { clip: 'fall', frames: 20, loop: true, airControl: true, autoExit: false },
     land: { clip: 'land', frames: 9 },
@@ -173,7 +175,7 @@ const character = (
   team: 'player',
   rig: style.rig,
   palette: style.palette,
-  motions: playerMotions(style),
+  motions: playerMotions(style, overrides.speed ?? DEFAULT_STATS.speed),
   stats: { ...DEFAULT_STATS, ...overrides },
   skills,
   projectile,
@@ -336,7 +338,8 @@ export const REGISTRY: Registry = {
     'elsword',
     'Elsword',
     { rig: 'swordsman', palette: { hair: '#e8443a', coat: '#c9342c', trim: '#f2e6c8', metal: '#cfd6e0' }, magic: 'slash' },
-    { maxHp: 560, maxMp: 300, atk: 112, def: 24, speed: 4.7, jump: 13.6, crit: 7 },
+    // INIT_PHYSIC of data036.kom:Elsword_SwordMan.lua (run 740, jump 1500).
+    { maxHp: 560, maxMp: 300, atk: 112, def: 24, speed: pxPerFrame(CLIENT_PHYSICS.RUN_SPEED.elsword), jump: pxPerFrame(CLIENT_PHYSICS.JUMP_SPEED), crit: 7 },
     [
       { motion: 'skill1', cost: 100, cooldown: 90, label: 'Rising Slash' },
       { motion: 'skill2', cost: 150, cooldown: 150, label: 'Mega Slash' },
@@ -347,7 +350,9 @@ export const REGISTRY: Registry = {
     'aisha',
     'Aisha',
     { rig: 'mage', palette: { hair: '#b98cff', coat: '#5b3fa8', trim: '#ffe9a3', metal: '#d9c6ff' }, magic: 'bolt' },
-    { maxHp: 470, maxMp: 300, atk: 120, def: 18, speed: 4.3, jump: 13.1, crit: 8 },
+    // Aisha has no unit script in this build's data, so her run speed uses the
+    // nearest shipped mage (Arme_VioletMage, 700); jump/gravity are shared by all classes.
+    { maxHp: 470, maxMp: 300, atk: 120, def: 18, speed: pxPerFrame(CLIENT_PHYSICS.RUN_SPEED.arme), jump: pxPerFrame(CLIENT_PHYSICS.JUMP_SPEED), crit: 8 },
     [
       { motion: 'skill1', cost: 100, cooldown: 80, label: 'Magic Missile' },
       { motion: 'skill2', cost: 150, cooldown: 140, label: 'Chain Fireball' },
@@ -359,7 +364,8 @@ export const REGISTRY: Registry = {
     'rena',
     'Rena',
     { rig: 'archer', palette: { hair: '#7ce3a8', coat: '#2f7d5b', trim: '#f2e6c8', metal: '#b8e6c8' }, magic: 'arrow' },
-    { maxHp: 500, maxMp: 300, atk: 100, def: 20, speed: 5.2, jump: 14.2, crit: 9 },
+    // INIT_PHYSIC of data036.kom:Lire_ElvenRanger.lua (run 725, jump 1500).
+    { maxHp: 500, maxMp: 300, atk: 100, def: 20, speed: pxPerFrame(CLIENT_PHYSICS.RUN_SPEED.rena), jump: pxPerFrame(CLIENT_PHYSICS.JUMP_SPEED), crit: 9 },
     [
       { motion: 'skill1', cost: 100, cooldown: 70, label: 'Arrow Shower' },
       { motion: 'skill2', cost: 150, cooldown: 130, label: 'Rail Stinger' },

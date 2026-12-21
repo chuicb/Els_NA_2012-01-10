@@ -94,55 +94,40 @@ Names are flat and self-describing, which is how the recreation picked real
 content names — e.g. `Benders_body.tga`, `Ruben_Ruin_Of_Elf_Gate1.dds`,
 `Motion_Common_Gate_Boss_Druid_Forest.xet`, `ANCIENT_BONE_DRAGON_AttackA01.X`.
 
-## 4. Script obfuscation (open question)
+## 4. Script payloads (solved)
 
-`.tet`/`.xet` payloads are plain UTF-8 Lua (they start with
-`-- lua header. UTF-8 인코딩 인식을 위해…`). `.lua` payloads are **not**: after
-inflating they are high-entropy bytes whose first 11 bytes are identical across
-otherwise unrelated scripts, and two scripts differ at exactly one byte of that
-prefix. That rules out a block cipher (which would diverge at the first block)
-and points at a position-keyed stream layer applied after the archive inflate.
-`general.ess` in `data/` shows the same treatment on a UTF-16 text file.
+`.tet`/`.xet` payloads are plain UTF-8 Lua text (they start with
+`-- lua header. UTF-8 인코딩 인식을 위해…`). `.lua` payloads look like
+high-entropy bytes, but that is a single XOR pass, not a cipher. The loader
+chain in `x2.exe.c` gives it away:
 
-The recreation therefore does **not** read gameplay data out of the scripts; it
-re-authors the motion tables, stats and waves from scratch (see
-`docs/RECREATION.md`) and documents the divergence in `docs/PARITY.md`.
-Recovering the stream key is left as future work — nothing else in the pipeline
-needs it.
+| Where | What it shows |
+| --- | --- |
+| `sub_467CF0` @ 83665 | `KOM read -> sub_40FE30(buffer, size) -> sub_466870(script, src, size, 1)` |
+| `sub_40FE30` @ 15318 | builds a 3-dword key on the stack: `0xC6F8AA02`, `642231260` (`0x2647ABDC`), `0x9800BBEF` |
+| same, 15359-15378 | `v18 = src[i] ^ key[i % 3]` — one dword at a time, cycling 0,1,2 |
 
-## 5. Engine architecture, as witnessed by the class names
+So `plain[i] = cipher[i] ^ key[(i/4) % 3]` (byte-wise, same result). The output
+starts with `1B 4C 75 61 51` — Lua **5.1** bytecode. Verified on all 3,008
+`.lua` payloads: **3,008 / 3,008 parse as valid 5.1 chunks, zero failures.**
 
-Hex-Rays' `PyClassInformer` annotations give the real class graph. Reference
-counts in `x2.exe.c` are a decent proxy for how central a system is:
+What that unlocks (see `docs/RETAIL-DATA.md`):
 
-| class | refs | role |
-| --- | --- | --- |
-| `CX2PageManager` | 337 | owns the scene stack |
-| `CX2State` | 696 | base class of every page |
-| `CX2StateMenu`, `CX2StateCommonBG`, `CX2StateOption` | 317 / 384 / 400 | menu chrome shared by pages |
-| `CX2StateDungeonGame`, `CX2StateDungeonRoom`, `CX2StateDungeonResult` | 178 / 53 / 134 | dungeon flow |
-| `CX2StateField` | 45 | towns/fields |
-| `CX2StateCreateUnit`, `CX2StateServerSelect`, `CX2StateLogin` | 39 / 35 / 30 | login → character → world flow |
-| `CX2StatePVPRoom`, `CX2StatePVPGame`, `CX2StatePVPResult` | 56 / 51 / 23 | PvP branch (not recreated) |
-| `CX2Game`, `CX2DungeonGame`, `CX2PVPGame` | 144 / 39 / 25 | the runtimes those states host |
-| `CX2GameUnit`, `CX2GUUser`, `CX2GUNPC`, `CX2PET` | 118 / 1077 / 133 / 58 | actors; `CX2GUUser` is the heavily-specialised player |
-| `CX2GUElsword_SwordMan`, `CX2GUAisha*`, `CX2GURaven`, `CX2GUEve`, `CX2GULire_ElvenRanger`, `CX2GUChung`, `CX2GUArme_VioletMage` | 28 / 66 / 34 / 33 / 48 / 46 / 66 | per-character player subclasses |
-| `CKTDGXRenderer`, `CKTDGXMeshPlayer`, `CKTDXStage`, `CKTDGParticleSystem`, `CKTDGLensFlare` | 134 / 410 / 28 / 375 / 43 | the KTDG 3D engine that draws it |
-| `KSerializer`, `KSession`, `KSocketObject`, `KTRUser`, `KncSecurity`, `CryptoPP` | 621 / 49 / 20 / 34 / 163 / 5882 | network, session and anti-cheat |
-| `lua_tinker::val2user<…>` | — | Lua 5.1 binding layer for the script content |
-| `KGCMassFileBuffer` | — | the archive buffer behind the KOM reader |
+* 3,008 client scripts, source paths preserved (`…\resource\Major\Elsword_SwordMan.lua`),
+  ~2.3k of them unit/stage/UI definitions;
+* `INIT_SYSTEM` / `INIT_PHYSIC` / `INIT_COMPONENT` blocks — the real movement,
+  gravity and MP numbers;
+* per-state combat tables (`ESSI_COMBO_Z1`, `ATTACK_TIME0`, `DAMAGE_DATA`, …);
+* `Enum.lua` (236 enum tables), `ComboTree.lua`, `DungeonData.lua`, `NPCTemplet.lua`,
+  `Item.lua`, `NewSkillTemplet.lua`;
+* 570 `.tet` texture atlases (`m_pTEX:AddRect("NAME", …)`) that pair with the
+  `dlg_*` TGAs.
 
-`CX2GUUser` having ~1,000 references while the generic `CX2GameUnit` has 118 is
-the clearest structural fact in the binary: the player object is a very fat
-class with combo/state/skill handling inline, not a thin data record.
-
-## 6. What the study could *not* do
-
-* No Windows host here, so there is no dynamic tracing: physics constants,
-  timings and damage curves in the recreation are **tuned to feel**, not
-  extracted from memory. They are honest approximations and are listed in
-  `docs/PARITY.md`.
+* No Windows host here, so there is no dynamic tracing. Constants that live in
+  the shipped scripts (movement, gravity, jump, hit windows) are now **extracted**
+  rather than tuned; values that only exist in compiled code (damage curves,
+  AI weights) are still approximations and are listed in `docs/PARITY.md`.
 * No mesh/rig import: `.x` is skinned DirectX 9 geometry; re-implementing a
   toon skinned-mesh renderer was out of scope, so the recreation draws vector
   skeletons instead.
-* `.lua` stream cipher unsolved (see §4).
+* `.x`/`.y` mesh + animation import is still out of scope (§4 covers scripts, not geometry).

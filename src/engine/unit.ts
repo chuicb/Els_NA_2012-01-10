@@ -20,9 +20,36 @@ import {
 export type Team = 'player' | 'enemy';
 export type UnitKind = 'player' | 'monster' | 'boss' | 'projectile';
 
-/** Physics constants, in pixels per 60 Hz frame (tuned to the retail "feel"). */
-export const GRAVITY = 1.05;
-export const MAX_FALL = 17;
+/**
+ * Client space -> recreation pixel space.
+ *
+ * The shipped unit scripts describe everything in client units per second.
+ * `INIT_SYSTEM` gives a player's collision box as 70x150 units
+ * (`Elsword_SwordMan.lua`), and the recreation stands a character about 75 px
+ * tall, so 1 client unit = 0.5 px. That keeps the shipped *proportions*: a jump
+ * apex of 1500²/(2·4000) = 281 units is 1.87 body heights in the client and
+ * 147 px over a 75 px body here. Speeds are divided by the 60 Hz tick.
+ */
+export const CLIENT_SCALE = 0.5;
+export const pxPerFrame = (unitsPerSecond: number): number => (unitsPerSecond * CLIENT_SCALE) / 60;
+export const pxPerFrameSq = (unitsPerSecondSq: number): number => (unitsPerSecondSq * CLIENT_SCALE) / 3600;
+
+/**
+ * `INIT_PHYSIC` as shipped (extracted with `tools/extractRetail.ts`).
+ * WALK/JUMP/G_ACCEL/MAX_G_SPEED are identical for every player class; only the
+ * run speed differs — Elsword 740, Lire (Rena) 725, Arme 700, Raven 800.
+ */
+export const CLIENT_PHYSICS = {
+  G_ACCEL: 4000,
+  MAX_G_SPEED: 2000,
+  WALK_SPEED: 500,
+  JUMP_SPEED: 1500,
+  RUN_SPEED: { elsword: 740, rena: 725, arme: 700, raven: 800 },
+} as const;
+
+/** Physics constants, in pixels per 60 Hz frame, derived from the client's own numbers. */
+export const GRAVITY = pxPerFrameSq(CLIENT_PHYSICS.G_ACCEL);
+export const MAX_FALL = pxPerFrame(CLIENT_PHYSICS.MAX_G_SPEED);
 export const DEPTH_SPEED = 0.014;
 export const BODY_HALF_WIDTH = 16;
 export const BODY_HEIGHT = 92;
