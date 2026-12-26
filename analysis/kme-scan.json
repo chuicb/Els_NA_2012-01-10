@@ -1,0 +1,1782 @@
+{
+ "stats": {
+  "files": 253,
+  "ok": 253,
+  "verts": 28363,
+  "faces": 18748,
+  "materials": 707
+ },
+ "files": {
+  "Elder_Village_Bank_alpa.Y": {
+   "materials": 2,
+   "verts": 48,
+   "faces": 28,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Bank_ground.Y": {
+   "materials": 4,
+   "verts": 14,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_alpafence.Y": {
+   "materials": 1,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_archi1.Y": {
+   "materials": 3,
+   "verts": 249,
+   "faces": 165,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_archi2.Y": {
+   "materials": 2,
+   "verts": 94,
+   "faces": 54,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_archi3.Y": {
+   "materials": 3,
+   "verts": 254,
+   "faces": 168,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_archi4.Y": {
+   "materials": 3,
+   "verts": 212,
+   "faces": 140,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_bong.Y": {
+   "materials": 1,
+   "verts": 81,
+   "faces": 80,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_bong_alpa.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_ground1.Y": {
+   "materials": 3,
+   "verts": 35,
+   "faces": 23,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_ground2.Y": {
+   "materials": 3,
+   "verts": 71,
+   "faces": 56,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_market_alpa.Y": {
+   "materials": 3,
+   "verts": 20,
+   "faces": 12,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_market_road.Y": {
+   "materials": 14,
+   "verts": 742,
+   "faces": 446,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_market_symbol_alpa.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_startgate.Y": {
+   "materials": 6,
+   "verts": 324,
+   "faces": 170,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_startgate_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_wall1.Y": {
+   "materials": 3,
+   "verts": 210,
+   "faces": 108,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr1_wall2.Y": {
+   "materials": 3,
+   "verts": 184,
+   "faces": 96,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr2_wall1.Y": {
+   "materials": 9,
+   "verts": 214,
+   "faces": 116,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr2_wall2.Y": {
+   "materials": 9,
+   "verts": 447,
+   "faces": 259,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr2_wall3.Y": {
+   "materials": 3,
+   "verts": 191,
+   "faces": 105,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr2_wall3_alpa.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr2_wall4.Y": {
+   "materials": 3,
+   "verts": 208,
+   "faces": 110,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr3_bong.Y": {
+   "materials": 1,
+   "verts": 81,
+   "faces": 80,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr3_bong_alpa.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr3_wall2.Y": {
+   "materials": 10,
+   "verts": 68,
+   "faces": 40,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr3_wall3.Y": {
+   "materials": 7,
+   "verts": 199,
+   "faces": 119,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_Bridge1.Y": {
+   "materials": 5,
+   "verts": 171,
+   "faces": 97,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_Bridge_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_center_archi.Y": {
+   "materials": 1,
+   "verts": 182,
+   "faces": 108,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_wall1.Y": {
+   "materials": 2,
+   "verts": 20,
+   "faces": 10,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_wall2.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr4_water1.Y": {
+   "materials": 1,
+   "verts": 54,
+   "faces": 30,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_floor_fence.Y": {
+   "materials": 1,
+   "verts": 58,
+   "faces": 32,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_floor_wall.Y": {
+   "materials": 5,
+   "verts": 50,
+   "faces": 26,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_floor_wall2.Y": {
+   "materials": 5,
+   "verts": 50,
+   "faces": 26,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_floor_wallalpa.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_floor_wallalpa2.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr5_waterroad.Y": {
+   "materials": 2,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_Bong.Y": {
+   "materials": 1,
+   "verts": 81,
+   "faces": 80,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_Bong_alpa.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_Bridge.Y": {
+   "materials": 5,
+   "verts": 167,
+   "faces": 95,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_Bridge_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_center2F_archi.Y": {
+   "materials": 1,
+   "verts": 182,
+   "faces": 108,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_grassground.Y": {
+   "materials": 3,
+   "verts": 43,
+   "faces": 23,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_ground1.Y": {
+   "materials": 5,
+   "verts": 65,
+   "faces": 42,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_ground2.Y": {
+   "materials": 3,
+   "verts": 55,
+   "faces": 37,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_wall1.Y": {
+   "materials": 2,
+   "verts": 20,
+   "faces": 10,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr6_wall2.Y": {
+   "materials": 5,
+   "verts": 198,
+   "faces": 122,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_archi1.Y": {
+   "materials": 5,
+   "verts": 243,
+   "faces": 164,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_archi2.Y": {
+   "materials": 5,
+   "verts": 187,
+   "faces": 122,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_archi3.Y": {
+   "materials": 5,
+   "verts": 190,
+   "faces": 121,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_archi4.Y": {
+   "materials": 5,
+   "verts": 260,
+   "faces": 172,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_bong.Y": {
+   "materials": 1,
+   "verts": 81,
+   "faces": 80,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_bong_alpa.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_drumtong.Y": {
+   "materials": 1,
+   "verts": 42,
+   "faces": 32,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_endgate.Y": {
+   "materials": 6,
+   "verts": 308,
+   "faces": 162,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_endgate_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_ground1.Y": {
+   "materials": 2,
+   "verts": 15,
+   "faces": 11,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_road1.Y": {
+   "materials": 3,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_tech_fencealpa.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_ultari1.Y": {
+   "materials": 3,
+   "verts": 168,
+   "faces": 86,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_ultari2.Y": {
+   "materials": 3,
+   "verts": 146,
+   "faces": 76,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_ultari_alpa.Y": {
+   "materials": 1,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_wall1.Y": {
+   "materials": 4,
+   "verts": 134,
+   "faces": 87,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_Gr7_wall2.Y": {
+   "materials": 5,
+   "verts": 164,
+   "faces": 93,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_alpa_castlefar.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_alpa_far_shop.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_alpa_weaponuild_alpa.Y": {
+   "materials": 3,
+   "verts": 36,
+   "faces": 20,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_alpa_weaponuild_npcsub.Y": {
+   "materials": 17,
+   "verts": 158,
+   "faces": 104,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_bigsang.Y": {
+   "materials": 71,
+   "verts": 726,
+   "faces": 494,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_bigsang_alpa.Y": {
+   "materials": 1,
+   "verts": 16,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_bigsang_fence.Y": {
+   "materials": 1,
+   "verts": 59,
+   "faces": 52,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_Ground1.Y": {
+   "materials": 3,
+   "verts": 45,
+   "faces": 21,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_Ground2.Y": {
+   "materials": 4,
+   "verts": 40,
+   "faces": 20,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_alpa_gidung.Y": {
+   "materials": 2,
+   "verts": 40,
+   "faces": 34,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_alpa_gidung2.Y": {
+   "materials": 2,
+   "verts": 40,
+   "faces": 34,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_alpa_gidung3.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_bunsu1.Y": {
+   "materials": 1,
+   "verts": 172,
+   "faces": 120,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_bunsu2.Y": {
+   "materials": 1,
+   "verts": 172,
+   "faces": 120,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_bunsu_UV.Y": {
+   "materials": 1,
+   "verts": 78,
+   "faces": 82,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_dongsang_downbody.Y": {
+   "materials": 2,
+   "verts": 260,
+   "faces": 254,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_dongsang_fence1.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_dongsang_fence2.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_dongsang_fence3.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_dongsang_seed.Y": {
+   "materials": 1,
+   "verts": 44,
+   "faces": 22,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_floormiddle_down.Y": {
+   "materials": 2,
+   "verts": 120,
+   "faces": 96,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_floormiddleup.Y": {
+   "materials": 2,
+   "verts": 140,
+   "faces": 96,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_wall1.Y": {
+   "materials": 2,
+   "verts": 14,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_center_wall2.Y": {
+   "materials": 2,
+   "verts": 14,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_clo1.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_clo2.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_clo3.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_clo4.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_clo5.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_far_build2.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletout_alpa.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletout_ground.Y": {
+   "materials": 4,
+   "verts": 40,
+   "faces": 24,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletput_backbuialpa.Y": {
+   "materials": 1,
+   "verts": 52,
+   "faces": 26,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletput_backbuild.Y": {
+   "materials": 6,
+   "verts": 433,
+   "faces": 285,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletput_backsub.Y": {
+   "materials": 3,
+   "verts": 59,
+   "faces": 32,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_marletput_fence.Y": {
+   "materials": 1,
+   "verts": 59,
+   "faces": 52,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_pointer1.Y": {
+   "materials": 1,
+   "verts": 94,
+   "faces": 103,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_pointer2.Y": {
+   "materials": 1,
+   "verts": 94,
+   "faces": 103,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_pointer_typo1.Y": {
+   "materials": 2,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_pointer_typo2.Y": {
+   "materials": 2,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_poster_alpa.Y": {
+   "materials": 2,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_pvp_obj.Y": {
+   "materials": 4,
+   "verts": 504,
+   "faces": 416,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_tech_backwall.Y": {
+   "materials": 3,
+   "verts": 92,
+   "faces": 48,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_tech_backwall1.Y": {
+   "materials": 3,
+   "verts": 112,
+   "faces": 62,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_tech_build_uv.Y": {
+   "materials": 1,
+   "verts": 105,
+   "faces": 84,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_tech_npc_sub.Y": {
+   "materials": 2,
+   "verts": 333,
+   "faces": 227,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_up_stair_ground.Y": {
+   "materials": 3,
+   "verts": 32,
+   "faces": 18,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_up_stair_ulatari1.Y": {
+   "materials": 9,
+   "verts": 102,
+   "faces": 56,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_up_stair_ulatari2.Y": {
+   "materials": 9,
+   "verts": 372,
+   "faces": 227,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_up_stair_ulatari3.Y": {
+   "materials": 9,
+   "verts": 120,
+   "faces": 64,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_Village_up_stair_ulatarialpa.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Elder_village_sky.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 12,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_Village_back1.Y": {
+   "materials": 3,
+   "verts": 32,
+   "faces": 20,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_Village_back2.Y": {
+   "materials": 3,
+   "verts": 20,
+   "faces": 12,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_Village_back3.Y": {
+   "materials": 3,
+   "verts": 34,
+   "faces": 20,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_accbuild_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_accbuild_kight.Y": {
+   "materials": 1,
+   "verts": 124,
+   "faces": 90,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_accbuild_npcobj.Y": {
+   "materials": 1,
+   "verts": 202,
+   "faces": 205,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpa_plan2.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpa_plan3.Y": {
+   "materials": 1,
+   "verts": 6,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight1.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight10.Y": {
+   "materials": 1,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight11_blue.Y": {
+   "materials": 1,
+   "verts": 24,
+   "faces": 12,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight12.Y": {
+   "materials": 1,
+   "verts": 10,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight13.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight14.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight15.Y": {
+   "materials": 1,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight16.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight17.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight18.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight19.Y": {
+   "materials": 1,
+   "verts": 14,
+   "faces": 10,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight2.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight20blue.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight3.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight4.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight5_blue.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight6.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight7.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight8_blue.Y": {
+   "materials": 1,
+   "verts": 10,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_alpalight9.Y": {
+   "materials": 1,
+   "verts": 4,
+   "faces": 2,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_bigsangin_alpa.Y": {
+   "materials": 1,
+   "verts": 18,
+   "faces": 16,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_bigsangin_floor.Y": {
+   "materials": 1,
+   "verts": 124,
+   "faces": 64,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_bluebox.Y": {
+   "materials": 1,
+   "verts": 48,
+   "faces": 34,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_Right_yellow.Y": {
+   "materials": 1,
+   "verts": 117,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_blue_lightbox.Y": {
+   "materials": 2,
+   "verts": 173,
+   "faces": 144,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_floor1.Y": {
+   "materials": 5,
+   "verts": 175,
+   "faces": 101,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_floor2.Y": {
+   "materials": 5,
+   "verts": 175,
+   "faces": 101,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_left_yellow.Y": {
+   "materials": 1,
+   "verts": 124,
+   "faces": 90,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_middle.Y": {
+   "materials": 2,
+   "verts": 113,
+   "faces": 72,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_middledown1.Y": {
+   "materials": 2,
+   "verts": 91,
+   "faces": 61,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_middledown2.Y": {
+   "materials": 2,
+   "verts": 90,
+   "faces": 60,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_middleup1.Y": {
+   "materials": 3,
+   "verts": 163,
+   "faces": 106,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_middleup2.Y": {
+   "materials": 3,
+   "verts": 155,
+   "faces": 102,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_obj1.Y": {
+   "materials": 4,
+   "verts": 430,
+   "faces": 281,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_subwall1.Y": {
+   "materials": 3,
+   "verts": 147,
+   "faces": 85,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_yellowbox1.Y": {
+   "materials": 2,
+   "verts": 108,
+   "faces": 84,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_center_yellowbox2.Y": {
+   "materials": 2,
+   "verts": 100,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_endgate.Y": {
+   "materials": 2,
+   "verts": 353,
+   "faces": 258,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ganpan1.Y": {
+   "materials": 2,
+   "verts": 86,
+   "faces": 44,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ganpan1_typo.Y": {
+   "materials": 3,
+   "verts": 12,
+   "faces": 6,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ganpan2.Y": {
+   "materials": 2,
+   "verts": 86,
+   "faces": 44,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ganpan2_typo.Y": {
+   "materials": 2,
+   "verts": 8,
+   "faces": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_gidung_L.Y": {
+   "materials": 3,
+   "verts": 18,
+   "faces": 12,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_gidung_R.Y": {
+   "materials": 3,
+   "verts": 20,
+   "faces": 14,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_gr1_lightcore.Y": {
+   "materials": 1,
+   "verts": 54,
+   "faces": 42,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_gr1_lightcore2.Y": {
+   "materials": 1,
+   "verts": 108,
+   "faces": 84,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_gr5_lightcore.Y": {
+   "materials": 1,
+   "verts": 108,
+   "faces": 84,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground1.Y": {
+   "materials": 4,
+   "verts": 54,
+   "faces": 38,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground1_alpasymbol.Y": {
+   "materials": 2,
+   "verts": 22,
+   "faces": 16,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground2.Y": {
+   "materials": 6,
+   "verts": 239,
+   "faces": 160,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground3.Y": {
+   "materials": 4,
+   "verts": 86,
+   "faces": 71,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground4.Y": {
+   "materials": 3,
+   "verts": 21,
+   "faces": 13,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground5.Y": {
+   "materials": 5,
+   "verts": 123,
+   "faces": 89,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground6.Y": {
+   "materials": 2,
+   "verts": 26,
+   "faces": 16,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground7.Y": {
+   "materials": 2,
+   "verts": 28,
+   "faces": 14,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground8.Y": {
+   "materials": 6,
+   "verts": 197,
+   "faces": 131,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_ground9.Y": {
+   "materials": 4,
+   "verts": 73,
+   "faces": 60,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_leejung_light.Y": {
+   "materials": 1,
+   "verts": 117,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1.Y": {
+   "materials": 1,
+   "verts": 54,
+   "faces": 22,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1_1.Y": {
+   "materials": 2,
+   "verts": 46,
+   "faces": 18,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1_ground1.Y": {
+   "materials": 7,
+   "verts": 281,
+   "faces": 198,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1_ground2.Y": {
+   "materials": 3,
+   "verts": 295,
+   "faces": 161,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1_ground3.Y": {
+   "materials": 5,
+   "verts": 109,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder1_light1.Y": {
+   "materials": 1,
+   "verts": 124,
+   "faces": 90,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder2.Y": {
+   "materials": 2,
+   "verts": 50,
+   "faces": 20,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder2_gul.Y": {
+   "materials": 9,
+   "verts": 439,
+   "faces": 315,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder2_light.Y": {
+   "materials": 1,
+   "verts": 117,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder2_middle.Y": {
+   "materials": 7,
+   "verts": 274,
+   "faces": 176,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_lightsyilnder2_start.Y": {
+   "materials": 7,
+   "verts": 247,
+   "faces": 149,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_macha2.Y": {
+   "materials": 3,
+   "verts": 461,
+   "faces": 334,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_market1_box.Y": {
+   "materials": 2,
+   "verts": 144,
+   "faces": 108,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_market_end_sub.Y": {
+   "materials": 5,
+   "verts": 288,
+   "faces": 206,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_market_light.Y": {
+   "materials": 3,
+   "verts": 146,
+   "faces": 100,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_middle_fence.Y": {
+   "materials": 1,
+   "verts": 144,
+   "faces": 76,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_middle_lightcore.Y": {
+   "materials": 2,
+   "verts": 166,
+   "faces": 126,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_pipe1.Y": {
+   "materials": 1,
+   "verts": 30,
+   "faces": 24,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_pipe2.Y": {
+   "materials": 1,
+   "verts": 40,
+   "faces": 32,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_pvp_bong.Y": {
+   "materials": 1,
+   "verts": 504,
+   "faces": 416,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_startgate.Y": {
+   "materials": 1,
+   "verts": 193,
+   "faces": 160,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_top_pipe.Y": {
+   "materials": 1,
+   "verts": 98,
+   "faces": 76,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall1.Y": {
+   "materials": 2,
+   "verts": 184,
+   "faces": 107,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall10.Y": {
+   "materials": 2,
+   "verts": 51,
+   "faces": 34,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall11.Y": {
+   "materials": 3,
+   "verts": 13,
+   "faces": 9,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall12.Y": {
+   "materials": 2,
+   "verts": 129,
+   "faces": 78,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall13.Y": {
+   "materials": 2,
+   "verts": 138,
+   "faces": 82,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall14.Y": {
+   "materials": 2,
+   "verts": 64,
+   "faces": 30,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall14_light.Y": {
+   "materials": 3,
+   "verts": 207,
+   "faces": 164,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall14_pipe.Y": {
+   "materials": 1,
+   "verts": 49,
+   "faces": 38,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall15.Y": {
+   "materials": 2,
+   "verts": 61,
+   "faces": 36,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall16.Y": {
+   "materials": 2,
+   "verts": 107,
+   "faces": 61,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall16_macha.Y": {
+   "materials": 2,
+   "verts": 397,
+   "faces": 288,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall17.Y": {
+   "materials": 2,
+   "verts": 185,
+   "faces": 107,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall18gul.Y": {
+   "materials": 4,
+   "verts": 183,
+   "faces": 130,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall19.Y": {
+   "materials": 1,
+   "verts": 64,
+   "faces": 37,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall2.Y": {
+   "materials": 1,
+   "verts": 82,
+   "faces": 47,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall20.Y": {
+   "materials": 2,
+   "verts": 168,
+   "faces": 98,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall21.Y": {
+   "materials": 1,
+   "verts": 123,
+   "faces": 72,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall22.Y": {
+   "materials": 1,
+   "verts": 44,
+   "faces": 24,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall23.Y": {
+   "materials": 2,
+   "verts": 179,
+   "faces": 102,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall24.Y": {
+   "materials": 2,
+   "verts": 86,
+   "faces": 46,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall25.Y": {
+   "materials": 2,
+   "verts": 228,
+   "faces": 134,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall26.Y": {
+   "materials": 3,
+   "verts": 145,
+   "faces": 88,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall27.Y": {
+   "materials": 2,
+   "verts": 126,
+   "faces": 76,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall27_subredbox.Y": {
+   "materials": 4,
+   "verts": 490,
+   "faces": 318,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall28.Y": {
+   "materials": 5,
+   "verts": 107,
+   "faces": 75,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall29.Y": {
+   "materials": 1,
+   "verts": 117,
+   "faces": 74,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall3.Y": {
+   "materials": 2,
+   "verts": 147,
+   "faces": 84,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall30.Y": {
+   "materials": 3,
+   "verts": 155,
+   "faces": 89,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall31.Y": {
+   "materials": 6,
+   "verts": 268,
+   "faces": 165,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall4.Y": {
+   "materials": 2,
+   "verts": 338,
+   "faces": 189,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall4_light.Y": {
+   "materials": 3,
+   "verts": 146,
+   "faces": 100,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall4_redobj.Y": {
+   "materials": 2,
+   "verts": 295,
+   "faces": 184,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall5.Y": {
+   "materials": 2,
+   "verts": 142,
+   "faces": 74,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall6.Y": {
+   "materials": 2,
+   "verts": 127,
+   "faces": 82,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7.Y": {
+   "materials": 1,
+   "verts": 79,
+   "faces": 43,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_pipe.Y": {
+   "materials": 1,
+   "verts": 49,
+   "faces": 36,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_techshop01.Y": {
+   "materials": 2,
+   "verts": 58,
+   "faces": 38,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_techshop03.Y": {
+   "materials": 5,
+   "verts": 350,
+   "faces": 228,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_techshop04.Y": {
+   "materials": 1,
+   "verts": 160,
+   "faces": 136,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_techshop05.Y": {
+   "materials": 1,
+   "verts": 168,
+   "faces": 132,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall7_techshop06.Y": {
+   "materials": 2,
+   "verts": 130,
+   "faces": 104,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall8.Y": {
+   "materials": 2,
+   "verts": 111,
+   "faces": 63,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_wall9.Y": {
+   "materials": 2,
+   "verts": 107,
+   "faces": 65,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_weaponshop2top.Y": {
+   "materials": 3,
+   "verts": 153,
+   "faces": 92,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_weaponshop_alpa.Y": {
+   "materials": 1,
+   "verts": 12,
+   "faces": 8,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_weaponshop_bluebox.Y": {
+   "materials": 1,
+   "verts": 48,
+   "faces": 34,
+   "problems": [],
+   "warnings": []
+  },
+  "Altera_village_weaponshop_npvobj.Y": {
+   "materials": 3,
+   "verts": 238,
+   "faces": 187,
+   "problems": [],
+   "warnings": []
+  }
+ }
+}

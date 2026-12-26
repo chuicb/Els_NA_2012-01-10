@@ -71,8 +71,51 @@ def walk(node, frame_path, out):
         walk(c, frame_path, out)
 
 
+def extract_ksm(path):
+    """KSM skinned mesh (tools/xof/ksm.py). Containers are reported as meshes; animation
+    sets are summarised (set name, period, track count, keys decoded exactly)."""
+    import ksm
+    r = ksm.parse(path)
+    warns = []
+    probs = ksm.check(r, warns)
+    out = {'file': path, 'format': 'KSM', 'float_bits': 32, 'meshes': [], 'animation_sets': [],
+           'problems': probs, 'warnings': warns}
+    for c in r['containers']:
+        idx = c['indices'] or []
+        out['meshes'].append({
+            'frame': c.get('name') or '', 'vertex_count': c['num_verts'],
+            'faces': [idx[i:i + 3] for i in range(0, len(idx), 3)],
+            'empty': c['num_faces'] == 0, 'ok': not probs,
+            'indices_ok': not idx or max(idx) < c['num_verts']})
+    anim = r['animation'] or {'animation_sets': []}
+    for st in anim['animation_sets']:
+        out['animation_sets'].append({'name': st['name'], 'period': st['period'],
+                                      'tracks': len(st['tracks']),
+                                      'keys_exact': all(t['ok'] for t in st['tracks'])})
+    return out
+
+
+def extract_kme(path):
+    """KME static mesh (tools/xof/kme.py): one mesh, materials reported as textures."""
+    import kme
+    r = kme.parse(path)
+    warns = []
+    probs = kme.check(r, warns)
+    faces = [r['indices'][i:i + 3] for i in range(0, len(r['indices']), 3)]
+    return {'file': path, 'format': 'KME', 'float_bits': 32,
+            'meshes': [{'frame': 'KME', 'vertex_count': r['nverts'], 'faces': faces,
+                        'empty': r['nfaces'] == 0, 'ok': not probs,
+                        'indices_ok': not faces or max(r['indices']) < r['nverts']}],
+            'animation_sets': [], 'materials': [m['name'] for m in r['materials']],
+            'problems': probs, 'warnings': warns}
+
+
 def extract(path):
     raw = open(path, 'rb').read()
+    if raw[:4] == b'KSM ':
+        return extract_ksm(path)
+    if raw[:4] == b'KME ':
+        return extract_kme(path)
     tag, fb, payload = xof.decode_container(raw)
     if raw[8:12] == b'txt ':
         tree = xof.parse_text(payload)
@@ -94,12 +137,16 @@ if __name__ == '__main__':
     if a.scan:
         files = [f for f in glob.glob(os.path.join(a.scan, '**', '*'), recursive=True)
                  if f.lower().endswith(('.x', '.y'))]
-        stats = {'files': 0, 'parsed': 0, 'failed': 0, 'meshes': 0, 'meshes_bad': 0, 'index_bad': 0, 'empty_meshes': 0}
+        stats = {'files': 0, 'parsed': 0, 'failed': 0, 'meshes': 0, 'meshes_bad': 0, 'index_bad': 0,
+                 'empty_meshes': 0, 'ksm': 0, 'kme': 0, 'problem_files': 0}
         errors = {}
         for f in files:
             stats['files'] += 1
             try:
                 r = extract(f); stats['parsed'] += 1
+                if r['format'] == 'KSM': stats['ksm'] += 1
+                if r['format'] == 'KME': stats['kme'] += 1
+                if r.get('problems'): stats['problem_files'] += 1
                 stats['meshes'] += len(r['meshes'])
                 stats['meshes_bad'] += sum(1 for m in r['meshes'] if not m['ok'])
                 stats['index_bad'] += sum(1 for m in r['meshes'] if not m['indices_ok'])

@@ -17,3 +17,5 @@ server/data/
 decrypted/
 analysis/lua-data/
 analysis/game-data/
+__pycache__/
+analysis/strings/
