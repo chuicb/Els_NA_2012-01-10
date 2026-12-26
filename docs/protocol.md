@@ -17,7 +17,7 @@ Source: `data/x2.exe.c` (Hex-Rays dump). Line numbers refer to that file.
 | `WSARecv` / `WSASend` | 1333612 / 1333251 | Overlapped socket I/O |
 | `GetQueuedCompletionStatus` | 1336248 | IOCP loop |
 
-Imports: `WS2_32` with IOCP. Also linked: `KncSecurity` (cipher), `KncFirewall`, `KncCrashRpt`.
+Imports: `WS2_32` with IOCP. Also linked: `KncSecurity` (name only; the body compression is zlib, §5), `KncFirewall`, `KncCrashRpt`.
 
 ## 2. Primitive encodings (verified, mode 0)
 
@@ -82,3 +82,9 @@ Not verified: which message types set `a4 ≠ 0`. Without that, it is not known 
 4. Trace the Crypto++ use (login or anti-tamper).
 5. Build the message catalog: map `KSession` / `KTRUser` handlers from id to fields.
 6. Login and handshake: `KTRUser::SendID` and `Connect`.
+
+## 7. Implementation status
+
+- `packages/shared/src/protocol/` implements §2–§5 (encoder and decoder, with tests in `packet.test.ts`, run with `bun test packages/shared`).
+- The decoder rejects a non-empty header map (§3, `+4`) and an unknown flag, because neither is verified yet.
+- Assumption to verify: the u32 size in the body covers the whole `[u32 LE origLen][zlib]` vector, not just the zlib stream. This is what `sub_ACD1F0` implies, but it has not been checked against a captured packet.
