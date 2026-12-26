@@ -1,0 +1,11 @@
+{
+  "name": "@els/kom",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "kom": "src/cli.ts"
+  },
+  "scripts": {
+    "kom": "bun src/cli.ts"
+  }
+}

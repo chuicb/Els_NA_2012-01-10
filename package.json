@@ -1,0 +1,23 @@
+{
+  "name": "elsword-rebirth",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "build": "bun run --recursive build",
+    "typecheck": "tsc -b",
+    "dev:server": "bun run --filter @els/server dev",
+    "dev:client": "bun run --filter @els/client dev",
+    "kom": "bun run --filter @els/kom"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "@types/bun": "latest"
+  },
+  "engines": {
+    "bun": ">=1.5.0"
+  }
+}
